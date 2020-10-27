@@ -14,7 +14,7 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - The game title must appear on the cover and be the largest text on the cover
     - Example: Showing an event/mode/character/update such as “Season 1” on a cover is preferred, but this should be smaller than the original title of the game
     - IGDB supports game seasons, expansions, and alternate game editions. Please make sure that you’re adding the correct cover to the correct version of the game!
-- No region or platform specific logos*
+- No region or platform specific logos<sup>1</sup>
     - Example: Age ratings, platform icons, publishers, etc.
 
 ### Visual Example
@@ -32,6 +32,4 @@ Any cover can be edited in order to fit our ‘perfect cover’ standard. Partia
 If you have any further questions or concerns about contributing covers, please reach out to us on [Discord](https://discord.gg/R39tttj) and we will do our best to help you out.
 
 ---
-###### \* Although our goal is for covers to have no region or platform specific logos, we understand that it’s not always possible, especially for older video games. This is also true for resolution and ratio. In these cases, we may be more lenient with accepting cover contributions that go against the guidelines–after all, a cover is better than no cover. 
-
-All contributed data must adhere to our [community guidelines](https://www.twitch.tv/p/legal/community-guidelines/), [content policies](https://www.igdb.com/content-policy) and [terms of service](https://www.twitch.tv/p/legal/terms-of-service/).
+<sup>1</sup> Although our goal is for covers to have no region or platform specific logos, we understand that it’s not always possible, especially for older video games. This is also true for resolution and ratio. In these cases, we may be more lenient with accepting cover contributions that go against the guidelines–after all, a cover is better than no cover. 
