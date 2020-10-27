@@ -3,4 +3,5 @@
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
     * [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description)
     * [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)
+    * [Type](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Type)
 
