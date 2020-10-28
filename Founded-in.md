@@ -1,0 +1,1 @@
+Fill in the year (and date, if available) that the company was founded. This information can be found from interviews or news about the company, as well as from an 'About'-page on a company's website. For older companies only having the year will be enough.
