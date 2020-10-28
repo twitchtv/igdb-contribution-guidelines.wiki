@@ -37,3 +37,4 @@
     * [Game Modes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Modes)
  * **The Rest**
     * [Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Dates)
+    * [Companies](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies)
