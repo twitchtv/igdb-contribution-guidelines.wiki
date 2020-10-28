@@ -1,0 +1,1 @@
+The description is a summary of the company that acts as the first basis of knowledge for a visitor to a specific company entry on IGDB.com. A good description will give a nice summary of the company's founding, history, and achievements without being opinionated.
