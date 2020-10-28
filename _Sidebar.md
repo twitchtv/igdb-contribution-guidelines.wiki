@@ -18,6 +18,7 @@
     * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
     * [Versions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions)
     * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
+    * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
 
 
   * **General**
