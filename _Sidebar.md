@@ -55,5 +55,5 @@
     * [URLs](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
 
   * **Other**
-* **[Japanese Spelling](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)**
+* **[Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)**
 * **[Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)**
