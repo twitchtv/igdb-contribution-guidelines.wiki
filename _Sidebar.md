@@ -41,3 +41,4 @@
     * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites)
     * [Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos)
     * [Screenshots](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Screenshots)
+    * [Storyline](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Storyline)
