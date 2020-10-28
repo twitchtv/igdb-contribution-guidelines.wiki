@@ -43,4 +43,7 @@
 * **[Storyline](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Storyline)**
 * **[Engine](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Engine)**
 * **[Age Rating](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Age-Rating)**
+
+  * **Other**
 * **[Japanese Spelling](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)**
+* **[Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)**
