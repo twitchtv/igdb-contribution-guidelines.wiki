@@ -3,6 +3,7 @@
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [How IGDB works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-works)
   * **What can I add?**
+    * [Intro](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/What-can-I-add%3F---Intro)
 
 
 
