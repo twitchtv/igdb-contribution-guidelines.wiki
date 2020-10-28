@@ -25,4 +25,4 @@
     * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
     * [Player Perspectives](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Player-Perspectives)
     * [Game Modes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Modes)
- * **ETC**
+ * **The Rest**
