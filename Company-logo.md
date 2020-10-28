@@ -1,0 +1,1 @@
+A logo is a graphic emblem of the company. You’ll find it on their official homepage, perhaps in a press kit. Make sure that the logo you are uploading is up to date.
