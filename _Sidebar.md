@@ -5,6 +5,7 @@
   * **What can I add?**
     * [Intro](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/What-can-I-add%3F---Intro)
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
+    * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-Unreleased)
 
 
 
