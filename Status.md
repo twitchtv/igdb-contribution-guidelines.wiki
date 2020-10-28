@@ -1,0 +1,23 @@
+Here you can assign a status to a game, e.g. if it has been canceled or if an MMO game is no longer available. You can consult the game’s official website to verify a game’s status.
+
+**Empty:**
+Default option. The game has been released.
+
+**ALPHA:**
+The game has been released to a limited public. It is playable but is lacking a lot of features that would make it finished. This stage takes place before beta.
+
+**BETA:**
+The game has been released in an early phase, bugs and features are still being implemented. The stage takes place after the Alpha.
+
+**Early Access:**
+The game is in its early stages of development and incomplete in its features, but has been opened to the public. This stage can run in parallel with alpha and beta stages. An Early Access game is considered released and requires a release date, so users can rate and review it.
+
+**Offline:**
+The game is currently unavailable to play. A date the game went offline is possible to add. For example, servers for the MMO WildStar shut down in 2018 and is therefore no longer playable.
+
+**Cancelled:**
+The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of Starcraft Ghost never saw a full release (and probably never will :/ )
+All cancelled games added to IGDB must have the following data points: Title, Description, Companies. The canceled game must also have at least a cover or one screenshot.
+
+**Rumored:** 
+The game has been rumored or leaked by multiple media sources. This tends to happen around big events such as E3 or through job postings by a developer/publisher. Typically only a title will exist for these games.
