@@ -10,7 +10,7 @@
     * [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games)
     * [Mobile Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mobile-Games)
     * [Browser Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Browser-Games)
-    * [Game Jams & Student Projects](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Jams-&-Student-Projects)
+    * [Game Jams/Student Projects](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Jams-&-Student-Projects)
 
 
 
