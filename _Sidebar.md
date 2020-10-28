@@ -35,12 +35,11 @@
     * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
     * [Player Perspectives](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Player-Perspectives)
     * [Game Modes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Modes)
- * **The Rest**
-    * [Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Dates)
-    * [Companies](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies)
-    * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites)
-    * [Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos)
-    * [Screenshots](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Screenshots)
-    * [Storyline](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Storyline)
-    * [Engine](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Engine)
-    * [Age Rating](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Age-Rating)
+* **[Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Dates)**
+* **[Companies](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies)**
+* **[Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites)**
+* **[Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos)**
+* **[Screenshots](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Screenshots)**
+* **[Storyline](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Storyline)**
+* **[Engine](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Engine)**
+* **[Age Rating](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Age-Rating)**
