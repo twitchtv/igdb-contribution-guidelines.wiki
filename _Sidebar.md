@@ -49,7 +49,7 @@
     * [Logo](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-logo)
     * [Parent Company](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Parent-company)
     * [Founded in](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Founded-in)
-    * [Country](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
+    * [Country](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-country)
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [Change date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [URLs](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
