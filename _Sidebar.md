@@ -12,6 +12,10 @@
  
  * **Categorization**
     * [Genres & Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Genres-&-Themes)
+    * [Keywords](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Keywords)
+    * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
+    * [Player Perspective](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Player-Perspective)
+    * [Game Modes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Modes)
 
 
    * **Release Date**
