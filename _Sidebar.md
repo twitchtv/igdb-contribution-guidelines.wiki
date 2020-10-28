@@ -1,5 +1,6 @@
   * [Home](https://github.com/twitchtv/igdb-contribution-guidelines/wiki)
-  * **FAQ**
+  * **Introduction**
+    * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
 
   * **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
