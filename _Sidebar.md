@@ -53,6 +53,7 @@
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [Change date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [URLs](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
+
   * **Other**
 * **[Japanese Spelling](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)**
 * **[Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)**
