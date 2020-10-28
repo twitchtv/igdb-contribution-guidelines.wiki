@@ -36,3 +36,4 @@
     * [Player Perspectives](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Player-Perspectives)
     * [Game Modes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Modes)
  * **The Rest**
+    * [Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Dates)
