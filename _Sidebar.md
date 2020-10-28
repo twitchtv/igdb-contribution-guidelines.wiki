@@ -44,7 +44,7 @@
 * **[Engine](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Engine)**
 * **[Age Rating](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Age-Rating)**
   * **Adding Company data**
-    * [Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
+    * [Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-name)
     * [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [Logo](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [Parent Company](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
