@@ -1,7 +1,9 @@
   * [Home](https://github.com/twitchtv/igdb-contribution-guidelines/wiki)
+
   * **Introduction**
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [How IGDB works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-works)
+
   * **What can I add?**
     * [Intro](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/What-can-I-add%3F---Intro)
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
@@ -12,9 +14,8 @@
     * [Browser Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Browser-Games)
     * [Game Jams/Student Projects](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Jams-&-Student-Projects)
 
-
-
   * **What do I do with?**
+    * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
 
 
   * **General**
