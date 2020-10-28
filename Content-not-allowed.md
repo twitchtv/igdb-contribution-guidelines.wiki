@@ -1,0 +1,1 @@
+If you spot content that does not follow our guidelines for being on the site, you may either make an edit to remove them or get in touch to let us know! Refer to our Content Policies for content not allowed.
