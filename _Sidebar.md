@@ -2,6 +2,11 @@
   * **Introduction**
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [How IGDB works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-works)
+  * **What can I add?**
+
+
+
+  * **What do I do with?**
 
 
   * **General**
