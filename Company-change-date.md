@@ -1,0 +1,1 @@
+If the company has become Merged, Defunct or Renamed, fill in the date that the change from Active to this state happened.
