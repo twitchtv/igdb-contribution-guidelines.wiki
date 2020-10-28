@@ -1,0 +1,1 @@
+It can happen that data has been added to the wrong entry, for example, a screenshot not belonging to that game, typos, wrong links, etc.. If you spot an incorrect entry you may either make an edit to correct it or get in touch to let us know so we can fix it.
