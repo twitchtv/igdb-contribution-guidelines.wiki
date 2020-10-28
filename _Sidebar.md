@@ -52,7 +52,7 @@
     * [Country](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-country)
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-status)
     * [Change date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-change-date)
-    * [URLs](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
+    * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Websites)
 
   * **Other**
 * **[Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)**
