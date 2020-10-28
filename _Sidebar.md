@@ -6,6 +6,7 @@
     * [Intro](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/What-can-I-add%3F---Intro)
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
     * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-Unreleased)
+    * [Visual Novels](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Visual-Novels)
 
 
 
