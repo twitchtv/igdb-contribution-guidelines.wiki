@@ -16,6 +16,7 @@
 
   * **What do I do with?**
     * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
+    * [Versions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions)
 
 
   * **General**
