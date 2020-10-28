@@ -1,10 +1,9 @@
-  * [Home](https://github.com/twitchtv/igdb-contribution-guidelines/wiki)
+* [Home](https://github.com/twitchtv/igdb-contribution-guidelines/wiki)
 
-  * **Introduction**
+* **Introduction**
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [How IGDB works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-works)
-
-  * **What can I add?**
+* **What can I add?**
     * [Intro](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/What-can-I-add%3F---Intro)
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
     * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-Unreleased)
@@ -13,15 +12,12 @@
     * [Mobile Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mobile-Games)
     * [Browser Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Browser-Games)
     * [Game Jams/Student Projects](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Jams-&-Student-Projects)
-
-  * **What do I do with?**
+* **What do I do with?**
     * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
     * [Versions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions)
     * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
     * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
-
-
-  * **General**
+* **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
     * [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description)
     * [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)
@@ -43,7 +39,7 @@
 * **[Storyline](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Storyline)**
 * **[Engine](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Engine)**
 * **[Age Rating](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Age-Rating)**
-  * **Adding Company data**
+* **Adding Companies**
     * [Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-name)
     * [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-description)
     * [Logo](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-logo)
@@ -53,7 +49,6 @@
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-status)
     * [Change date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-change-date)
     * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Websites)
-
-  * **Other**
-* **[Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)**
-* **[Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Add-a-user-review)**
+* **Other**
+    * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
+    * [Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Add-a-user-review)
