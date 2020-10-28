@@ -11,7 +11,7 @@
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
  
  * **Categorization**
-    * [Categorization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/categorization)
+    * [Genres & Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Genres-&-Themes)
 
 
    * **Release Date**
