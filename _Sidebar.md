@@ -10,7 +10,7 @@
     * [Versions & Editions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions-&-Editions)
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
 
-   * **Categorization** (https://github.com/twitchtv/igdb-contribution-guidelines/wiki/categorization)
+   * **[Categorization]** (https://github.com/twitchtv/igdb-contribution-guidelines/wiki/categorization)
 
 
    * **Release Date**
