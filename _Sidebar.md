@@ -39,3 +39,4 @@
     * [Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Dates)
     * [Companies](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies)
     * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites)
+    * [Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos)
