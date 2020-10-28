@@ -1,0 +1,1 @@
+As long as there is some form of quality gameplay or interaction, it’s considered a game by IGDB’s standards and will be allowed in the database.
