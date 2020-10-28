@@ -9,6 +9,8 @@
     * [Visual Novels](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Visual-Novels)
     * [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games)
     * [Mobile Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mobile-Games)
+    * [Browser Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Browser-Games)
+    * [Game Jams & Student Projects](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Jams-&-Student-Projects)
 
 
 
