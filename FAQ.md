@@ -1,7 +1,7 @@
-### What happens after I’ve added/edited a game?
-Your edit will end up as a pending change until reviewed by an admin.
+### What happens after I’ve contributed to a game?
+Your contribution will be pending until it's been reviewed by an admin.
 
-### How long does it take for changes to get accepted?
+### How long does it take for contributions to get accepted?
 Your contributions will be reviewed within 24hrs (it usually only takes a couple of hours, if not less).
 
 ℹ️ We do not review changes during weekends and holidays. If you contribute during that time, please take into consideration that it might take more than 72 hours to have your contribution validated.
