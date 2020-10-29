@@ -16,7 +16,7 @@ If an edit ends up being rejected the reason is probably one of the following:
 3. The edit contains content that isn’t supported on IGDB.
 
 ### I'm a game developer/publisher and I would like to own a specific game page on IGDB. Is this possible?
-Currently it's not possible to own specific pages but we are hoping to look into this in the near future! 
+It's currently not possible to own specific pages but we are hoping to look into this in the near future! 
 
 ***
 
