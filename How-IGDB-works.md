@@ -1,7 +1,7 @@
 Anyone with a Twitch account can contribute by either adding a new entry or editing existing information. Users can edit anything from games to companies, engines to characters. Once a contribution has been made, it will go into a pending change for admins or moderators to review. That way we can verify the quality of the submission. Typically a contribution will be reviewed within 24hrs (not including weekends and holidays) and will go live as soon as it’s been accepted. Each contribution will grant you Karma Points and allow you to level up on the site! (More on Karma later).
 
 ### Reporting issues
-If you spot malicious content, duplicate entries or any content that’s not supported on IGDB, please send us a message via our [official form](https://www.igdb.com/feedbacks/new) or [Duplicates](https://discord.com/invite/igdb). Read more about our content policy [here](https://www.igdb.com/content-policy).
+If you spot malicious content, duplicate entries or any content that’s not supported on IGDB, please send us a message via our [official form](https://www.igdb.com/feedbacks/new) or [Discord](https://discord.com/invite/igdb). Read more about our content policy [here](https://www.igdb.com/content-policy).
 
 _We have a channel in Discord specifically for reporting about duplicate entries!_
 
