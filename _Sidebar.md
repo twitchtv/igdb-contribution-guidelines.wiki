@@ -4,7 +4,7 @@
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [How IGDB works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-works)
 * **What can I add?**
-    * [Good to know](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Good-to-know)
+    * [Good to know!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Good-to-know!)
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
     * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-Unreleased)
     * [Visual Novels](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Visual-Novels)
