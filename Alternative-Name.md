@@ -34,7 +34,7 @@ An acronym is a word or name formed from the initial components of a longer name
 
 ## **Alternative spelling**
 Alternative spelling is a title of the game that's too similar to be classified as an alternative title.
-Sometimes game names doesn't fall under our guidelines for titles and those can also be added here.
+Sometimes game names don't fall under our guidelines for titles and those can also be added here.
 
 * **[Rock of Ages 3: Make & Break](https://www.igdb.com/games/rock-of-ages-3-make-and-break)** has **Rock of Ages III: Make & Break** as an alternative spelling.
 * **KARDS - The WWII Card Game** is added as an alternative spelling as we want to follow our guidelines and go by **[KARDS: The WWII Card Game](https://www.igdb.com/games/kards-the-wwii-card-game)** as the original title.
