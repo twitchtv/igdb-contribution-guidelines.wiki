@@ -6,7 +6,7 @@
 * **What can I add?**
     * [Good to know!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Good-to-know!)
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
-    * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-Unreleased)
+    * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased)
     * [Visual Novels](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Visual-Novels)
     * [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games)
     * [Mobile Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mobile-Games)
