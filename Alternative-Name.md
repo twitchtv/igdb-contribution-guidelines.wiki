@@ -1,6 +1,6 @@
 Some games can be known by various names, either because of regional languages, acronyms, project titles, etc. It is important to note that documenting alternative titles will help prevent duplicates as well as improve our search!
 
-⚠️  We often refer to "Alternative Name" as "Alternative Titles". Please note that these are the same.
+⚠️  We often refer to "_Alternative Name_" as "_Alternative Title_". Please note that these are the same.
 We now have the following multiple choices in the dropdown to make it easier when adding your contribution.
 
 **Languages:** Chinese, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian and Spanish titles.
@@ -14,38 +14,39 @@ _Translated:_ The English unofficial/fan or direct translation.
 
 ℹ️  The official name of the game in other languages (this can include names in foreign alphabets). 
 
-For example, **ゼルダの伝説 ブレス オブ ザ ワイルド** is the Japanese title for **Zelda: Breath of the Wild**.
+For example, **ゼルダの伝説 ブレス オブ ザ ワイルド** is the Japanese title for **[The Legend of Zelda: Breath of the Wild](https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild)**.
 
 - Read more about Japanese games and spelling **HERE**.
 
 ## **Abbreviation**
 An abbreviation is a shortened form of a word or phrase.
-**Red Dead 2** is an abbreviation of **Red Dead Redemption 2**
-**Witcher 3** is an abbreviation of **The Witcher 3: Wild Hunt**
-**Crash 4** is an abbreviation of **Crash Bandicoot 4: It's About Time**
+
+* **Red Dead 2** is an abbreviation of **Red Dead Redemption 2**
+* **Witcher 3** is an abbreviation of **The Witcher 3: Wild Hunt**
+* **Crash 4** is an abbreviation of **Crash Bandicoot 4: It's About Time**
 
 ## **Acronym**
 An acronym is a word or name formed from the initial components of a longer name or phrase, usually using individual initial letters.
-**WoW** is an acronym for **World of Warcraft**
-**PoE** is an acronym for **Pillars of Eternity**
-**FF7** is an acronym for **Final Fantasy 7**
+
+* **WoW** is an acronym for **World of Warcraft**
+* **PoE** is an acronym for **Pillars of Eternity**
+* **FF7** is an acronym for **Final Fantasy 7**
 
 ## **Alternative spelling**
 Alternative spelling is a title of the game that's too similar to be classified as an alternative title.
 Sometimes game names doesn't fall under our guidelines for titles and those can also be added here.
 
-**Rock of Ages 3: Make & Break** has **Rock of Ages III: Make & Break** as an alternative spelling.
-
-**KARDS - The WWII Card Game** is added as an alternative spelling as we want to follow our guidelines and go by **KARDS: The WWII Card Game** as the original title.
+* **Rock of Ages 3: Make & Break** has **Rock of Ages III: Make & Break** as an alternative spelling.
+* **KARDS - The WWII Card Game** is added as an alternative spelling as we want to follow our guidelines and go by **KARDS: The WWII Card Game** as the original title.
 
 ## **Alternative title**
 A game can have a multitude of titles, a change that's different enough not to be an alternative spelling.
-**Ratchet & Clank: Up Your Arsenal** has **Ratchet & Clank 3** as an alternative title.
+* **Ratchet & Clank: Up Your Arsenal** has **Ratchet & Clank 3** as an alternative title.
 
 ## **European title**
 At IGDB we use the North American English title as the main name. Sometimes (and mostly for older games) titles can be different in Europe.
-**X-COM: UFO Defense** was called **UFO: Enemy Unknown** in Europe.
+* **X-COM: UFO Defense** was called **UFO: Enemy Unknown** in Europe.
 
 ## **Working title**
 A working title, sometimes called a production title or a tentative title, is the temporary title of a product or project used during its development.
-**Dragon Ball Z: Kakarot** was only known as **Project Z** throughout most of its public development.
+* **Dragon Ball Z: Kakarot** was only known as **Project Z** throughout most of its public development.
