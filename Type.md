@@ -1,7 +1,7 @@
 We allow multiple types of games on IGDB, depending on the release format or the requirements on a base game.
 
 - **Main Game**: The game itself. Sometimes also referred to as a Base game. This is the option by default.
-- **DLC/Addon**: A small piece of additional content but still sizeable. This can be extra missions, characters, etc.. **This is not the same as cosmetic packs**, which we discourage from adding.  
+- **DLC/Addon**: A small piece of additional content but still sizable. This can be extra missions, characters, etc.. **This is not the same as cosmetic packs**, which we discourage from adding.  
   **Examples:**  
   [**Mass effect 2: Lair of the Shadow Broker**](https://www.igdb.com/games/mass-effect-2-lair-of-the-shadow-broker)  
   [**Two Point Hospital: Pebberly Island**](https://www.igdb.com/games/two-point-hospital-pebberley-island)
@@ -22,7 +22,7 @@ We allow multiple types of games on IGDB, depending on the release format or the
   [**Red Dead Redemption: Undead Nightmare**](https://www.igdb.com/games/red-dead-redemption-undead-nightmare)  
   [**Far Cry 3: Blood Dragon**](https://www.igdb.com/games/far-cry-3-blood-dragon)  
 
-- **Mod**: A mod that is more that a graphic or UI update to a game.  If you are unsure if the mod you are adding is acceptable, please refer back to [this](https://www.igdb.com/contribution_guidelines?page=whatcaniadd)  
+- **Mod**: A mod that is more than a graphic or UI update to a game.  If you are unsure if the mod you are adding is acceptable, please refer back to [this](https://www.igdb.com/contribution_guidelines?page=whatcaniadd)  
   **Examples:**  
   [**Enderal: Forgotten Stories**](https://www.igdb.com/games/enderal-forgotten-stories)  
   [**Beyond Skyrim**](https://www.igdb.com/games/beyond-skyrim)  
