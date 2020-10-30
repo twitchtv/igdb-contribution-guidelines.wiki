@@ -10,4 +10,4 @@ The description is a summary of the game that acts as the first basis of knowled
 - Using bad language like swear words and sexually suggestive language. 
 - Adding notes that say: (from Steam) or (from Source)
 - Adding multiple titles (like a Japanese title in kanji and romaji). Save that for the 'Alternative Titles' section instead!
-- Adding links to official sites, app store or social.
+- Adding links to official sites, app stores or social media.
