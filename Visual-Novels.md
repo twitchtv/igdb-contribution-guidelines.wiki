@@ -5,3 +5,5 @@ As long as there is some form of quality gameplay or interaction, it’s conside
 * **[Little Busters!](https://www.igdb.com/games/little-busters)**
 * **[Doki Doki Literature Club](https://www.igdb.com/games/doki-doki-literature-club)**
 * **[The House in Fata Morgana](https://www.igdb.com/games/the-house-in-fata-morgana)**
+
+If a Visual Novel includes sexual content, then please make sure that they follow our content policy and adult game guidelines. 
