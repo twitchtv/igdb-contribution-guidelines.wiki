@@ -3,6 +3,6 @@ Quite often a game may see itself being released in multiple formats, either as 
 
 Examples of types of games that would be fit for the Version/Edition tag:
 
-* HD remasters
-* VR ports
-* Special Editions, GOTY Editions
+* HD remasters (like **[Resident Evil: HD Remaster](https://www.igdb.com/games/resident-evil-hd-remaster)**)
+* VR ports (like **[Five Nights at Freddy's: Help Wanted](https://www.igdb.com/games/five-nights-at-freddys-help-wanted)**)
+* Special Editions, GOTY Editions (like **[Assassin's Creed: Origins - Gold Edition](https://www.igdb.com/games/assassins-creed-origins-gold-edition)** and **[The Witcher 3: Wild Hunt - Game of the Year Edition](https://www.igdb.com/games/the-witcher-3-wild-hunt-game-of-the-year-edition)**)
