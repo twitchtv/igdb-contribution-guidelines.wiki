@@ -16,7 +16,7 @@ _Translated:_ The English unofficial/fan or direct translation.
 
 For example, **ゼルダの伝説 ブレス オブ ザ ワイルド** is the Japanese title for **[The Legend of Zelda: Breath of the Wild](https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild)**.
 
-- Read more about Japanese games and spelling **HERE**.
+- Read more about Japanese games and spelling **[HERE](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)**.
 
 ## **Abbreviation**
 An abbreviation is a shortened form of a word or phrase.
