@@ -22,7 +22,7 @@ We allow multiple types of games on IGDB, depending on the release format or the
   [**Red Dead Redemption: Undead Nightmare**](https://www.igdb.com/games/red-dead-redemption-undead-nightmare)  
   [**Far Cry 3: Blood Dragon**](https://www.igdb.com/games/far-cry-3-blood-dragon)  
 
-- **Mod**: A mod that is more than a graphic or UI update to a game.  If you are unsure if the mod you are adding is acceptable, please refer back to [this](https://www.igdb.com/contribution_guidelines?page=whatcaniadd)  
+- **Mod**: A mod that is more than a graphic or UI update to a game.  If you are unsure if the mod you are adding is acceptable, please refer back to [this](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)  
   **Examples:**  
   [**Enderal: Forgotten Stories**](https://www.igdb.com/games/enderal-forgotten-stories)  
   [**Beyond Skyrim**](https://www.igdb.com/games/beyond-skyrim)  
