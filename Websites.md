@@ -19,3 +19,5 @@ Currently IGDB supports the following external websites:
 * Epic Store
 * GOG
 * Discord
+
+_Please do not add broken links, like a link to a Steam page that no longer exist. It's data that won't be useful to our contributors._
