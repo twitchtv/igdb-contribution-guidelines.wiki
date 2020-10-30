@@ -9,7 +9,7 @@ Duplicates (or ‘dupes’ as we call them) can come in many forms and sometimes
 
 It is worth noting that our warning will also take consideration of alternative titles.
 
-### INSERT DUPE PIC HERE
+![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/duplicates.png)
 
 If you do spot a dupe, let us know by getting in touch with us on Discord! We have a dedicated “database” channel where you can report them! If there is any doubt whether or not you’re unsure if a game should be added it’s always a good idea to check with the community.
 
