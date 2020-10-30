@@ -6,7 +6,7 @@ _**These types of adult games will not be accepted.**_
 
 * Games that includes rape and/or incest.
 * Lolicon/Shotacon (Sexual Content including minors).
-* Games that violate our **[content policies](https://www.igdb.com/content-policy)**.
+* Games that violate our **[content policy](https://www.igdb.com/content-policy)**.
 
 In very extreme cases, a game can be allowed if it is newsworthy and/or made a change in the gaming history because of the content/controversy. Sometimes games within the Visual Novel genre can have "Safe for Work (SFW)" versions that include lolicon/shotacon. These are allowed on IGDB.
 
