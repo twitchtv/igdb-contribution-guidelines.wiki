@@ -17,6 +17,7 @@ The game is currently unavailable to play. A date the game went offline is possi
 
 **Cancelled:**
 The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of **[Starcraft Ghost](https://www.igdb.com/games/starcraft-ghost)** never saw a full release (and probably never will :/ )
+
 All cancelled games added to IGDB must have the following data points: Title, Description, Companies. The canceled game must also have at least a cover or one screenshot.
 
 **Rumored:** 
