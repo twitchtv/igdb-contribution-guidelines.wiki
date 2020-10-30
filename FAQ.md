@@ -7,7 +7,7 @@ Your contribution will be reviewed within 24hrs (it usually only takes a couple 
 ℹ️ We usually do not review any contributions during the weekends and holidays. If you add/edit anything during that time, please take into consideration that it may take longer than 72 hours to have your contribution validated.
 
 ### What happens if my contribution gets rejected?
-You will get a notification saying that it's been 'discarded'. We try to give a reason via our comment system when discarding as well. 
+You will get a notification saying that it's been 'discarded'. We usually will give a reason via our comment system when discarding as well. 
 
 ### Why isn’t [game title] accepted in the database?
 If an edit ends up being rejected the reason is probably one of the following:
