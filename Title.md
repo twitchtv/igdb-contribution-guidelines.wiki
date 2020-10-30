@@ -1,4 +1,4 @@
-A title is the full generally North American English name of the game. Please provide a **full title in English where available** using [**Capital casing**](https://capitalizemytitle.com/), i.e.[](https://www.igdb.com/g/1oi)[Tom Clancy’s The Division](https://www.igdb.com/games/tom-clancy-s-the-division), not just _The Division_. As it appears on the original cover of a game, the game’s website, a publisher’s official site or store page, for example.
+A title is the full generally North American English name of the game. Please provide a **full title in English where available** using [**Capital casing**](https://capitalizemytitle.com/), i.e. [](https://www.igdb.com/g/1oi)**[Tom Clancy’s The Division](https://www.igdb.com/games/tom-clancy-s-the-division)**, not just **_The Division_**. As it appears on the original cover of a game, the game’s website, a publisher’s official site or store page, for example.
 
 > If the game has a subtitle or is an expansion etc. our standard is to write the full name with a
 > **: or -** depending on if it is already in the title.
@@ -15,9 +15,9 @@ A title is the full generally North American English name of the game. Please pr
 
 **Exceptions:**
 
-- If a word within a title contains a hyphen that overrides the existing naming convention. Example: [Counter-Strike: Global Offensive](https://www.igdb.com/games/counter-strike-global-offensive)
-- In the case of additional content, the naming convention rules resets itself after the hyphen. Example, it is acceptable for both the base game and the expansion title to contain a colon **:** [Resident Evil: Revelations 2 - Extra Episode 2: Little Miss](https://www.igdb.com/games/resident-evil-revelations-2-extra-episode-2-little-miss)
-- In the eventuality of further exceptions or special characters the title as it appears on cover overwrites all other rules. Example, the use of a full stop in [New Super Mario Bros. Wii](https://www.igdb.com/g/1oi)
+- If a word within a title contains a hyphen that overrides the existing naming convention. Example: **[Counter-Strike: Global Offensive](https://www.igdb.com/games/counter-strike-global-offensive)**
+- In the case of additional content, the naming convention rules resets itself after the hyphen. Example, it is acceptable for both the base game and the expansion title to contain a colon **:** **[Resident Evil: Revelations 2 - Extra Episode 2: Little Miss](https://www.igdb.com/games/resident-evil-revelations-2-extra-episode-2-little-miss)**
+- In the eventuality of further exceptions or special characters the title as it appears on cover overwrites all other rules. Example, the use of a full stop in **[New Super Mario Bros. Wii](https://www.igdb.com/g/1oi)**
 
 **Other Examples:**
 - Games with icons and emojis is something that we want to avoid as it can cause issues with IGDB.com and our API users. If you happen to have them in your game title, please add the game to IGDB without them. 
