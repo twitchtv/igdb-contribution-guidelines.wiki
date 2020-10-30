@@ -27,7 +27,7 @@
     * [Versions & Editions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions-&-Editions)
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
  * **Categorization**
-    * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Theme)
+    * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Themes)
     * [Genres](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [Keywords](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Keywords)
     * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
