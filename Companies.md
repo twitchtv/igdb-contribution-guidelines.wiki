@@ -8,11 +8,11 @@ The company (or person) that developed the game. The name can be found on their 
 
 ### Porting Developer
 When a developer joins forces with a 3rd party studio solely for the purpose of porting the game to a separate system.
-**Example:** _Feral Interactive_ is a studio specializing in Mac & Linux ports and helped to work on **Bioshock 2**.
+**Example:** _Feral Interactive_ is a studio specializing in Mac & Linux ports and helped to work on **[Bioshock 2](https://www.igdb.com/games/bioshock-2)**.
 
 ### Supporting Developer
 When a specific aspect of a game is outsourced to a 3rd party studio in order to help the development.
-**Example:** In **Bioshock 2**, _Digital Extreme_ helped develop the Multiplayer mode.
+**Example:** In **[Bioshock 2](https://www.igdb.com/games/bioshock-2)**, _Digital Extreme_ helped develop the Multiplayer mode.
 
 ### Platforms
 Each company type can be associated with a platform. This is especially relevant for Publishers or porting developers who may only be involved with specific platforms.
