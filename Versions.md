@@ -4,7 +4,7 @@ The general rules we go by to decide if a game version deserves its own page are
 
 _Is the gameplay different from the other games?_ 
 
-**Example:** **_[Harry Potter and the Philosopher’s Stone](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--3)_** _PS2 version_ is a 3rd person adventure game, while the **_[Game Boy Advance](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--1)_** _version_ is a top-down adventure game.
+**Example:** **[Harry Potter and the Philosopher’s Stone](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--3)** _PS2 version_ is a 3rd person adventure game, while the **[Game Boy Advance](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--1)** _version_ is a top-down adventure game.
 
 _Has the game been renamed differently for this platform?_ 
 
