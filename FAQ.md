@@ -18,6 +18,9 @@ If an edit ends up being rejected the reason is probably one of the following:
 ### I'm a game developer/publisher and I would like to own a specific game page on IGDB. Is this possible?
 It's currently not possible to own specific pages but we are hoping to look into this in the near future! 
 
+### Is it true that I need 10 upvotes from the community in order to get my contribution approved?
+No, this is false. Every single contribution will be validated within 24 hours, no matter the upvotes/downvotes.
+
 ***
 
 ### Talk to us in the comments!
