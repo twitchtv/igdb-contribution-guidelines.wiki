@@ -16,7 +16,7 @@ The game is in its early stages of development and incomplete in its features, b
 The game is currently unavailable to play. A date the game went offline is possible to add. For example, servers for the MMO **[WildStar](https://www.igdb.com/games/wildstar)** shut down in 2018 and is therefore no longer playable.
 
 **Cancelled:**
-The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of Starcraft Ghost never saw a full release (and probably never will :/ )
+The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of **[Starcraft Ghost](https://www.igdb.com/games/starcraft-ghost)** never saw a full release (and probably never will :/ )
 All cancelled games added to IGDB must have the following data points: Title, Description, Companies. The canceled game must also have at least a cover or one screenshot.
 
 **Rumored:** 
