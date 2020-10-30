@@ -19,6 +19,7 @@
     * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
 * **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
+        * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
     * [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description)
     * [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)
     * [Type](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Type)
@@ -26,7 +27,7 @@
     * [Versions & Editions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions-&-Editions)
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
  * **Categorization**
-    * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
+    * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Theme)
     * [Genres](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
     * [Keywords](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Keywords)
     * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
@@ -51,5 +52,4 @@
     * [Change date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-change-date)
     * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Websites)
 * **Other**
-    * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
     * [Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Add-a-user-review)
