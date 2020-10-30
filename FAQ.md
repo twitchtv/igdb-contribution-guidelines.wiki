@@ -1,4 +1,4 @@
-### What happens after I’ve contributed to a game?
+### What happens after I’ve submitted my contribution?
 Your contribution will be pending until it's been reviewed by an admin.
 
 ### How long does it take for my contribution to get accepted?
