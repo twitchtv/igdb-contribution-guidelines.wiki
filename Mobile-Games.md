@@ -1,3 +1,11 @@
-The definition of “Games” in the app stores is not in-line with IGDB’s guidelines = being on the app store alone does not qualify as a Mobile Game. The reason for that is that many games on the app stores may fall under Not Supported (such as gambling, fake, learning software etc..). Be careful when adding this kind of data point to the database. If you feel unsure, contact us beforehand.
+The definition of "games” on the mobile app stores does not align with IGDB’s guidelines. Having a title listed on the app store alone doesn't automatically mean that it will be allowed. The reason is that many games on the app stores may fall under **Not Supported** (such as gambling, fake, learning software etc.). Be careful when adding this kind of data. If you feel unsure, contact us beforehand.
 
 _Being listed on Google’s PlayStore or Apple’s AppStore is not a sufficient reason to be included on IGDB._
+
+**Examples of Mobile Games allowed on IGDB:**
+
+[Pokémon GO](https://www.igdb.com/games/pokemon-go)
+
+[Sonic Dash](https://www.igdb.com/games/sonic-dash)
+
+[Angry Birds](https://www.igdb.com/games/angry-birds)
