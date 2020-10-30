@@ -13,7 +13,7 @@ The game has been released in an early phase, bugs and features are still being 
 The game is in its early stages of development and incomplete in its features, but has been opened to the public. This stage can run in parallel with alpha and beta stages. An Early Access game is considered released and requires a release date, so users can rate and review it.
 
 **Offline:**
-The game is currently unavailable to play. A date the game went offline is possible to add. For example, servers for the MMO WildStar shut down in 2018 and is therefore no longer playable.
+The game is currently unavailable to play. A date the game went offline is possible to add. For example, servers for the MMO **[WildStar](https://www.igdb.com/games/wildstar)** shut down in 2018 and is therefore no longer playable.
 
 **Cancelled:**
 The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of Starcraft Ghost never saw a full release (and probably never will :/ )
