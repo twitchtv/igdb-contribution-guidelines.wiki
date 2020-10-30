@@ -13,7 +13,7 @@ Switch ports often deemed themselves “_different versions_” since a lot of u
 
 The two examples above should assist you in understanding whether or not it warrants to be a version vs a totally separate game however sometimes these issues are only really solvable by looking at them as a case by case basis.
 
-If you are interested in reading more on this topic, we wrote a [blog post](https://medium.com/igdb/keeping-track-of-gaming-through-history-e9e5f5ac367b) about it!
+If you are interested in reading more on this topic, we wrote a **[blog post](https://medium.com/igdb/keeping-track-of-gaming-through-history-e9e5f5ac367b)** about it!
 
 ***
 
