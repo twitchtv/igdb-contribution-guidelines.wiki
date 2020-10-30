@@ -2,4 +2,4 @@ A parent company controls the management and operation of another company, due t
 
 Select or fill in a parent company, if one exists for this company. If not, just leave this field empty.
 
-For example, Sony Interactive Entertainment is the parent company of [Santa Monica Studio](https://www.igdb.com/companies/sie-santa-monica-studio).
+For example, Sony Interactive Entertainment is the parent company of **[Santa Monica Studio](https://www.igdb.com/companies/sie-santa-monica-studio)**.
