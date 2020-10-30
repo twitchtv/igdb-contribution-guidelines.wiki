@@ -10,7 +10,7 @@ There are a lot of games out there and sometimes it can be tricky to find what t
 * Information straight from the developers or publishers are the best!
 * Take a look at various press kits. They are your friends!
 * Going to a company and editing their gameography is a great way to have a full in-depth set of data!
-Can’t find any games to edit? Check out our [Karma Hunters page](https://www.igdb.com/karma_hunters).
+Can’t find any games to edit? Check out our **[Karma Hunters page](https://www.igdb.com/karma_hunters)**.
 
 ### Karma Points
 For each contribution  made users earn a certain amount of Karma Points. Currently each data contributed equals 1 Karma. 
