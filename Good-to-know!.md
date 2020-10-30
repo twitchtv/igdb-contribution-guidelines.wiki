@@ -24,7 +24,12 @@ We do welcome games in all languages on IGDB. However, our standard is English a
 Today a lot of companies see DLC and Expansions as the same thing. If you’re not sure then ask for feedback from the community via our Discord!
 
 ### What is the difference between Series and Franchise?
--
+**Series:** One type of game, and the continuation of that. Games in a series should relate to each other.
+
+**Franchise:** Franchise is part of related media without being the same format. Being part of a franchise means that a medium can broaden. 
 
 ### What is the difference between Genres and Themes?
--
+**Genres:**
+
+
+**Themes:**
