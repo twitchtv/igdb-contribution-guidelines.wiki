@@ -15,12 +15,12 @@ However, changing the titles into Romaji is easier said than done as you can spe
 
 **Hepburn:** The Hepburn romanization is based on the pronunciation rather than the Japanese writing of the word.
 
-**Nihon-shiki:** Nippon-shiki is the most regular romanization systems, because it maintains a strict "one kana, two letters" form. Because it has unique forms for all of the kana homophones, it allows one to go back and forth between kana and romaji unambiguously.
+**Nihon-shiki:** Nippon-shiki is the most regular romanization system, because it maintains a strict "one kana, two letters" form. Because it has unique forms for all of the kana homophones, it allows one to go back and forth between kana and romaji unambiguously.
 
-**Kunrei-shiki:** Based slightly more on pronunciation rather than correspondance to kana.
+**Kunrei-shiki:** Based slightly more on pronunciation rather than correspondence to kana.
 
 **JSL:** It is designed for teaching spoken Japanese, and so, it follows Japanese phonemes fairly closely.
-When it comes to Japanese gaming titles it is best to follow the exact spelling of each word. It’s also good to avoid macrons (a bar over the letters to indicate long vowels) as they it can be hard and time-consuming to use while searching for a game.
+When it comes to Japanese gaming titles it is best to follow the exact spelling of each word. It’s also good to avoid macrons (a bar over the letters to indicate long vowels) as it can be hard and time-consuming to use while searching for a game.
 
 **Example:**
 **Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori** vs **Senkaiden Ni: TV Animation Senkaiden Hōshin Engi Yori**
@@ -39,6 +39,7 @@ The “bar” is not needed in the first title so in this case the original file
 * When it comes to Japanese gaming titles it is best to follow the exact spelling of each word.
 * Avoid macrons (a bar over the letters to indicate long vowels) and other spellings like that as they it can be hard and time-consuming to use while searching for a game.
 * Separate the words clearly and don't attach particles to certain words.
+
 **Example:** "Your Name" should be "Kimi no Namae" and not "Kimino Namae".
 
 _When it comes to particles, these versions are preferred:_
