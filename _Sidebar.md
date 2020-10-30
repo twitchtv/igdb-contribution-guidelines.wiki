@@ -33,7 +33,7 @@
     * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
     * [Player Perspectives](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Player-Perspectives)
     * [Game Modes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Modes)
-* **[Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Dates)**
+* **[Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date)**
 * **[Companies](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies)**
 * **[Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites)**
 * **[Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos)**
