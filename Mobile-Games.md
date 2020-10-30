@@ -4,8 +4,6 @@ _Being listed on Google’s PlayStore or Apple’s AppStore is not a sufficient 
 
 **Examples of Mobile Games allowed on IGDB:**
 
-[Pokémon GO](https://www.igdb.com/games/pokemon-go)
-
-[Sonic Dash](https://www.igdb.com/games/sonic-dash)
-
-[Angry Birds](https://www.igdb.com/games/angry-birds)
+* **[Pokémon GO](https://www.igdb.com/games/pokemon-go)**
+* **[Sonic Dash](https://www.igdb.com/games/sonic-dash)**
+* **[Angry Birds](https://www.igdb.com/games/angry-birds)**
