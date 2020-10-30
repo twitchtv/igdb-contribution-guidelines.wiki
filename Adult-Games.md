@@ -11,7 +11,7 @@ _**These types of adult games will not be accepted.**_
 In very extreme cases, a game can be allowed if it is newsworthy and/or made a change in the gaming history because of the content/controversy. Sometimes games within the Visual Novel genre can have "Safe for Work (SFW)" versions that include lolicon/shotacon. These are allowed on IGDB.
 
 ### Cover
-A cover can not contain full nudity or explicit sexual content. Characters with minimal clothing are fine as long as there isn't any nudity. It has to be safe for work (SFW). If you can't find a SFW cover, you can make a simple cover using the logo. If you are having trouble, feel free to reach out in the database channel on [Discord](https://discord.com/invite/igdb) for help.
+A cover can not contain full nudity or explicit sexual content. Characters with minimal clothing are fine as long as there isn't any nudity. It has to be safe for work (SFW). If you can't find a SFW cover, you can make a simple cover using the logo. If you are having trouble, feel free to reach out in the database channel on **[Discord](https://discord.com/invite/igdb)** for help.
 
 ### Screenshots
 Screenshots will not be allowed if they contain nudity or sexual acts. Even if the screenshot contains filtered nudity by using black bars or blurry effects, these will still not be accepted.
