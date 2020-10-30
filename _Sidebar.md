@@ -28,7 +28,7 @@
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
  * **Categorization**
     * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Themes)
-    * [Genres](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
+    * [Genres](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Genres)
     * [Keywords](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Keywords)
     * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
     * [Player Perspectives](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Player-Perspectives)
