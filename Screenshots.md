@@ -7,4 +7,5 @@ _The limit right now is 12 pictures._
 * Screenshots with explicit nudity and sexual content are not allowed.
 
 **Short image description**
-A good description is short and easy to understand even by a person who has not played the game.
+* A good description is short and easy to understand even by a person who has not played the game.
+* Please do not use any vulgar language like swear words or sexually suggestive text.
