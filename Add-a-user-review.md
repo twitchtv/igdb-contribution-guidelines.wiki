@@ -4,7 +4,7 @@ In order to get your review approved as fast as possible, you can take a look at
 
 * Even though IGDB's main language is English, you are allowed to use another language when writing your review.
 
-_Your review might take a bit longer to approve if we don't have knowledge in a certain language._
+**_Your review might take a bit longer to approve if we don't have knowledge in a certain language._**
 
 * A review can be as long or as short as you want it to be.
 * You are free to share your opinion. Critiquing a game or company is okay. However, refrain from hateful comments towards a specific individual, religion, sexual orientation and/or race.
