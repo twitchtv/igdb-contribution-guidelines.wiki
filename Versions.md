@@ -19,7 +19,7 @@ If you are interested in reading more on this topic, we wrote a blog post about 
 ### Parent Version
 If you run into a case where a game has multiple versions, use the following diagram to decide which version should be the parent version:
 
-### INSERT VERSION PIC HERE
+![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/parentversion.jpg)
 
 **The questions you want to ask are:**
 1. Does this version have the earliest release date?
