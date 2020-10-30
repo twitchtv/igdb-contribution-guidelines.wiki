@@ -1,6 +1,6 @@
-Please contact us as we accept this on a case by case basis. If there has been some kind of article or a hint from the game studio themselves, or there is a high chance that there will be a second game in the franchise, it is okay to add rumored and/or unreleased games to the database just be sure to select the status "rumored" when adding.
+It's important to be careful when adding a rumored/unreleased game to IGDB as there can be a risk for faulty data. Please do not add a game just because you believe that there will be one. There must be some kind of hint from either the media or directly from the game studio/publishers themselves. If you're adding a rumored game, make sure to add that status.
 
 **Example of a rumored game that is allowed:**
-* **Half-Life 3** has had multiple articles written about it and even some concept arts so it has been accepted.
+* **[Half-Life 3](https://www.igdb.com/games/half-life-3)** got accepted to the data as it had multiple articles written about it and even some concept art.
 
  A good rule of thumb is ‘**No name, no game**’. If there’s no title whatsoever, don’t add it to the database until there’s a title!
