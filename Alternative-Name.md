@@ -21,32 +21,32 @@ For example, **ゼルダの伝説 ブレス オブ ザ ワイルド** is the Jap
 ## **Abbreviation**
 An abbreviation is a shortened form of a word or phrase.
 
-* **Red Dead 2** is an abbreviation of **Red Dead Redemption 2**
-* **Witcher 3** is an abbreviation of **The Witcher 3: Wild Hunt**
-* **Crash 4** is an abbreviation of **Crash Bandicoot 4: It's About Time**
+* **Red Dead 2** is an abbreviation of **[Red Dead Redemption 2](https://www.igdb.com/games/red-dead-redemption-2)**
+* **Witcher 3** is an abbreviation of **[The Witcher 3: Wild Hunt](https://www.igdb.com/games/the-witcher-3-wild-hunt)**
+* **Crash 4** is an abbreviation of **[Crash Bandicoot 4: It's About Time](https://www.igdb.com/games/crash-bandicoot-4-its-about-time)**
 
 ## **Acronym**
 An acronym is a word or name formed from the initial components of a longer name or phrase, usually using individual initial letters.
 
-* **WoW** is an acronym for **World of Warcraft**
-* **PoE** is an acronym for **Pillars of Eternity**
-* **FF7** is an acronym for **Final Fantasy 7**
+* **WoW** is an acronym for **[World of Warcraft](https://www.igdb.com/games/world-of-warcraft)**
+* **PoE** is an acronym for **[Pillars of Eternity](https://www.igdb.com/games/pillars-of-eternity)**
+* **FF7** is an acronym for **[Final Fantasy 7](https://www.igdb.com/games/final-fantasy-vii)**
 
 ## **Alternative spelling**
 Alternative spelling is a title of the game that's too similar to be classified as an alternative title.
 Sometimes game names doesn't fall under our guidelines for titles and those can also be added here.
 
-* **Rock of Ages 3: Make & Break** has **Rock of Ages III: Make & Break** as an alternative spelling.
-* **KARDS - The WWII Card Game** is added as an alternative spelling as we want to follow our guidelines and go by **KARDS: The WWII Card Game** as the original title.
+* **[Rock of Ages 3: Make & Break](https://www.igdb.com/games/rock-of-ages-3-make-and-break)** has **Rock of Ages III: Make & Break** as an alternative spelling.
+* **KARDS - The WWII Card Game** is added as an alternative spelling as we want to follow our guidelines and go by **[KARDS: The WWII Card Game](https://www.igdb.com/games/kards-the-wwii-card-game)** as the original title.
 
 ## **Alternative title**
 A game can have a multitude of titles, a change that's different enough not to be an alternative spelling.
-* **Ratchet & Clank: Up Your Arsenal** has **Ratchet & Clank 3** as an alternative title.
+* **[Ratchet & Clank: Up Your Arsenal](https://www.igdb.com/games/ratchet-clank-up-your-arsenal)** has **Ratchet & Clank 3** as an alternative title.
 
 ## **European title**
 At IGDB we use the North American English title as the main name. Sometimes (and mostly for older games) titles can be different in Europe.
-* **X-COM: UFO Defense** was called **UFO: Enemy Unknown** in Europe.
+* **[X-COM: UFO Defense](https://www.igdb.com/games/x-com-ufo-defense)** was called **UFO: Enemy Unknown** in Europe.
 
 ## **Working title**
 A working title, sometimes called a production title or a tentative title, is the temporary title of a product or project used during its development.
-* **Dragon Ball Z: Kakarot** was only known as **Project Z** throughout most of its public development.
+* **[DRAGON BALL Z: KAKAROT](https://www.igdb.com/games/dragon-ball-z-kakarot)** was only known as **Project Z** throughout most of its public development.
