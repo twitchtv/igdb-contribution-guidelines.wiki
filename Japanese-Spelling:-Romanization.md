@@ -1,8 +1,8 @@
 The Japanese language is a complex language with different variations when it comes to spelling. You can write Japanese in:
-*** Hiragana**
-*** Katakana**
-*** Kanji**
-*** Romaji**
+* **Hiragana**
+* **Katakana**
+* **Kanji**
+* **Romaji**
 
 Since IGDB’s main page is in English, we should focus on giving all Japanese titles a romanized version, with their hiragana/kanji titles as alternative names. This is to make it easier for users who do not know the language.
 
