@@ -5,8 +5,9 @@ _If a game is accessible publicly that implies users should be able to rate and 
 
 **Platform**
 
-A platform is either the name of the console or the operating system of a computer or a mobile device, for example.
-**Example:** **Spore** has been released for Microsoft Windows (PC) and Mac, each with their individual release date info.
+A platform is either the name of the console or the operating system of a computer or a mobile device.
+
+* **Example:** **[Spore](https://www.igdb.com/games/spore)** has been released for Microsoft Windows (PC) and Mac, each with their individual release date info.
 
 **Date**
 
