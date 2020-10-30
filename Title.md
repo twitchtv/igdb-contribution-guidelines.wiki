@@ -27,5 +27,5 @@ A title is the full generally North American English name of the game. Please pr
 > This is a good example of how spelling can cause duplicates. The title can end up like:
 > - Guitar Hero Encore: Rocks the '80s
 > - Guitar Hero Encore: Rocks the 80's
-> - etc
+
 > The best way is to always **follow** the English cover and add the same title.
