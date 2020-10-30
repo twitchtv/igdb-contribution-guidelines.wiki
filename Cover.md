@@ -29,6 +29,8 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 
 Any cover can be edited in order to fit our ‘perfect cover’ standard. Partial editing is also acceptable as long as the new version is an improvement of the old upload. 
 
+**Note:** _If you want to upload a cover on a game page where a cover already exists, you can simply overwrite the old image by uploading a new. You do not have to remove the old cover and have that validated first!_
+
 If you have any further questions or concerns about contributing covers, please reach out to us on [Discord](https://discord.gg/R39tttj) and we will do our best to help you out.
 
 ---
