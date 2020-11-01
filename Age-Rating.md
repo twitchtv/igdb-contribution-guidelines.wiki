@@ -21,3 +21,7 @@ The PEGI rating seeks to give guidance about the age-appropriateness and suitabi
 
 **Synopsis:**
 * Add the official PEGI synopsis, if given.
+
+***
+
+**Please do not add any age ratings from PEGI or ESRB if the game has not officially been rated by them.**
