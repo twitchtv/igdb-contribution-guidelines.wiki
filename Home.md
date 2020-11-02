@@ -1,4 +1,4 @@
-# Hello Contributor!
+# Hello Contributor!!
 
 So you’ve decided to join IGDB’s mission of monumental proportions: filling the database with quality information and making it become the single source of truth in gaming? We thank YOU for your contribution! 
 
