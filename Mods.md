@@ -6,8 +6,8 @@ Most mods will be accepted as long as they don't break any rules.
 **For unofficial mods, do not add any links that go to any download sources. This is not allowed on IGDB.**
 
 **Examples of mods that are allowed:**
-* **[ElDewrito](https://www.igdb.com/games/eldewrito target=_blank)**
-* **[AM2R: Return of Samus](https://www.igdb.com/games/am2r-return-of-samus target="_blank")**
+* **[ElDewrito](https://www.igdb.com/games/eldewrito)**
+* **[AM2R: Return of Samus](https://www.igdb.com/games/am2r-return-of-samus)**
 
 **Example of a mod that is not allowed:**
-* **[Blood Moon: Manhunt](https://www.moddb.com/mods/blood-moon-manhunt target="_blank")**
+* **[Blood Moon: Manhunt](https://www.moddb.com/mods/blood-moon-manhunt)**
