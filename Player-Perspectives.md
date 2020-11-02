@@ -1,12 +1,12 @@
 Player perspectives state the view of the player. 
 
-### **Aural/Audio**
+### **Auditory**
 
 The game can be played with no or very few visuals. It uses sounds instead.
 
 * **Example:** **[Papa Sangre](https://www.igdb.com/games/papa-sangre)** has minimal visuals for the player to view and could be rather considered as a game with an aural perspective.
 
-### **Bird View**
+### **Bird View/Isometric**
 
 The player’s perspective is similar to that of a bird, an elevated view of the ground and objects from above.
 
