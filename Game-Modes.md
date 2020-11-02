@@ -14,3 +14,6 @@ A game mode that supports only one player (online or offline).
 
 ### **Split Screen**
 The game can be played by multiple players at the same time on the same screen.
+
+### **Battle Royale**
+A game is an online multiplayer video game genre that blends the survival, exploration, and scavenging elements of a survival game with last-man-standing gameplay. This can also be a game mode.
