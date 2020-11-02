@@ -34,3 +34,9 @@ The game is text-based and uses little to no graphics.
 The player’s perspective is fixed at a distance slightly above and behind the playable character as if the view of a person behind them.
 
 * **Example:** **[Dark Souls](https://www.igdb.com/games/dark-souls)** allows the player to view their playable character as if from behind and slightly above them.
+
+### **Virtual Reality**
+
+The game is played using a Virtual Reality headset. It can either be the full game or a game mode.
+
+* **Example:** **[SUPERHOT VR](https://www.igdb.com/games/superhot-vr)** 
