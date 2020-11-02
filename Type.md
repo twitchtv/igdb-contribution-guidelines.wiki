@@ -31,3 +31,10 @@ We allow multiple types of games on IGDB, depending on the release format or the
   **Examples:**   
   [**The Walking Dead: Episode 1 - A New Day**](https://www.igdb.com/games/the-walking-dead-episode-1-a-new-day)  
   [**Life Is Strange 2: Episode 4 - Faith**](https://www.igdb.com/games/life-is-strange-2-episode-4-faith)  
+
+- **Season**: A season is an expansion of a game where gameplay has been updated or changed in order to keep it fresh. This also includes new scenarios, characters or story based on that specific season. A season usually have a schedule where it begins and where it ends.   
+  **Examples:**   
+**[Apex Legends: Season 2](https://www.igdb.com/games/apex-legends-season-2)**
+**[Fortnite: Season 4](https://www.igdb.com/games/fortnite-season-4)**
+
+**Note:** Not to be confused with episodic games that becomes a 'Season' when bundled together to complete the game.  
