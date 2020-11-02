@@ -2,12 +2,12 @@
 Your contribution will be pending until it's been reviewed by an admin.
 
 ### How long does it take for my contribution to get accepted?
-Your contribution will be reviewed within 24hrs (it usually only takes a couple of hours, if not less). You will get a notification when your contribution have been accepted.
+Your contribution will be reviewed within 24hrs (it usually only takes a couple of hours, if not less). You will get a notification on IGDB when your contribution have been accepted.
 
 ℹ️ We usually do not review any contributions during the weekends and holidays. If you add/edit anything during that time, please take into consideration that it may take longer than 72 hours to have your contribution validated.
 
 ### What happens if my contribution gets rejected?
-You will get a notification saying that it's been 'discarded'. We usually will give a reason via our comment system when discarding as well. 
+You will get a notification on IGDB saying that it's been 'discarded'. We usually will give a reason via our comment system when discarding as well. 
 
 ### Why isn’t [game title] accepted in the database?
 If an edit ends up being rejected the reason is probably one of the following:
@@ -24,5 +24,5 @@ No, this is false. Every single contribution will be validated within 24 hours, 
 ***
 
 ### Talk to us in the comments!
-We now have a comments feature that's connected with the change page of the contribution you make. After creating your edit, you can click the validation notification that pops up, or scroll down to the bottom of the game page and click 'previous changes'.
+We have a comments feature that's connected with the change page of the contribution you make. After creating your edit, you can click the validation notification that pops up, or scroll down to the bottom of the game page and click 'previous changes'.
 There you will be able to leave a comment with your edit. Maybe you have something you want to explain or ask an Admin? You can do that here! You will also be able to get a comment/question from an Admin regarding your contribution.
