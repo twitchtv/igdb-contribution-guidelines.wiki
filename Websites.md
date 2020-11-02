@@ -3,21 +3,27 @@ Websites of the game are any of its official sites that have been created by the
 _Whenever possible, use english pages for store links and always use official links._
 
 Currently IGDB supports the following external websites:
-* Official Website
-* Wikipedia
-* Official Wiki
-* Facebook
-* Twitter
-* Instagram
-* SubReddit
-* Twitch
-* Youtube
+
+### Store links
 * Steam
-* Itch.io
-* Google Play Store
-* iOS App Store
-* Epic Store
 * GOG
+* Epic Store
+* Google Play
+* App Store (iPhone)
+* App Store (iPad)
+* Itch
+
+### Social Links
+
+* Official Website
+* Twitch
+* YouTube
+* Facebook
+* Twitter 
+* Instagram
 * Discord
+* Subreddit
+* Wikia
+* Wikipedia
 
 _Please do not add broken links, like a link to a Steam page that no longer exist. It's data that won't be useful to our contributors._
