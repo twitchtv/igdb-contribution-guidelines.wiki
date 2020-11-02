@@ -12,7 +12,7 @@ There are a lot of games out there and sometimes it can be tricky to find what t
 * Going to a company and editing their gameography is a great way to have a full in-depth set of data!
 Can’t find any games to edit? Check out our **[Karma Hunters page](https://www.igdb.com/karma_hunters)**.
 
-### Karma Points
+### [Karma Points](https://www.igdb.com/karma_hunters)
 For each contribution  made users earn a certain amount of Karma Points. Currently each data contributed equals 1 Karma. 
 **Example:** If you add 2 screenshots, you’ll receive 2 Karma Points. Adding 1 screenshot and 1 release date will give you the same amount of points. 
 
