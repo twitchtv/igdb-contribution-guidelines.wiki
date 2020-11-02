@@ -20,5 +20,5 @@ The game’s development has been canceled during its production and will not be
 
 All cancelled games added to IGDB must have the following data points: Title, Description, Companies. The canceled game must also have at least a cover or one screenshot.
 
-**Rumored:** 
+**[Rumored](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased):** 
 The game has been rumored or leaked by multiple media sources. This tends to happen around big events such as E3 or through job postings by a developer/publisher. Typically only a title will exist for these games.
