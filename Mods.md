@@ -9,6 +9,5 @@ Most mods will be accepted as long as they don't break any rules.
 * **[ElDewrito](https://www.igdb.com/games/eldewrito)**
 * **[AM2R: Return of Samus](https://www.igdb.com/games/am2r-return-of-samus)**
 
-**Examples of mods that are not allowed:**
-* **[Brutal DOOM](https://www.moddb.com/mods/brutal-doom)**
+**Example of a mod that is not allowed:**
 * **[Blood Moon: Manhunt](https://www.moddb.com/mods/blood-moon-manhunt)**
