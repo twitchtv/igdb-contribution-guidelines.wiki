@@ -14,7 +14,7 @@ If a game has a title in multiple languages including English, then please use t
 
 _Please do not use fan translations or google translations as main titles._
 
-We do welcome games in all languages on IGDB. However, our standard is English and that is why we want descriptions and summaries to be in English if possible.
+We do welcome games in all languages on IGDB. However, our standard is American English and that is why we want descriptions and summaries to be in English if possible.
 
 ### What is the difference between a DLC and an Expansion?
 **DLC (Downloadable Content):** This is a broad term for additional parts of a game that you can obtain online and that automatically will be added to your game after downloaded. It’s usually reserved for official content from the original company. DLC tends to be smaller than expansions and is often small content added to the base game. This is not the same as cosmetic packs.
