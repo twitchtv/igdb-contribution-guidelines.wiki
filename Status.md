@@ -1,7 +1,7 @@
 Here you can assign a status to a game, e.g. if it has been canceled or if an MMO game is no longer available. You can consult the game’s official website to verify a game’s status.
 
 **Empty:**
-Default option. The game has been released.
+Default option. If no other status fits the game, leave this blank. A released game should always have this field empty.
 
 **ALPHA:**
 The game has been released to a limited public. It is playable but is lacking a lot of features that would make it finished. This stage takes place before beta.
