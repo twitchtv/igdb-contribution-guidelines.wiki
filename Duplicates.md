@@ -11,6 +11,6 @@ It is worth noting that our warning will also take consideration of alternative 
 
 ![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/duplicates.png)
 
-If you do spot a dupe, let us know by getting in touch with us on **[Discord](https://discord.com/invite/igdb)**! We have a dedicated “database” channel where you can report them! If there is any doubt whether or not you’re unsure if a game should be added it’s always a good idea to check with the community.
+If you do spot a dupe, let us know by getting in touch with us on **[Discord](https://discord.com/invite/igdb)**! We have a dedicated “duplicate” channel where you can report them! If there is any doubt whether or not you’re unsure if a game should be added it’s always a good idea to check with the community (specifically the database channel).
 
 When reporting a dupe, please send both links so we can do a proper research. When a dupe has been taken care of we will mark your message with a checkmark. If you don’t see such icon within a few days, please re-post the duplicate entry.
