@@ -10,4 +10,4 @@ Most mods will be accepted as long as they don't break any rules.
 * **[AM2R: Return of Samus](https://www.igdb.com/games/am2r-return-of-samus)**
 
 **Example of a mod that is not allowed:**
-* **[Blood Moon: Manhunt](https://www.moddb.com/mods/blood-moon-manhunt)**
+* **[Blood Moon: Manhunt](https://www.moddb.com/mods/blood-moon-manhunt target=new)**
