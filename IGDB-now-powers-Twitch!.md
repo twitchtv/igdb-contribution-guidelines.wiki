@@ -17,4 +17,4 @@ Contact Twitch support
 IGDB has no control over a specific category's follower count. We recommend reaching out to Twitch support.
 
 **Additional questions?**  
-Come join us in our Discord and we would be happy to help!
+Come join us in our [discord](https://discord.gg/igdb) and we would be happy to help!
