@@ -27,3 +27,5 @@ For each contribution  made users earn a certain amount of Karma Points. Current
 **Example:** If you add 2 screenshots, you’ll receive 2 Karma Points. Adding 1 screenshot and 1 release date will give you the same amount of points. 
 
 By gaining Karma, you as a user have the choice to climb the contribution leaderboard and at the same time increase your trust factor.
+
+![IGDB Logo](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/logo.png?raw=true) 
