@@ -12,6 +12,7 @@ A title is the full generally North American English name of the game. Please pr
 ⚠️ If you find a game online (for example on Steam) that has a title that doesn't follow our guidelines (like KARDS - The WWII Card Game) we still encourage you to change it into our standard. You can add the original title as an 'alternative spelling' under our Alternative titles option. That way users will be able to find the game easier in search!
 
 ⚠️ We don't allow ™ or ® in the title.
+
 ⚠️ Please do not add year in the title. A year is added to release dates only. 
 
 **Exceptions:**
