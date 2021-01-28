@@ -3,7 +3,9 @@ Being listed on modDB or NexusMods is not a sufficient reason to be included on 
 
 Most mods will be accepted as long as they don't break any rules.
 
-**For unofficial mods, do not add any links that go to any download sources. This is not allowed on IGDB.**
+**For unofficial mods, do not add any links that go to any illegal download sources. This is not allowed on IGDB.**
+
+*_Linking to big, reliable sources such as [Moddb](http://www.moddb.com) is OK._
 
 **Examples of mods that are allowed:**
 * **[ElDewrito](https://www.igdb.com/games/eldewrito)**
