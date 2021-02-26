@@ -1,3 +1,8 @@
+### I want to add a new game! Where do I submit my contribution? 
+1. Go to [IGDB.com](https://www.igdb.com/discover) 
+2. Click Games (you'll find it at the top of the page, next to the search bar)
+3. Click + Add Game
+
 ### What happens after I’ve submitted my contribution?
 Your contribution will be pending until it's been reviewed by an admin.
 
