@@ -3,6 +3,7 @@
 * **Introduction**
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [IGDB now powers Twitch!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB-now-powers-Twitch!)
+    * [The TLDR List](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/)
 * **What can I add?**
     * [Good to know!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Good-to-know!)
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
