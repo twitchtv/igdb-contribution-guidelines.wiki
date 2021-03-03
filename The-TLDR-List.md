@@ -2,7 +2,7 @@ We decided to compile this quick list of information that can help speed up the 
 
 **Name:** A game title should have a clean name without any platform or release date info next to it (_e.g. Batman (SNES) (1992)_)
 
-**Cover:** See our requirements for covers here.
+**Cover:** See our requirements for covers [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover).
 It’s not always easy to find the perfect cover for the game you’re contributing to. For the times when you have to pick, make sure the ratio is correct (3x4) and that the cover has a logo of the title. We prefer a perfect ratio to a perfect resolution (as long as it’s not super blurry). 
 
 **Uploading a Cover:** If you want to upload a new cover for a game that already has one, you do not have to remove the old one first. Simply upload the new image to replace the old one!
