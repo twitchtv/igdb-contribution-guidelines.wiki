@@ -5,6 +5,8 @@ We decided to compile this quick list of information that can help speed up the 
 **Cover:** See our requirements for covers here.
 It’s not always easy to find the perfect cover for the game you’re contributing to. For the times when you have to pick, make sure the ratio is correct (3x4) and that the cover has a logo of the title. We prefer a perfect ratio to a perfect resolution (as long as it’s not super blurry). 
 
+**Uploading a Cover:** If you want to upload a new cover for a game that already has one, you do not have to remove the old one first. Simply upload the new image to replace the old one!
+
 **Description & Story:** The description and the story should not have the same type of information. A description should summarize the game’s theme, genre and special features without being opinionated. The ‘story’ should be a quick summary of the game plot (like what you see on the back of a game box). 
 
 **Series:** There needs to be multiple entries of the same game family in order for the title to have a series. If you’re adding a game without a previous or upcoming title, then leave the ‘series’ tab blank.
