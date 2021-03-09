@@ -22,7 +22,7 @@
         * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
     * [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description)
     * [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)
-    * [Type](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Type)
+    * [Types](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types)
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status)
     * [Editions (Versions)](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Editions-(Currently-called-Versions-on-IGDB))
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
