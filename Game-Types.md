@@ -1,6 +1,11 @@
 _We allow multiple types of games on IGDB, depending on the release format or the requirements on a base game._
 ***
 
+### Important: Please do not change fan games/unofficial games at this point. We are working on a solution for this but until it’s been finalized, let these types stay as versions. Thank you! 
+
+***
+
+
 ### Main Game
 
 The primary game itself. Sometimes also referred to as a Base game. This is the option by default. 
