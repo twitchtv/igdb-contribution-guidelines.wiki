@@ -24,7 +24,7 @@
     * [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)
     * [Type](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Type)
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status)
-    * [Editions (Versions)](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions-&-Editions)
+    * [Editions (Versions)](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Editions-(Currently-called-Versions-on-IGDB))
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
  * **Categorization**
     * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Themes)
