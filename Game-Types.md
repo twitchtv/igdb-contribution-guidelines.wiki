@@ -1,0 +1,146 @@
+_We allow multiple types of games on IGDB, depending on the release format or the requirements on a base game._
+***
+
+### Main Game
+
+The primary game itself. Sometimes also referred to as a Base game. This is the option by default. 
+
+***
+### Bundle 
+
+A compilation of several games into one.
+
+**Examples:**
+
+* [The Orange Box](https://www.igdb.com/games/the-orange-box) contains several titles from Valve.
+* [Rare Replay](https://www.igdb.com/games/rare-replay) compiles all the past games from Rare in one package.
+
+***
+### DLC/Add-on
+
+A small piece of additional content but still sizable enough to increase the life-span of a game (by adding new levels/missions, characters, feature or storyline).
+
+_*This is not the same as cosmetic packs, which we discourage from adding._
+
+Sometimes you might come across downloadable ‘game modes’. In most cases, this is the same as a DLC and should be treated as such. In rare cases a game mode could also be an expansion depending on the size.
+
+**Examples:**
+
+* [Mass Effect 2: Lair of the Shadow Broker](https://www.igdb.com/games/mass-effect-2-lair-of-the-shadow-broker)
+* [Two Point Hospital: Pebberly Island](https://www.igdb.com/games/two-point-hospital-pebberley-island)
+
+***
+
+### Episode
+
+An episode (typically of shorter length), is released as an installment to continue a larger story. Episodic games differ from conventional video games in that they often contain less content but are developed on a more frequent basis.
+*Not every game with “episode” in the title will fit this type.
+
+**Examples:**
+
+* [The Walking Dead: Episode 1 - A New Day](https://www.igdb.com/games/the-walking-dead-episode-1-a-new-day)
+* [Life Is Strange 2: Episode 4 - Faith](https://www.igdb.com/games/life-is-strange-2-episode-4-faith)
+
+***
+### Expanded Game 
+
+An expanded Game is usually a re-release with additional content added to it. The main game mostly stays the same, but could get increased gameplay in the shape of alternative endings, additional characters, added quests etc. An expanded game can also be referred to as an “_**enhanced game**_”.
+
+**Examples:**
+
+* [Persona 5 Royal](https://www.igdb.com/games/persona-5-royal)
+* [Catherine: Full Body](https://www.igdb.com/games/catherine-full-body)
+* [Monster Hunter Generations Ultimate](https://www.igdb.com/games/monster-hunter-generations-ultimate)
+
+***
+### Expansion 
+
+A significant piece of additional content, typically adding a lot of content or story to the base game (TLDR: it expands the game and makes it larger).
+
+**Examples:**
+
+* [The Witcher 3: Wild Hunt - Blood and Wine](https://www.igdb.com/games/the-witcher-3-wild-hunt-blood-and-wine)
+* [World of Warcraft: The Burning Crusade](https://www.igdb.com/games/world-of-warcraft-the-burning-crusade)
+
+***
+### Fork 
+
+A fork is when a developer makes a copy of other open source games and starts independent development on it, creating a separate and distinct piece of work.
+
+**Examples:**
+
+* [Xonotic](https://www.igdb.com/games/xonotic)
+
+***
+### Mod
+
+A mod or “modification” is when a player or fan makes an alteration of a video game that changes how the game looks or behaves. Mods can range from small tweaks to complete overhauls and can extend the replay value of the game. 
+
+_*If you are unsure if the mod you are adding is acceptable, please refer back to this._
+
+**Examples:**
+
+* [Enderal: Forgotten Stories](https://www.igdb.com/games/enderal-forgotten-stories)
+* [Beyond Skyrim](https://www.igdb.com/games/beyond-skyrim)
+
+***
+### Port
+
+A port can be a re-release of a game, or a completely separate game entirely. There are two main scenarios:
+
+**At launch:** This is often the case for games releasing across many different platforms (Home console and Handheld) where it is marketed as the same game but really can be completely different (engine, graphics, player perspective, companies involved..)
+
+**Post launch:** This is generally the case for new console launches, Nintendo Switch or VR.
+
+_*Please note that not all VR games are ports._
+
+**Examples:**
+
+* [Call of Duty 4: Modern Warfare](https://www.igdb.com/games/call-of-duty-4-modern-warfare) was released day 1 on [Wii](https://www.igdb.com/games/call-of-duty-modern-warfare-reflex-edition--1), [Nintendo DS](https://www.igdb.com/games/call-of-duty-4-modern-warfare-nintendo-ds), and [Mobile Phones](https://www.igdb.com/games/call-of-duty-4-modern-warfare-mobile).	
+* [Harry Potter and the Sorcerer's Stone](https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone) for PlayStation also had releases on [Game Boy Advance](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--1), [Game Boy Color](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone), and [PC/Mac](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--2), all separate versions.
+* [Genma Onimusha](https://www.igdb.com/games/genma-onimusha) was a later port from PS2 to Xbox.
+* [DOOM on Switch](https://www.igdb.com/games/doom--1) was released later with new controls and modes.
+
+***
+### Remake
+
+A Remake is when developers retain the plot, characters, setting etc from an original game and rebuild it from the ground up, making it a brand new game. That usually includes new controls, new features, new engine and new assets.
+
+**Examples:**
+
+* [Resident Evil 2](https://www.igdb.com/games/resident-evil-2--1)
+* [Final Fantasy VII Remake](https://www.igdb.com/games/final-fantasy-vii-remake)
+* [MediEvil](https://www.igdb.com/games/medievil--1)
+
+
+***
+### Remaster
+
+The focus on a remaster is presentation. It’s usually a re-release on a platform for newer generations and comes with things like HD graphics, sound upgrade (re-recorded voice tracks and soundtracks), updated models etc. 
+
+**Examples:**
+
+* [Final Fantasy X-2 HD Remaster](https://www.igdb.com/games/final-fantasy-x-2-hd-remaster)
+* [Commando 2 HD Remaster](https://www.igdb.com/games/commandos-2-hd-remaster)
+
+***
+### Season 
+
+A season is an expansion of a game where gameplay has been updated or changed in order to keep it fresh. This also includes new scenarios, characters or a story based on that specific season. A season usually has a schedule where it begins and where it ends.
+
+**Examples:**
+
+* [Apex Legends: Season 2](https://www.igdb.com/games/apex-legends-season-2)
+* [Fortnite: Season 4](https://www.igdb.com/games/fortnite-season-4)
+
+_*Not to be confused with episodic games that become a 'Season' when bundled together to complete the game._
+
+
+***
+### Standalone Expansion
+A standalone expansion is a title that expands a story or uses the same engine without requiring the main game to be played or owned. 
+
+**Examples:**
+
+* [Red Dead Redemption: Undead Nightmare](https://www.igdb.com/games/red-dead-redemption-undead-nightmare)
+* [Far Cry 3: Blood Dragon](https://www.igdb.com/games/far-cry-3-blood-dragon)
