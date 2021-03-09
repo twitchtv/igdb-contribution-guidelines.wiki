@@ -15,7 +15,6 @@
     * [Game Jams/Student Projects](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Jams-&-Student-Projects)
 * **What do I do with?**
     * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
-    * [Versions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions)
     * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
     * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
 * **General**
@@ -25,7 +24,7 @@
     * [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)
     * [Type](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Type)
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status)
-    * [Versions & Editions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions-&-Editions)
+    * [Editions (Versions)](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Versions-&-Editions)
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
  * **Categorization**
     * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Themes)
