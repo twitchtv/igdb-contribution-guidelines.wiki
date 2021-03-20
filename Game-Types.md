@@ -53,6 +53,10 @@ An episode (typically of shorter length), is released as an installment to conti
 
 An expanded Game is usually a re-release with additional content added to it. The main game mostly stays the same, but could get increased gameplay in the shape of alternative endings, additional characters, added quests etc. An expanded game can also be referred to as an “_**enhanced game**_”.
 
+Also note that an expanded game should come with multiple updates at once and it should include content that can't be bought or downloaded outside of that version. If a game comes with downloadable DLCs, it should probably be a bundle rather than an Expanded Game. Also make sure to not confuse Expanded game with ports. 
+
+Persona 5 Royal is a perfect example of an Expanded Game. The main game stayed the same, but they added multiple things such as more gameplay, new characters, new places and a big expanded story that can't be found in a DLC or expansion.
+
 **Examples:**
 
 * [Persona 5 Royal](https://www.igdb.com/games/persona-5-royal)
