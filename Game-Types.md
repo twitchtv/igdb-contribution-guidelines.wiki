@@ -20,6 +20,8 @@ A compilation of several games into one.
 * [The Orange Box](https://www.igdb.com/games/the-orange-box) contains several titles from Valve.
 * [Rare Replay](https://www.igdb.com/games/rare-replay) compiles all the past games from Rare in one package.
 
+**Please note that a bundle should be games only. A set that comes with a game, a soundtrack, a figure etc should be marked as an edition and not as a bundle.**
+
 ***
 ### DLC/Add-on
 
