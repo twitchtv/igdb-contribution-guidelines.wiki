@@ -10,7 +10,7 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - The US English title, when available
     - If a US English title isn’t available, the original release title is fine
 - Official game logos, when available
-    - Official game logos can usually be found on sources such as a game’s homepage, presskit, or social media accounts
+    - Official game logos (aka the title) can usually be found on sources such as a game’s homepage, presskit, or social media accounts
 - The game title must appear on the cover and be the largest text on the cover
     - Example: Showing an event/mode/character/update such as “Season 1” on a cover is preferred, but this should be smaller than the original title of the game
     - IGDB supports game seasons, expansions, and alternate game editions. Please make sure that you’re adding the correct cover to the correct version of the game!
