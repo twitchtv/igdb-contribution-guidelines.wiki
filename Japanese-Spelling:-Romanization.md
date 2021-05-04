@@ -15,7 +15,7 @@ However, changing the titles into Romaji is easier said than done as you can spe
 
 **Hepburn:** The Hepburn romanization is based on the pronunciation rather than the Japanese writing of the word.
 
-**Nihon-shiki:** Nippon-shiki is the most regular romanization system, because it maintains a strict "one kana, two letters" form. Because it has unique forms for all of the kana homophones, it allows one to go back and forth between kana and romaji unambiguously.
+**Nihon-shiki:** Nihon-shiki is the most regular romanization system, because it maintains a strict "one kana, two letters" form. Because it has unique forms for all of the kana homophones, it allows one to go back and forth between kana and romaji unambiguously.
 
 **Kunrei-shiki:** Based slightly more on pronunciation rather than correspondence to kana.
 
