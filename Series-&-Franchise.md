@@ -10,4 +10,4 @@ Is the game a part of a franchise? Franchises typically are not exclusive to gam
 
 **[Animal Crossing: New Horizons](https://www.igdb.com/games/animal-crossing-new-horizons)** is a part of the franchise _Animal Crossing_. Not only are there multiple games in the series, but Animal Crossing also got an animated movie in Japan + has an extensive catalogue of merchandise.
 
-**[The Last of Us](https://www.igdb.com/games/the-last-of-us)** has grown so large in popularity that it has become a franchise thanks to the success of the games. TLOU now has other media entries, such as a comic book mini-series and a planned television series making it larger than just a video game medium.
+**[The Last of Us](https://www.igdb.com/games/the-last-of-us)** has grown so large in popularity that it has become a franchise thanks to the success of the games. TLOU now has other media entries, such as a comic book mini-series and a planned television series. This makes it larger than just a video game medium.
