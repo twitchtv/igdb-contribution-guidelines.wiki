@@ -139,7 +139,7 @@ The focus on a remaster is presentation. It’s usually a re-release on a platfo
 
 A season is an expansion of a game where gameplay has been updated or changed in order to keep it fresh. This also includes new scenarios, characters or a story based on that specific season. A season usually has a schedule where it begins and where it ends.
 
-**Please note that 'Timed Events' that takes place over a shorter period of time does not qualify as a season. We will not accept 'Timed Events' at this point since we have no way of organizing that data.**
+**Please note that 'Timed Events' that takes place over a shorter period of time does not qualify as a season. We currently don't accept 'Timed Events' as we have no good way of organizing this data.**
 
 **Examples:**
 
