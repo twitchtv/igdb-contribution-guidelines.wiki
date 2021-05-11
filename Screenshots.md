@@ -5,6 +5,7 @@ _The limit right now is 12 pictures._
 * Make sure that the screenshots are of high quality.
 * There should be no 3rd party watermarks on the images.
 * Screenshots with explicit nudity and sexual content are not allowed.
+* Make sure that the screenshots comes from the original game with the original graphics. A few images from mods that graphically enhance the game is fine. However, it can't be a representation for the whole game page. 
 
 **Short image description**
 * A good description is short and easy to understand even by a person who has not played the game.
