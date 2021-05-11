@@ -14,6 +14,7 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - The game title must appear on the cover and be the largest text on the cover
     - Example: Showing an event/mode/character/update such as “Season 1” on a cover is preferred, but this should be smaller than the original title of the game
     - IGDB supports game seasons, expansions, and alternate game editions. Please make sure that you’re adding the correct cover to the correct version of the game!
+- We prefer the US/NA official artwork, when available. If nothing else exists then any official artwork is fine. This is good to think about when/if making your own cover.
 - No region or platform specific logos<sup>1</sup>
     - Example: Age ratings, platform icons, publishers, etc.
 
