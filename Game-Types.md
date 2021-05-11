@@ -139,13 +139,14 @@ The focus on a remaster is presentation. It’s usually a re-release on a platfo
 
 A season is an expansion of a game where gameplay has been updated or changed in order to keep it fresh. This also includes new scenarios, characters or a story based on that specific season. A season usually has a schedule where it begins and where it ends.
 
+**Please note that 'Timed Events' that takes place over a shorter period of time does not qualify as a season. We will not accept 'Timed Events' at this point since we have no way of organizing that data.**
+
 **Examples:**
 
 * [Apex Legends: Season 2](https://www.igdb.com/games/apex-legends-season-2)
 * [Fortnite: Season 4](https://www.igdb.com/games/fortnite-season-4)
 
 _*Not to be confused with episodic games that become a 'Season' when bundled together to complete the game._
-
 
 ***
 ### Standalone Expansion
