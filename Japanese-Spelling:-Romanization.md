@@ -8,6 +8,8 @@ Since IGDB’s main page is in English, we should focus on giving all Japanese t
 
 With a romanized version, we mean the original title written in Non-Japanese letters. Please do not use unofficial/fan translated titles. Those titles can be added under "_Alternative Titles_".
 
+Romanized Japanese titles should follow IGDB guidelines (see Titles for more information) and specific Stylized titles should be added as an _Alternative Titles_.
+
 One day when IGDB is localized in Japanese, the titles will mainly be in kanji/hiragana with romaji as the alternative title.
 
 Sometimes Japanese video games end up in the West with another title, often in English. The English version should always be the main title.
