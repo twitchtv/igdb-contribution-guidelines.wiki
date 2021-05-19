@@ -141,9 +141,12 @@ _**Title examples:**_
 * **KOF** Chronicle ー **Correct**
 * **ＫＯＦ** Chronicle ー _Incorrect_
 
-### [テッサたんのアブない！？誘惑日誌](https://www.igdb.com/games/tessa-tan-no-abunai-yuuwaku-nisshi)
-* Tessa-tan no Abunai **!?** Yuuwaku Nisshi ー **Correct**
-* Tessa-tan no Abunai **！？** Yuuwaku Nisshi ー _Incorrect_
+### [美少女戦士セーラームーンS: 場外乱闘！？主役争奪戦](https://www.igdb.com/games/tessa-tan-no-abunai-yuuwaku-nisshi)
+* Bishoujo Senshi Sailor Moon S: Juugai Rantou **!?** Shuyaku Soudatsusen ー **Correct**
+* Bishoujo Senshi Sailor Moon S: Juugai Rantou **！？** Shuyaku Soudatsusen ー _Incorrect_
+
+
+
 
 ### [フレラバ ～Friend to Lover～](https://www.igdb.com/games/fureraba-friend-to-lover)
 * Fureraba **~** Friend to Lover **~** ー **Correct**
