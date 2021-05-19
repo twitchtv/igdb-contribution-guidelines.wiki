@@ -165,13 +165,8 @@ Japanese is a language full of words for sounds. Many of those (but far from all
 _**Example of games with such titles romanized according to IGDB guidelines:**_
 * **Doki-doki** Universe ー **Correct**
 * Dokidoki Universe ー _Incorrect_
-
-https://www.igdb.com/games/doki-doki-universe
-
 * Gon **Baku-baku Baku-baku** Adventure ー **Correct**
 * Gon Baku-baku-baku-baku Adventure ー _Incorrect_
-
-https://www.igdb.com/games/gon-baku-baku-baku-baku-adventure
 
 
 For other sound words, which are not repetitive, such as “しいんと(する)” or “グッと(くる)” please open a space before the verb.
@@ -180,30 +175,24 @@ For other sound words, which are not repetitive, such as “しいんと(する)
 * Incorrect romanization: グッとくる gu tto kuru
 
 Example of games with such titles romanized according to IGDB guidelines:
-✔️ Soi Kano Gyutto Dakishimete ✖️ Soi Kano Gyu tto Dakishimete
-https://www.igdb.com/games/soi-kano-gyutto-dakishimete
+* Soi Kano **Gyutto** Dakishimete ー **Correct**
+* Soi Kano **Gyu tto** Dakishimete ー _Incorrect_
+* **Kiratto** Kaiketsu 64 Tantei-dan ー **Correct**
+* **Kira tto** Kaiketsu 64 Tantei-dan ー _Incorrect_
 
-✔️ Kiratto Kaiketsu 64 Tantei-dan✖️ Kira tto Kaiketsu 64 Tantei-dan
-https://www.igdb.com/games/kira-tto-kaiketsu-64-tanteidan
 
-
-Suffixes
+## Suffixes
 Suffixes are very common in Japanese. Mostly they are added to names but they can also be used when talking about locations and buildings as well as many other situations. In the event that these suffixes are made part of the title of a game, at IGDB we want them romanized with a dash between the name/location and the suffix.
 
-Example of games with such titles romanized according to IGDB guidelines:
+_**Example of games with such titles romanized according to IGDB guidelines:**_
 
-✔️ Ayumi-chan Monogatari ✖️ AyumiChan Monogatari
-https://www.igdb.com/games/ayumi-chan-monogatari
-
-✔️ Tennis no Ouji-sama: Sweat and Tears✖️ Tennis no Ouji Sama: Sweat & Tears
-https://www.igdb.com/games/tennis-no-ouji-sama-sweat-and-tears
-
-✔️ The Pet Girl of Sakura-sou✖️ The Pet Girl of Sakurasou
-https://www.igdb.com/games/the-pet-girl-of-sakurasou
-
-✔️ Gesshizu: Mori no Chiisana Nakama-tachi✖️ Gesshizu: Mori no Chiisana Nakama tachi
-https://www.igdb.com/games/gesshizu-mori-no-chiisana-nakama-tachi
-
-✔️ Kiratto Kaiketsu 64 Tantei-dan✖️ Kira tto Kaiketsu 64 Tantei-dan
-https://www.igdb.com/games/kira-tto-kaiketsu-64-tanteidan
-
+* **Ayumi-chan** Monogatari ー **Correct**
+* **AyumiChan** Monogatari ー _Incorrect_
+* Tennis no **Ouji-sama**: Sweat and Tears ー **Correct**
+* Tennis no **Ouji Sama**: Sweat & Tears ー _Incorrect_
+* The Pet Girl of **Sakura-sou** ー **Correct**
+* The Pet Girl of **Sakurasou** ー _Incorrect_
+* Gesshizu: Mori no Chiisana **Nakama-tachi** ー **Correct**
+* Gesshizu: Mori no Chiisana **Nakama tachi** ー _Incorrect_
+* Kiratto Kaiketsu 64 **Tantei-dan** ー **Correct**
+* Kira tto Kaiketsu 64 **Tanteidan** ー _Incorrect_
