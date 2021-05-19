@@ -34,9 +34,10 @@ In this case it’s better to spell the word “_Houshin_” as it’s easier to
 The “bar” is not needed in the first title so in this case the original file should be marked as the dupe (unless you rename).
 
 ### Summary
-* "Official" names should always be spelled the same way. It's a good rule to have that translators go by.
+* When it comes to names of cities, people, countries, companies etc., at IGDB our rule is to always go with the official romanization of the name first.
 * It should be Tokyo and not Toukyou.
 * Osaka should be spelled without two O's.
+* Nintendo will always be romanized as Nintendo, despite the official kana being “Nintendou.”
 * If a company has an English version of their name, go by that no matter the Japanese spelling.
 * When it comes to Japanese gaming titles it is best to follow the exact spelling of each word.
 * Avoid macrons (a bar over the letters to indicate long vowels) and other spellings like that as they it can be hard and time-consuming to use while searching for a game.
