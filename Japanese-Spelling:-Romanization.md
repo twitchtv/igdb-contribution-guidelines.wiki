@@ -33,7 +33,7 @@ In this case it’s better to spell the word “_Houshin_” as it’s easier to
 **Naruto Shippuden: Ultimate Ninja 4**
 The “bar” is not needed in the first title so in this case the original file should be marked as the dupe (unless you rename).
 
-### Summary
+## Summary
 * When it comes to names of cities, people, countries, companies etc., at IGDB our rule is to always go with the official romanization of the name first.
 * It should be Tokyo and not Toukyou.
 * Osaka should be spelled without two O's.
@@ -57,7 +57,7 @@ It's always good to have some kind of knowledge when adding romanization for a J
 
 ***
 
-### English Words in Katakana
+## English Words in Katakana
 In Japanese, many English words are often written with Katakana. However, when romanizing games at IGDB, we have decided to default to the English spelling of the word. If the word is a made up word or from **another language than English**, spelling it out as per **Nihon-shiki** is fine. Exceptions are bound to occur though, and those will be dealt with on a case by case basis.
 
 **Examples:**
@@ -84,64 +84,74 @@ _**Katakana title of made up names:**_
 * Talia no Densetsu Onna Kishi **Arcadia** ー **Correct**
 * Taria no Densetsu Onna Kishi **Arukadhia** ー _Incorrect_
 
-Title in language that’s not English:
-有翼のフロイライン https://www.igdb.com/games/wing-of-darkness
-✔️ Yuuyoku no Furoirain - In the case the contributor does not know the original language of the katakana word
-✔️ Yuuyoku no Fraulein - In the case the contributor knows the original language of the katakana word
-✔️ Yuuyoku no Fräulein - In the case the contributor knows the original language of the katakana word
-✖️ Yuuyoku no Flyline - In the case the contributor does not know the original language of the katakana word but assumes it’s English
 
-ワリオランド3 不思議なオルゴール https://www.igdb.com/games/wario-land-3
-✔️ Wario Land 3: Fushigi na Orugooru - In the case the contributor does not know the original language of the katakana word
-✔️ Wario Land 3: Fushigi na Orgel - In the case the contributor knows the original language of the katakana word
-✖️ Wario Land 3: Fushigi na All Goal - In the case the contributor does not know the original language of the katakana word but assumes it’s English
+_**Title in language that’s not English:**_
+### [有翼のフロイライン](https://www.igdb.com/games/wing-of-darkness)
+* Yuuyoku no **Furoirain** ー **Correct** - In the case the contributor does _**not know**_ the original language of the katakana word
+* Yuuyoku no **Fraulein** ー **Correct** - In the case the contributor _**knows**_ the original language of the katakana word
+* Yuuyoku no **Fräulein** ー **Correct** - In the case the contributor _**knows**_ the original language of the katakana word
+* Yuuyoku no **Flyline** ー _Incorrect_ - In the case the contributor does _**not know**_ the original language of the katakana word but assumes it’s English
 
+### [ワリオランド3 不思議なオルゴール](https://www.igdb.com/games/wario-land-3)
+* Wario Land 3: Fushigi na Orugooru ー **Correct** - In the case the contributor does not know the original language of the katakana word
+* Wario Land 3: Fushigi na Orgel ー **Correct** - In the case the contributor knows the original language of the katakana word
+* Wario Land 3: Fushigi na All Goal ー _Incorrect_ - In the case the contributor does not know the original language of the katakana word but assumes it’s English
 
 Would a game that has not been released with an official English title have a katakana title in a language different from English and you, the contributor, understand it enough to romanize it in the language that is being used, please do so and leave us a comment! 
 
 
-Symbols and Roman Letters in Japanese Original Titles
+## Symbols and Roman Letters in Japanese Original Titles
+
 Japanese titles have a tendency to adapt the usage of symbols, numbers and roman letters to the same width of their kana/Japanese letters (aka. full-width). Thus, while writing on the computer there’s often the option to go with “full-width” or “half-width” for everything that is not Japanese kanji or hiragana.
 
-Examples:
-カタカナ　１２３！ Full-width kana with full-width numbers and symbols.
-ｶﾀｶﾅ 123! Half-width kana with half-width number and symbols.
-Ｋａｔａｋａｎａ１２３！ Full-width roman letters with full-width numbers and symbols.
-Katakana 123! Half-width roman with half-width numbers and symbols.
+
+**Examples:**
+
+* カタカナ　１２３！ ー Full-width kana with full-width numbers and symbols.
+* ｶﾀｶﾅ 123! ー Half-width kana with half-width number and symbols.
+* Ｋａｔａｋａｎａ１２３！ ー Full-width roman letters with full-width numbers and symbols.
+* Katakana 123! ー Half-width roman with half-width numbers and symbols.
+
 
 At IGDB we have decided to go with the following rules regarding full/half-width letters, numbers, symbols as well as space.
-
-Roman letters, numbers and space in Japanese titles should always be half-width.
-Kana should always be full-width.
+Roman letters, numbers and space in Japanese titles should **always** be half-width.
+Kana should **always** be full-width.
 
 If symbols are following the Japanese kana/kanji, please use the full-width style.
-Example:
-ひらがなだよ〜！
+
+**Example:**
+ひらがなだよ **〜！**
 
 If symbols are following roman letters/numbers in the Japanese title, please use half-width style.
-Example:
-ひらがなis hard~!
 
-Title examples:
-ドラゴンボールZ　超武闘伝2 https://www.igdb.com/games/dragon-ball-z-super-butoden-2
-✔️ Dragon Ball Z: Super Butouden 2✖️ Dragon Ball Z: Super Butouden２
+**Example:**
+ひらがなis hard **~!**
 
-実況パワフルプロ野球2000 https://www.igdb.com/games/jikkyo-powerful-pro-yakyu-2000
-✔️ Jikkyou Powerful Pro Yakyuu 2000✖️  Jikkyou Powerful Pro Yakyuu ２０００
 
-KOFクロニクル https://www.igdb.com/games/kof-chronicle
-✔️ KOF Chronicle✖️ ＫＯＦ Chronicle
+_**Title examples:**_
+### [ドラゴンボールZ　超武闘伝2](https://www.igdb.com/games/dragon-ball-z-super-butoden-2)
+* Dragon Ball Z: Super Butouden **2** ー **Correct**
+* Dragon Ball Z: Super Butouden**２** ー _Incorrect_
 
-テッサたんのアブない！？誘惑日誌 https://www.igdb.com/games/tessa-tan-no-abunai-yuuwaku-nisshi
-✔️ Tessa-tan no Abunai!? Yuuwaku Nisshi✖️ Tessa-tan no Abunai！？ Yuuwaku Nisshi
+### [実況パワフルプロ野球2000](https://www.igdb.com/games/jikkyo-powerful-pro-yakyu-2000)
+* Jikkyou Powerful Pro Yakyuu **2000** ー **Correct**
+* Jikkyou Powerful Pro Yakyuu **２０００** ー _Incorrect_
 
-フレラバ ～Friend to Lover～
-https://www.igdb.com/games/fureraba-friend-to-lover
-✔️ Fureraba ~Friend to Lover~✖️ Fureraba ～Friend to Lover～
+### [KOFクロニクル](https://www.igdb.com/games/kof-chronicle)
+* **KOF** Chronicle ー **Correct**
+* **ＫＯＦ** Chronicle ー _Incorrect_
 
-倭人異聞録 ～あさき、ゆめみし～
-https://www.igdb.com/games/wajin-ibunroku-asaki-yumemishi
-✔️ Wajin Ibunroku ~Asaki, Yumemishi~✖️ Wajin Ibunroku ～Asaki、Yumemishi～
+### [テッサたんのアブない！？誘惑日誌](https://www.igdb.com/games/tessa-tan-no-abunai-yuuwaku-nisshi)
+* Tessa-tan no Abunai **!?** Yuuwaku Nisshi ー **Correct**
+* Tessa-tan no Abunai **！？** Yuuwaku Nisshi ー _Incorrect_
+
+### [フレラバ ～Friend to Lover～](https://www.igdb.com/games/fureraba-friend-to-lover)
+* Fureraba **~** Friend to Lover **~** ー **Correct**
+* Fureraba **～**Friend to Lover**～** ー _Incorrect_
+
+### [倭人異聞録 ～あさき、ゆめみし～](https://www.igdb.com/games/wajin-ibunroku-asaki-yumemishi)
+* Wajin Ibunroku **~** Asaki, Yumemishi **~** ー **Correct**
+* Wajin Ibunroku **～**Asaki **、** Yumemishi**～** ー _Incorrect_
 
 Onomatopeia Romanization
 Japanese is a language full of words for sounds. Many of those (but far from all) are words where a sound is repeated twice. A very common one in the west is that of ドキドキ or “dokidoki” which is the sound of two beats of the heart. At IGDB we have decided to romanize these types of onomatopeia by using dash. Would the onomatopeia have more than two sounds (three, four, five, etc.), please break them up in pairs of two.
