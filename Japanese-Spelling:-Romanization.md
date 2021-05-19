@@ -153,27 +153,31 @@ _**Title examples:**_
 * Wajin Ibunroku **~** Asaki, Yumemishi **~** ー **Correct**
 * Wajin Ibunroku **～**Asaki **、** Yumemishi**～** ー _Incorrect_
 
-Onomatopeia Romanization
+
+## Onomatopeia Romanization
 Japanese is a language full of words for sounds. Many of those (but far from all) are words where a sound is repeated twice. A very common one in the west is that of ドキドキ or “dokidoki” which is the sound of two beats of the heart. At IGDB we have decided to romanize these types of onomatopeia by using dash. Would the onomatopeia have more than two sounds (three, four, five, etc.), please break them up in pairs of two.
 
-Correct romanization: ドキドキ doki-doki
-Incorrect romanization: ワクワク waku waku
-Incorrect romanization: ペコペコ pekopeko
+* Correct romanization: ドキドキ doki-doki
+* Incorrect romanization: ワクワク waku waku
+* Incorrect romanization: ペコペコ pekopeko
 
-Example of games with such titles romanized according to IGDB guidelines:
-✔️ Waku-waku Sweets✖️ Waku Waku Sweets
-https://www.igdb.com/games/waku-waku-sweets
 
-✔️ Doki-doki Universe✖️ Dokidoki Universe
+_**Example of games with such titles romanized according to IGDB guidelines:**_
+* **Doki-doki** Universe ー **Correct**
+* Dokidoki Universe ー _Incorrect_
+
 https://www.igdb.com/games/doki-doki-universe
 
-✔️ Gon Baku-baku Baku-baku Adventure✖️  Gon Baku-baku-baku-baku Adventure
+* Gon **Baku-baku Baku-baku** Adventure ー **Correct**
+* Gon Baku-baku-baku-baku Adventure ー _Incorrect_
+
 https://www.igdb.com/games/gon-baku-baku-baku-baku-adventure
+
 
 For other sound words, which are not repetitive, such as “しいんと(する)” or “グッと(くる)” please open a space before the verb.
 
-Correct romanization: しいんと shiinto suru
-Incorrect romanization: グッとくる gu tto kuru
+* Correct romanization: しいんと shiinto suru
+* Incorrect romanization: グッとくる gu tto kuru
 
 Example of games with such titles romanized according to IGDB guidelines:
 ✔️ Soi Kano Gyutto Dakishimete ✖️ Soi Kano Gyu tto Dakishimete
