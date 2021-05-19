@@ -54,3 +54,6 @@ _When it comes to particles, these versions are preferred:_
 This way of spelling will ultimately be a mix of official rules and our own judgement as we feel that it's better to make the spelling easier rather than complicated. This will help users when it comes to search, for example.
 
 It's always good to have some kind of knowledge when adding romanization for a Japanese game. If you know little to no Japanese, always get in contact with someone who has knowledge in the language.
+
+***
+
