@@ -57,3 +57,139 @@ It's always good to have some kind of knowledge when adding romanization for a J
 
 ***
 
+### English Words in Katakana
+In Japanese, many English words are often written with Katakana. However, when romanizing games at IGDB, we have decided to default to the English spelling of the word. If the word is a made up word or from **another language than English**, spelling it out as per **Nihon-shiki** is fine. Exceptions are bound to occur though, and those will be dealt with on a case by case basis.
+
+**Examples:**
+
+_**English title in katakana:**_
+
+### [ゼロ・ディバイド](https://www.igdb.com/games/zero-divide)
+
+* Zero Divide ー **Correct**
+* Zero Dibaido ー _Incorrect_
+
+### [ミストギア](https://www.igdb.com/games/mist-gears)
+* Mist Gears ー **Correct**
+* Misuto Gia ー _Incorrect_
+
+
+_**Katakana title of made up names:**_
+
+### [イースV 失われた砂の都ケフィン](https://www.igdb.com/games/ys-v-lost-kefin-kingdom-of-sand)
+* Ys V: Ushinawareta Suna no Miyako **Kefin** ー **Correct**
+* Ys V: Ushinawareta Suna no Miyako **Kefuin** ー _Incorrect_
+
+### [タリアの伝説 女騎士アルカディア](https://www.igdb.com/games/legends-of-talia-arcadia)
+* Talia no Densetsu Onna Kishi **Arcadia** ー **Correct**
+* Taria no Densetsu Onna Kishi **Arukadhia** ー _Incorrect_
+
+Title in language that’s not English:
+有翼のフロイライン https://www.igdb.com/games/wing-of-darkness
+✔️ Yuuyoku no Furoirain - In the case the contributor does not know the original language of the katakana word
+✔️ Yuuyoku no Fraulein - In the case the contributor knows the original language of the katakana word
+✔️ Yuuyoku no Fräulein - In the case the contributor knows the original language of the katakana word
+✖️ Yuuyoku no Flyline - In the case the contributor does not know the original language of the katakana word but assumes it’s English
+
+ワリオランド3 不思議なオルゴール https://www.igdb.com/games/wario-land-3
+✔️ Wario Land 3: Fushigi na Orugooru - In the case the contributor does not know the original language of the katakana word
+✔️ Wario Land 3: Fushigi na Orgel - In the case the contributor knows the original language of the katakana word
+✖️ Wario Land 3: Fushigi na All Goal - In the case the contributor does not know the original language of the katakana word but assumes it’s English
+
+
+Would a game that has not been released with an official English title have a katakana title in a language different from English and you, the contributor, understand it enough to romanize it in the language that is being used, please do so and leave us a comment! 
+
+
+Symbols and Roman Letters in Japanese Original Titles
+Japanese titles have a tendency to adapt the usage of symbols, numbers and roman letters to the same width of their kana/Japanese letters (aka. full-width). Thus, while writing on the computer there’s often the option to go with “full-width” or “half-width” for everything that is not Japanese kanji or hiragana.
+
+Examples:
+カタカナ　１２３！ Full-width kana with full-width numbers and symbols.
+ｶﾀｶﾅ 123! Half-width kana with half-width number and symbols.
+Ｋａｔａｋａｎａ１２３！ Full-width roman letters with full-width numbers and symbols.
+Katakana 123! Half-width roman with half-width numbers and symbols.
+
+At IGDB we have decided to go with the following rules regarding full/half-width letters, numbers, symbols as well as space.
+
+Roman letters, numbers and space in Japanese titles should always be half-width.
+Kana should always be full-width.
+
+If symbols are following the Japanese kana/kanji, please use the full-width style.
+Example:
+ひらがなだよ〜！
+
+If symbols are following roman letters/numbers in the Japanese title, please use half-width style.
+Example:
+ひらがなis hard~!
+
+Title examples:
+ドラゴンボールZ　超武闘伝2 https://www.igdb.com/games/dragon-ball-z-super-butoden-2
+✔️ Dragon Ball Z: Super Butouden 2✖️ Dragon Ball Z: Super Butouden２
+
+実況パワフルプロ野球2000 https://www.igdb.com/games/jikkyo-powerful-pro-yakyu-2000
+✔️ Jikkyou Powerful Pro Yakyuu 2000✖️  Jikkyou Powerful Pro Yakyuu ２０００
+
+KOFクロニクル https://www.igdb.com/games/kof-chronicle
+✔️ KOF Chronicle✖️ ＫＯＦ Chronicle
+
+テッサたんのアブない！？誘惑日誌 https://www.igdb.com/games/tessa-tan-no-abunai-yuuwaku-nisshi
+✔️ Tessa-tan no Abunai!? Yuuwaku Nisshi✖️ Tessa-tan no Abunai！？ Yuuwaku Nisshi
+
+フレラバ ～Friend to Lover～
+https://www.igdb.com/games/fureraba-friend-to-lover
+✔️ Fureraba ~Friend to Lover~✖️ Fureraba ～Friend to Lover～
+
+倭人異聞録 ～あさき、ゆめみし～
+https://www.igdb.com/games/wajin-ibunroku-asaki-yumemishi
+✔️ Wajin Ibunroku ~Asaki, Yumemishi~✖️ Wajin Ibunroku ～Asaki、Yumemishi～
+
+Onomatopeia Romanization
+Japanese is a language full of words for sounds. Many of those (but far from all) are words where a sound is repeated twice. A very common one in the west is that of ドキドキ or “dokidoki” which is the sound of two beats of the heart. At IGDB we have decided to romanize these types of onomatopeia by using dash. Would the onomatopeia have more than two sounds (three, four, five, etc.), please break them up in pairs of two.
+
+Correct romanization: ドキドキ doki-doki
+Incorrect romanization: ワクワク waku waku
+Incorrect romanization: ペコペコ pekopeko
+
+Example of games with such titles romanized according to IGDB guidelines:
+✔️ Waku-waku Sweets✖️ Waku Waku Sweets
+https://www.igdb.com/games/waku-waku-sweets
+
+✔️ Doki-doki Universe✖️ Dokidoki Universe
+https://www.igdb.com/games/doki-doki-universe
+
+✔️ Gon Baku-baku Baku-baku Adventure✖️  Gon Baku-baku-baku-baku Adventure
+https://www.igdb.com/games/gon-baku-baku-baku-baku-adventure
+
+For other sound words, which are not repetitive, such as “しいんと(する)” or “グッと(くる)” please open a space before the verb.
+
+Correct romanization: しいんと shiinto suru
+Incorrect romanization: グッとくる gu tto kuru
+
+Example of games with such titles romanized according to IGDB guidelines:
+✔️ Soi Kano Gyutto Dakishimete ✖️ Soi Kano Gyu tto Dakishimete
+https://www.igdb.com/games/soi-kano-gyutto-dakishimete
+
+✔️ Kiratto Kaiketsu 64 Tantei-dan✖️ Kira tto Kaiketsu 64 Tantei-dan
+https://www.igdb.com/games/kira-tto-kaiketsu-64-tanteidan
+
+
+Suffixes
+Suffixes are very common in Japanese. Mostly they are added to names but they can also be used when talking about locations and buildings as well as many other situations. In the event that these suffixes are made part of the title of a game, at IGDB we want them romanized with a dash between the name/location and the suffix.
+
+Example of games with such titles romanized according to IGDB guidelines:
+
+✔️ Ayumi-chan Monogatari ✖️ AyumiChan Monogatari
+https://www.igdb.com/games/ayumi-chan-monogatari
+
+✔️ Tennis no Ouji-sama: Sweat and Tears✖️ Tennis no Ouji Sama: Sweat & Tears
+https://www.igdb.com/games/tennis-no-ouji-sama-sweat-and-tears
+
+✔️ The Pet Girl of Sakura-sou✖️ The Pet Girl of Sakurasou
+https://www.igdb.com/games/the-pet-girl-of-sakurasou
+
+✔️ Gesshizu: Mori no Chiisana Nakama-tachi✖️ Gesshizu: Mori no Chiisana Nakama tachi
+https://www.igdb.com/games/gesshizu-mori-no-chiisana-nakama-tachi
+
+✔️ Kiratto Kaiketsu 64 Tantei-dan✖️ Kira tto Kaiketsu 64 Tantei-dan
+https://www.igdb.com/games/kira-tto-kaiketsu-64-tanteidan
+
