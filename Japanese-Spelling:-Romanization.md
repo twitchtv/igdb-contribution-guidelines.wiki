@@ -157,6 +157,8 @@ _**Title examples:**_
 * Wajin Ibunroku **～**Asaki **、** Yumemishi**～** ー _Incorrect_
 
 
+These rules apply to _**"Japanese - Original"**_ as well as _**"Japanese - Romanized"**_ under "Alternative Titles" for any Japanese game. However, for the top title for the game, please refer to IGDB's [Title guidelines.](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
+
 ## Onomatopeia Romanization
 Japanese is a language full of words for sounds. Many of those (but far from all) are words where a sound is repeated twice. A very common one in the west is that of ドキドキ or “dokidoki” which is the sound of two beats of the heart. At IGDB we have decided to romanize these types of onomatopeia by using dash. Would the onomatopeia have more than two sounds (three, four, five, etc.), please break them up in pairs of two.
 
@@ -199,3 +201,4 @@ _**Example of games with such titles romanized according to IGDB guidelines:**_
 * Gesshizu: Mori no Chiisana **Nakama tachi** ー _Incorrect_
 * Kiratto Kaiketsu 64 **Tantei-dan** ー **Correct**
 * Kira tto Kaiketsu 64 **Tanteidan** ー _Incorrect_
+
