@@ -1,4 +1,4 @@
-A title is the full generally North American English name of the game. Please provide a **full title in English where available** using [**Capital casing**](https://capitalizemytitle.com/), i.e. [](https://www.igdb.com/g/1oi)**[Tom Clancy’s The Division](https://www.igdb.com/games/tom-clancy-s-the-division)**, not just **_The Division_**. As it appears on the original cover of a game, the game’s website, a publisher’s official site or store page, for example.
+A title is the full generally North American English name of the game. Please provide a **full title in English where available** using [**Capital casing**](https://capitalizemytitle.com/), i.e. [](https://www.igdb.com/g/1oi)**[Tom Clancy’s The Division](https://www.igdb.com/games/tom-clancy-s-the-division)**, not just **_The Division_**. As it appears on the game’s website, a publisher’s official site or store page, for example.
 
 > If the game has a subtitle or is an expansion etc. our standard is to write the full name with a
 > **: or -** depending on if it is already in the title.
