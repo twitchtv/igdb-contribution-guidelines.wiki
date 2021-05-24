@@ -159,6 +159,8 @@ _**Title examples:**_
 
 These rules apply to _**"Japanese - Original"**_ as well as _**"Japanese - Romanized"**_ under "Alternative Titles" for any Japanese game. However, for the top title for the game, please refer to IGDB's [Title guidelines.](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
 
+Regarding spaces before/after tildes (or other symbols) in romanized titles, please mimic the original title. 
+
 ## Onomatopeia Romanization
 Japanese is a language full of words for sounds. Many of those (but far from all) are words where a sound is repeated twice. A very common one in the west is that of ドキドキ or “dokidoki” which is the sound of two beats of the heart. At IGDB we have decided to romanize these types of onomatopeia by using dash. Would the onomatopeia have more than two sounds (three, four, five, etc.), please break them up in pairs of two.
 
