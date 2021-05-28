@@ -9,4 +9,4 @@ _The limit right now is 12 pictures._
 
 **Short image description**
 * A good description is short and easy to understand even by a person who has not played the game.
-* **Animated gifs**: Please be aware that even though you can upload animated gifs to a game page, the images will not animate. This can cause black screenshots or odd images in the media section. 
+* **Animated gifs**: Please be aware that we do not support animated gifs/images. If you upload a contribution that includes animated images, those will be removed and that might result in an empty-looking game page.
