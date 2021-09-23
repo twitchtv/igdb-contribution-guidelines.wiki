@@ -13,6 +13,7 @@
     * [Mobile Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mobile-Games)
     * [Browser Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Browser-Games)
     * [Game Jams/Student Projects](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Jams-&-Student-Projects)
+    * [Board Games/TCG](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Board-Games-&-Trading-Card-Games-(TCG))
 * **What do I do with?**
     * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
     * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
