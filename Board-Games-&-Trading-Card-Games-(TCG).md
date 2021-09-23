@@ -11,7 +11,6 @@ _Examples of digital only board and card games **allowed** on IGDB:_
 
 
 _Here are a few examples of board and card games **not allowed** on IGDB:_
-* Tabletopia
 * Flesh and Blood TCG
 * Digemon TCG
 
