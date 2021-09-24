@@ -12,7 +12,7 @@ _Examples of digital only board and card games **allowed** on IGDB:_
 
 _Here are a few examples of board and card games **not allowed** on IGDB:_
 * Flesh and Blood TCG
-* Digemon TCG
+* Digimon TCG
 
 
 Essentially, just because the game has been recreated and uploaded to an online portal for board games, does not mean it is an officially licensed version of the game. 
