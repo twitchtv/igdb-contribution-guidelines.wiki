@@ -204,3 +204,7 @@ _**Example of games with such titles romanized according to IGDB guidelines:**_
 * Kiratto Kaiketsu 64 **Tantei-dan** ー **Correct**
 * Kira tto Kaiketsu 64 **Tanteidan** ー _Incorrect_
 
+## A last note on Romanized titles
+Has a game been released internationally with a title that goes against our guidelines, we will make an exception for that game. However, unless the title has been officially released as a game, developers/publishers’ romanizations will be put as alternative titles would they be different from IGDB’s guidelines. 
+
+This is to keep IGDB as consistent as possible, as Japanese romanization has a tendency to differ from company to company, and in certain cases even from release to release even though the company might stay the same.
