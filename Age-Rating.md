@@ -61,7 +61,7 @@ GRAC has been independently administered for the classification of game contents
 
 ***
 ### ClassInd (Brazilian Standard)
-
+The advisory rating Classificação Indicativa (abbreviated ClassInd) is a content rating system for the classification of movies, games and television programs in Brazil. The ClassInd rating system is controlled by the Advisory Rating Coordination of the Department of Justice Politics. 
 
 **Rating:**
 * Choose the appropriate rating according to official ClassInd information.
