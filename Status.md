@@ -22,3 +22,7 @@ All cancelled games added to IGDB must have the following data points: Title, De
 
 **[Rumored](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased):** 
 The game has been rumored or leaked by multiple media sources. This tends to happen around big events such as E3 or through job postings by a developer/publisher. Typically only a title will exist for these games.
+
+**Delisted:** A delisted game is a title that has been removed from internet stores/listings. It's a pretty common event these days, and can occur for a variety of reasons, the most common of which is that a certain license or sponsorship has expired. For example, [P.T.](https://www.igdb.com/games/pt) was delisted on the PlayStation Store following Konami's cancellation of Silent Hills.
+
+**Note:** Do not mark a game as 'delisted' if it has been removed from one platform but is still available on others.
