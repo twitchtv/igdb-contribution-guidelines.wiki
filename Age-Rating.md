@@ -30,5 +30,13 @@ PEGI provides age classifications for video games in 38 European countries. The 
 * Add the official PEGI summary (also known as synopsis), if given.
 
 ***
+### CERO (Japanese Standard)
+The major objective of CERO is, as computer and video games are ever being diversified following the development of the computer entertainment culture, to provide people in general and game consumers with information necessary for them to select computer and
+video games, help young people grow in a healthy and sound environment and maintain society's ethical standards at a proper level by implementing age-appropriateness ratings for computer and video games. More information about specific games can be found on [**https://www.cero.gr.jp/en**](https://www.cero.gr.jp/en)
 
-**Please do not add any age ratings from PEGI or ESRB if the game has not officially been rated by them.**
+**Rating:**
+* Choose the appropriate rating according to official CERO information.
+
+**Descriptors:**
+* Choose the appropriate descriptors according to official CERO information.
+***
