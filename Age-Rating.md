@@ -6,13 +6,54 @@ Please note that we only accept official ratings. If the game has not been rated
 ESRB ratings provide information about what’s in a game or app so parents and consumers can make informed choices about which games are right for their family. More information about specific games can be found on **www.esrb.org**
 
  **Rating:**
-* Choose the appropriate rating according to official ESRB information.
+Choose the appropriate rating according to official ESRB information.
+
+* **RP:** This symbol is used in promotional materials for games which have not yet been assigned a final rating by the ESRB.
+* **EC:** Games with this rating contain content which is aimed towards a preschool audience. 
+* **E:** Games with this rating contain content which the ESRB believes is generally suitable for all ages.
+* **E10+:** Games with this rating contain content which the ESRB believes is generally suitable for ages 10 and older. 
+* **T:** Games with this rating contain content which the ESRB believes is generally suitable for ages 13 and older. 
+* **M:** Games with this rating contain content which the ESRB believes is generally suitable for ages 17 and older. 
+* **AO:** Games with this rating contain content which the ESRB believes is only suitable for ages 18 and older. 
 
  **Descriptors:**
-* Choose the appropriate descriptors according to official ESRB information.
+Choose the appropriate descriptors according to official ESRB information.
+
+* Alcohol Reference	
+* Animated Blood	
+* Blood	Graphics 
+* Blood and Gore	
+* Cartoon Violence	
+* Comic Mischief	
+* Crude Humor	
+* Drug Reference	
+* Edutainment	
+* Fantasy Violence	
+* Informational	
+* Intense Violence	
+* Language
+* Lyrics	
+* Mature Humor	
+* Mild Violence	
+* Nudity	
+* Partial Nudity	
+* Real Gambling	
+* Sexual Content	
+* Sexual Themes	
+* Sexual Violence	
+* Simulated Gambling	
+* Strong Language	
+* Strong Lyrics	
+* Strong Sexual Content	
+* Suggestive Themes	
+* Tobacco Reference	
+* Use of Drugs	
+* Use of Alcohol	
+* Use of Tobacco	
+* Violence
 
  **Summary:**
-* Add the official ESRB summary (also known as synopsis), if given.
+Add the official ESRB summary (also known as synopsis), if given.
 
 
 ***
@@ -43,7 +84,7 @@ Choose the appropriate descriptors according to official PEGI information.
 * In-Game Purchases
 
 **Summary:**
-* Add the official PEGI summary (also known as synopsis), if given.
+Add the official PEGI summary (also known as synopsis), if given.
 
 ***
 ### CERO (Japanese Standard)
