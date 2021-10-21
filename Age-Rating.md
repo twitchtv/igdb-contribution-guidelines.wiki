@@ -18,7 +18,7 @@ ESRB ratings provide information about what’s in a game or app so parents and 
 ***
 
 ### PEGI (European Standard)
-The PEGI rating seeks to give guidance about the age-appropriateness and suitability of games. The official information about specific games can be found on **www.pegi.info**
+PEGI provides age classifications for video games in 38 European countries. The age rating confirms that the game is appropriate for players of certain age. PEGI considers the age suitability of a game, not the level of difficulty. More information about specific games can be found on **www.pegi.info**
 
 **Rating:**
 * Choose the appropriate rating according to official PEGI information.
