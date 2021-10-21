@@ -40,3 +40,9 @@ video games, help young people grow in a healthy and sound environment and maint
 **Descriptors:**
 * Choose the appropriate descriptors according to official CERO information.
 ***
+### USK (German Standard)
+Unterhaltungssoftware Selbstkontrolle (abbreviated USK) is the organization responsible for video game ratings in Germany. More information about specific games can be found on [**https://usk.de/en**](https://usk.de/en)
+
+**Rating:**
+* Choose the appropriate rating according to official USK information.
+***
