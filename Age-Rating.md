@@ -47,9 +47,16 @@ Unterhaltungssoftware Selbstkontrolle (abbreviated USK) is the organization resp
 * Choose the appropriate rating according to official USK information.
 ***
 ### GRAC (South Korean Standard)
+GRAC has been independently administered for the classification of game contents which are manufactured and distributed in Korea. Also, the GRAC reviews illegally distributed game websites, arcade game machines and gambling games to protect the public from negative influences such as illegal gambling, excessive violence and nudity. More information about specific games can be found on [**https://www.grac.or.kr/english/**](https://www.grac.or.kr/english/)
 
+**Rating:**
+* Choose the appropriate rating according to official GRAC information.
 
+**Descriptors:**
+* Choose the appropriate descriptors according to official GRAC information.
 
+**Summary:**
+* Add the official GRAC summary (also known as synopsis), if given.
 
 
 ***
