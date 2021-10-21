@@ -46,3 +46,17 @@ Unterhaltungssoftware Selbstkontrolle (abbreviated USK) is the organization resp
 **Rating:**
 * Choose the appropriate rating according to official USK information.
 ***
+### GRAC (South Korean Standard)
+
+
+
+
+
+***
+### ClassInd (Brazilian Standard)
+
+
+
+
+***
+### ACB (Australian Standard)
