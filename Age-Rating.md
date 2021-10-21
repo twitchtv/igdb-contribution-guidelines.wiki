@@ -3,7 +3,7 @@ Please note that we only accept official ratings. If the game has not been rated
 ***
 
 ### ESRB (North American Standard)
-The ESRB rating seeks to give guidance about the age-appropriateness and suitability of games. The official information about specific games can be found on **www.esrb.org**
+ESRB ratings provide information about what’s in a game or app so parents and consumers can make informed choices about which games are right for their family. More information about specific games can be found on **www.esrb.org**
 
  **Rating:**
 * Choose the appropriate rating according to official ESRB information.
@@ -13,6 +13,9 @@ The ESRB rating seeks to give guidance about the age-appropriateness and suitabi
 
  **Summary:**
 * Add the official ESRB summary (also known as synopsis), if given.
+
+
+***
 
 ### PEGI (European Standard)
 The PEGI rating seeks to give guidance about the age-appropriateness and suitability of games. The official information about specific games can be found on **www.pegi.info**
