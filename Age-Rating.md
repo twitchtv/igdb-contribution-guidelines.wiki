@@ -21,10 +21,26 @@ ESRB ratings provide information about what’s in a game or app so parents and 
 PEGI provides age classifications for video games in 38 European countries. The age rating confirms that the game is appropriate for players of certain age. PEGI considers the age suitability of a game, not the level of difficulty. More information about specific games can be found on **www.pegi.info**
 
 **Rating:**
-* Choose the appropriate rating according to official PEGI information.
+Choose the appropriate rating according to official PEGI information.
+
+* **3:** The content of games with a PEGI 3 rating is considered suitable for all age groups.
+* **7:** Game content with scenes or sounds that can possibly be frightening to younger children should fall in this category.
+* **12:** Video games that show violence of a slightly more graphic nature towards fantasy characters or non-realistic violence towards human-like characters would fall in this age category. 
+* **16:** This rating is applied once the depiction of violence (or sexual activity) reaches a stage that looks the same as would be expected in real life.
+* **18:** Approved for people aged 18 and above 
 
 **Descriptors:**
-* Choose the appropriate descriptors according to official PEGI information.
+Choose the appropriate descriptors according to official PEGI information.
+
+* Violence
+* Sex
+* Drugs
+* Fear
+* Discrimination
+* Bad Language
+* Gambling
+* Online Gameplay
+* In-Game Purchases
 
 **Summary:**
 * Add the official PEGI summary (also known as synopsis), if given.
