@@ -50,13 +50,27 @@ Unterhaltungssoftware Selbstkontrolle (abbreviated USK) is the organization resp
 GRAC has been independently administered for the classification of game contents which are manufactured and distributed in Korea. Also, the GRAC reviews illegally distributed game websites, arcade game machines and gambling games to protect the public from negative influences such as illegal gambling, excessive violence and nudity. More information about specific games can be found on [**https://www.grac.or.kr/english/**](https://www.grac.or.kr/english/)
 
 **Rating:**
-* Choose the appropriate rating according to official GRAC information.
+Choose the appropriate rating according to official GRAC information.
+
+* **ALL:** Suitable for all ages
+* **12+:** Suitable for ages 12 and older
+* **15+:** Suitable for ages 15 and older
+* **18+:** Suitable for ages 18 and older
+* **TESTING:** Game contents for testing with GRAC permission before general release
 
 **Descriptors:**
-* Choose the appropriate descriptors according to official GRAC information.
+Choose the appropriate descriptors according to official GRAC information.
+
+**Sexuality**
+**Violence**
+**Fear, Horror, Threatening**
+**Language**
+**Alcohol, Tobacco, Drug**
+**Crime, Anti-societal**
+**Gambling**
 
 **Summary:**
-* Add the official GRAC summary (also known as synopsis), if given.
+Add the official GRAC summary (also known as synopsis), if given.
 
 
 ***
@@ -65,11 +79,38 @@ The advisory rating Classificação Indicativa (abbreviated ClassInd) is a conte
 Official site: [**https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1**](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1)
 
 **Rating:**
-* Choose the appropriate rating according to official ClassInd information.
+Choose the appropriate rating according to official ClassInd information.
+
+* **L:** Suitable for all audiences
+
+* **10:** Not recommended for minors under ten
+
+* **12:** Not recommended for minors under twelve
+
+* **14:** Not recommended for minors under fourteen
+
+* **16:** Not recommended for minors under sixteen
+
+* **18:** Not recommended for minors under eighteen
 
 **Descriptors:**
-* Choose the appropriate descriptors according to official ClassInd information.
+Choose the appropriate descriptors according to official ClassInd information.
 
+* Violence 
+* Extreme Violence
+* Sexual Content
+* Nudity
+* Sex
+* Explicit Sex
+* Drugs
+* Legal Drugs
+* Illegal Drugs
+* Inappropriate Language
+* Criminal Acts
+* Shocking Content 
+
+
+_These descriptors exist also exist in Portuguese_
 ***
 ### ACB (Australian Standard)
 Every film and computer game has to be classified before it can be legally made available to the Australian public, unless it is exempt or is being shown at a registered event. More information about specific games can be found on [**https://www.classification.gov.au**](https://www.classification.gov.au)
@@ -86,4 +127,4 @@ Choose the appropriate rating according to official ACB information.
 
 
 **Summary:**
-* Add the official ACB summary (also known as synopsis), if given. Could also be found under the section "Consumer Advice".
+Add the official ACB summary (also known as synopsis), if given. Could also be found under the section "Consumer Advice".
