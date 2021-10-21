@@ -157,7 +157,7 @@ Add the official GRAC summary (also known as synopsis), if given.
 
 ***
 ### ClassInd (Brazilian Standard)
-The advisory rating Classificação Indicativa (abbreviated ClassInd) is a content rating system for the classification of movies, games and television programs in Brazil. The ClassInd rating system is controlled by the Advisory Rating Coordination of the Department of Justice Politics. 
+The advisory rating Classificação Indicativa (abbreviated ClassInd) is a content rating system for the classification of games in Brazil. The ClassInd rating system is controlled by the Advisory Rating Coordination of the Department of Justice Politics. 
 Official site: [**https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1**](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1)
 
 **Rating:**
@@ -190,7 +190,7 @@ Choose the appropriate descriptors according to official ClassInd information.
 _These descriptors exist also exist in Portuguese_
 ***
 ### ACB (Australian Standard)
-Every film and computer game has to be classified before it can be legally made available to the Australian public, unless it is exempt or is being shown at a registered event. More information about specific games can be found on [**https://www.classification.gov.au**](https://www.classification.gov.au)
+Every computer game has to be classified before it can be legally made available to the Australian public, unless it is exempt or is being shown at a registered event. More information about specific games can be found on [**https://www.classification.gov.au**](https://www.classification.gov.au)
 
 **Rating:**
 Choose the appropriate rating according to official ACB information.
