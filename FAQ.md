@@ -14,7 +14,7 @@ Your contribution will be reviewed within 24hrs (it usually only takes a couple 
 ### What happens if my contribution gets rejected?
 You will get a notification on IGDB saying that it's been 'discarded'. We usually will give a reason via our comment system when discarding as well. 
 
-_Please note that we currently have a bug in the system when it comes to discarding new entries. If your contribution gets discarded, reach out to us in Discord or re-submit and start a chat with us in the comments field. _
+_Please note that we currently have a bug in the system when it comes to discarding new entries. If your contribution gets discarded, reach out to us in Discord or re-submit and start a chat with us in the comments field._
 
 ### Why isn’t [game title] accepted in the database?
 If an edit ends up being rejected the reason is probably one of the following:
