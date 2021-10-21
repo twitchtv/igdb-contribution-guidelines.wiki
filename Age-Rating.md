@@ -35,16 +35,41 @@ The major objective of CERO is, as computer and video games are ever being diver
 video games, help young people grow in a healthy and sound environment and maintain society's ethical standards at a proper level by implementing age-appropriateness ratings for computer and video games. More information about specific games can be found on [**https://www.cero.gr.jp/en**](https://www.cero.gr.jp/en)
 
 **Rating:**
-* Choose the appropriate rating according to official CERO information.
+Choose the appropriate rating according to official CERO information.
+
+* **CERO A:** For All Ages
+* **CERO B:** For 12-year-olds and above
+* **CERO C:** For 15-year-olds and above
+* **CERO D:** For 17-year-olds and above
+* **CERO Z:** For 18-year-olds and above
 
 **Descriptors:**
-* Choose the appropriate descriptors according to official CERO information.
+Choose the appropriate descriptors according to official CERO information.
+
+* Love
+* Sexual Content
+* Violence
+* Horror
+* Drinking/Smoking
+* Gambling
+* Crime
+* Controlled substances (drugs)
+* Languages and others
+
+
 ***
 ### USK (German Standard)
 Unterhaltungssoftware Selbstkontrolle (abbreviated USK) is the organization responsible for video game ratings in Germany. More information about specific games can be found on [**https://usk.de/en**](https://usk.de/en)
 
 **Rating:**
-* Choose the appropriate rating according to official USK information.
+Choose the appropriate rating according to official USK information.
+
+* **USK 0:** With no age restriction
+* **USK 6:** Approved for children aged 6 and above
+* **USK 12:** Approved for children aged 12 and above
+* **USK 16:** Approved for children aged 16 and above
+* **USK 18:** Approved for people aged 18 and above 
+
 ***
 ### GRAC (South Korean Standard)
 GRAC has been independently administered for the classification of game contents which are manufactured and distributed in Korea. Also, the GRAC reviews illegally distributed game websites, arcade game machines and gambling games to protect the public from negative influences such as illegal gambling, excessive violence and nudity. More information about specific games can be found on [**https://www.grac.or.kr/english/**](https://www.grac.or.kr/english/)
