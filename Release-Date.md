@@ -15,4 +15,18 @@ The release date can be found from official channels such as the publisher’s o
 
 **Region**
 
-Select the region for this particular release. When unsure it is best to keep it blank (default).
+Select the region for this particular release. When unsure it is best to keep it blank (default). 
+
+**On IGDB, we support the following regions:**
+
+* Worldwide (WW)
+* Europe (EU)
+* North America (NA)
+* Australia (AU)
+* New Zealand (NZ)
+* Japan (JP)
+* China (CH)
+* Asia (AS)
+* Korea (KR)
+* Brazil (BR)
+
