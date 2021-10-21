@@ -63,7 +63,18 @@ GRAC has been independently administered for the classification of game contents
 ### ClassInd (Brazilian Standard)
 
 
+**Rating:**
+* Choose the appropriate rating according to official ClassInd information.
 
+**Descriptors:**
+* Choose the appropriate descriptors according to official ClassInd information.
 
 ***
 ### ACB (Australian Standard)
+
+
+**Rating:**
+* Choose the appropriate rating according to official ACB information.
+
+**Summary:**
+* Add the official ACB summary (also known as synopsis), if given.
