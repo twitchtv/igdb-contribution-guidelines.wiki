@@ -1,14 +1,18 @@
+Please note that we only accept official ratings. If the game has not been rated by official sources, or the rating is still pending, please leave them blank.
+
+***
+
 ### ESRB (North American Standard)
 The ESRB rating seeks to give guidance about the age-appropriateness and suitability of games. The official information about specific games can be found on **www.esrb.org**
 
  **Rating:**
 * Choose the appropriate rating according to official ESRB information.
 
- **Themes:**
-* Choose the appropriate themes according to official ESRB information.
+ **Descriptors:**
+* Choose the appropriate descriptors according to official ESRB information.
 
- **Synopsis:**
-* Add the official ESRB synopsis, if given.
+ **Summary:**
+* Add the official ESRB summary (also known as synopsis), if given.
 
 ### PEGI (European Standard)
 The PEGI rating seeks to give guidance about the age-appropriateness and suitability of games. The official information about specific games can be found on **www.pegi.info**
@@ -16,11 +20,11 @@ The PEGI rating seeks to give guidance about the age-appropriateness and suitabi
 **Rating:**
 * Choose the appropriate rating according to official PEGI information.
 
-**Themes:**
-* Choose the appropriate themes according to official PEGI information.
+**Descriptors:**
+* Choose the appropriate descriptors according to official PEGI information.
 
-**Synopsis:**
-* Add the official PEGI synopsis, if given.
+**Summary:**
+* Add the official PEGI summary (also known as synopsis), if given.
 
 ***
 
