@@ -61,13 +61,13 @@ Choose the appropriate rating according to official GRAC information.
 **Descriptors:**
 Choose the appropriate descriptors according to official GRAC information.
 
-**Sexuality**
-**Violence**
-**Fear, Horror, Threatening**
-**Language**
-**Alcohol, Tobacco, Drug**
-**Crime, Anti-societal**
-**Gambling**
+* Sexuality
+* Violence
+* Fear, Horror, Threatening
+* Language
+* Alcohol, Tobacco, Drug
+* Crime, Anti-societal
+* Gambling
 
 **Summary:**
 Add the official GRAC summary (also known as synopsis), if given.
@@ -82,15 +82,10 @@ Official site: [**https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificac
 Choose the appropriate rating according to official ClassInd information.
 
 * **L:** Suitable for all audiences
-
 * **10:** Not recommended for minors under ten
-
 * **12:** Not recommended for minors under twelve
-
 * **14:** Not recommended for minors under fourteen
-
 * **16:** Not recommended for minors under sixteen
-
 * **18:** Not recommended for minors under eighteen
 
 **Descriptors:**
