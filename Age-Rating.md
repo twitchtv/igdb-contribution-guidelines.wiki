@@ -75,7 +75,15 @@ Official site: [**https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificac
 Every film and computer game has to be classified before it can be legally made available to the Australian public, unless it is exempt or is being shown at a registered event. More information about specific games can be found on [**https://www.classification.gov.au**](https://www.classification.gov.au)
 
 **Rating:**
-* Choose the appropriate rating according to official ACB information.
+Choose the appropriate rating according to official ACB information.
+
+* **G:** General - The content is very mild in impact
+* **PG:** Parental Guidance - The content is mild in impact
+* **M:** Mature - The content is moderate in impact
+* **MA 15+:** Mature Accompanied - The content is strong in impact
+* **R 18+:** Restricted - The content is high in impact
+* **RC:** Refuse Classification / Banned games 
+
 
 **Summary:**
-* Add the official ACB summary (also known as synopsis), if given.
+* Add the official ACB summary (also known as synopsis), if given. Could also be found under the section "Consumer Advice".
