@@ -204,6 +204,43 @@ _**Example of games with such titles romanized according to IGDB guidelines:**_
 * Kiratto Kaiketsu 64 **Tantei-dan** ー **Correct**
 * Kira tto Kaiketsu 64 **Tanteidan** ー _Incorrect_
 
+
+***
+
+## Japanese Editions
+
+Editions limited to Japan (i.e. Editions and Collections that don't reach the West), should have their edition name romanized as per our guidelines. If the game has received an official westernized title, you should use that first and foremost. 
+
+**Example:**
+
+* [Hyrule Warriors: Treasure Box](https://www.igdb.com/games/hyrule-warriors-treasure-box )
+_(Japanese name: Zelda Musou Treasure Box)_
+
+* [Blue Reflection: Second Light - Special Collection Box](https://www.igdb.com/games/blue-reflection-second-light-special-collection-box )
+_(Japanese name: Blue Reflection Tie - Special Collection Box)_
+
+* [Keiken Zero na Classmate: Premium Edition](https://www.igdb.com/games/keiken-zero-na-classmate-premium-edition )
+_(Japanese name: Keiken Zero na Classmate: Premium Edition)_
+
+***
+
+## Japanese symbols in titles
+
+If a game has a title with symbols in it, such as ♡/★/△/ etc. put that name under “Stylized Title” under alternative titles. This goes for most unique Japanese symbols that aren’t used in game titles elsewhere, such as ～ and ー. 
+
+**Example:**
+
+* [Kakenuke Seishun Sparking!](https://www.igdb.com/games/kakenuke-seishun-sparking)
+_(Romanized Japanese Stylized title: Kakenuke★Seishun Sparking!)_
+
+* [Sugar Style](https://www.igdb.com/games/sugar-style )
+_(Romanized Japanese Stylized title: Sugar＊Style)_
+
+* [Love Live! School Idol Festival: After School Activity](https://www.igdb.com/games/love-live-school-idol-festival-after-school-activity )
+_(Romanized Japanese Stylized title: Love Live! School idol festival ~ after school ACTIVITY ~)_
+
+***
+
 ## A last note on Romanized titles
 Has a game been released internationally with a title that goes against our guidelines, we will make an exception for that game. However, unless the title has been officially released as a game, developers/publishers’ romanizations will be put as alternative titles would they be different from IGDB’s guidelines. 
 
