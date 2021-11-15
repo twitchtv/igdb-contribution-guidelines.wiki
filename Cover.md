@@ -26,7 +26,8 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - No nudity, sexual content, or other violations of our [content policies](https://www.igdb.com/content-policy)
 - No advertisements or calls-to-action
 - Covers cannot make use of fanart
-- A cover should only be removed if it's invalid. **Contributions that remove a cover without providing a replacement will not be accepted.**
+- A cover should only be removed if it's invalid. **Contributions that remove a cover without providing a replacement will be discarded.**
+- Continual cover changes due to the game being "updated". On IGDB, we prefer the original cover for the main game because 1) it preserves history and 2) because game types such as DLCs/, Expansions and Seasons have their own game pages. We don't have a suitable method in place to deal with ' game updates' in right now so when  uploading a cover, please keep this in mind.
 
 Any cover can be edited in order to fit our ‘perfect cover’ standard. Partial editing is also acceptable as long as the new version is an improvement of the old upload. 
 
