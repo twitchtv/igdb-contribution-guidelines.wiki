@@ -25,6 +25,9 @@ If an edit ends up being rejected the reason is probably one of the following:
 ### I'm a game developer/publisher and I would like to own a specific game page on IGDB. Is this possible?
 It's currently not possible to own specific pages but we are hoping to look into this in the near future! 
 
+### I/my company wants to add a brand new game but we don't want it to go online until a special date. What do I do?
+We currently do not have an embargo feature on IGDB, which means that once a game has been validated and accepted, it will appear immediately on IGDB and other sites that use our data (Twitch included). If you have a project that is heavily reliant on a release date, please contact us in Discord first so that we can look into how we can assist you. Please keep in mind that everything is dependent on the game and the situation. 
+* _Putting 'delisted' as a status on your game page will not hide the game on IGDB or other pages._
 ***
 
 ### Talk to us in the comments!
