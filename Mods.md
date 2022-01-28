@@ -1,7 +1,9 @@
 Mods are a tricky thing. Usually, we allow mods on a case by case basis after thorough research and community discussion. Please talk to us before adding a mod. Typically if the mod is only a graphic or UI update it would not be allowed.
 Being listed on modDB or NexusMods is not a sufficient reason to be included on IGDB.
 
-Most mods will be accepted as long as they don't break any rules.
+Most mods will be accepted as long as they don't break any rules, **however** it must have been released by the time of submission.
+
+Please refrain from adding mods that do not add or modify gameplay.
 
 **For unofficial mods, do not add any links that go to any illegal download sources. This is not allowed on IGDB.**
 
