@@ -27,7 +27,22 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - No advertisements or calls-to-action
 - Covers cannot make use of fanart
 - A cover should only be removed if it's invalid. **Contributions that remove a cover without providing a replacement will be discarded.**
-- Continual cover changes due to the game being "updated". On IGDB, we prefer the original cover for the main game because 1) it preserves history and 2) because game types such as DLCs/, Expansions and Seasons have their own game pages. We don't have a suitable method in place to deal with "game updates" in right now so when uploading a cover, please keep this in mind.
+- Adding a DLC/Expansion or Season cover to a main game. Since those game types have their own page on IGDB, the cover for the main/base game should be different. 
+
+## FAQ
+* **We decided to revamp our presskit and add new marketing material for our game. Is it possible to update our IGDB cover using our new media assets?**
+
+Yes! We do allow cover updates based on new marketing materials.
+
+* **We just released a massive update to our game and would like to upload a new cover. Is this allowed?**
+
+Yes, as long as the update does not fall under the DLC/Expansion and Season category and does not have a different title or additional subtitle. Just make sure the logo remains the same as it was before. We currently do not have a good system in place for organizing updates and patches (especially when more than just the cover needs to be edited), so please keep in mind that some contributions may be rejected.
+
+* **We just released a new season of our game and would like to upload our seasonal cover to the base game. Is this okay?**
+
+No, as previously stated, we want seasonal covers to be part of their own 'season' page on IGDB. This is done to distinguish between the various game types that we have in the database. This also means that if you added a cover featuring a seasonal event or character but kept the original game title (from the base game), that contribution would likely be rejected.
+
+***
 
 Any cover can be edited in order to fit our ‘perfect cover’ standard. Partial editing is also acceptable as long as the new version is an improvement of the old upload. 
 
