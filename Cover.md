@@ -38,6 +38,8 @@ Yes! We do allow cover updates based on new marketing materials.
 
 Yes, as long as the update does not fall under the DLC/Expansion and Season category and does not have a different title or additional subtitle. Just make sure the logo remains the same as it was before. We currently do not have a good system in place for organizing updates and patches (especially when more than just the cover needs to be edited), so please keep in mind that some contributions may be rejected.
 
+_Adding a cover with a new character is fine as long as the character is a part of a significant update and not a season._
+
 * **We just released a new season of our game and would like to upload our seasonal cover to the base game. Is this okay?**
 
 No, as previously stated, we want seasonal covers to be part of their own 'season' page on IGDB. This is done to distinguish between the various game types that we have in the database. This also means that if you added a cover featuring a seasonal event or character but kept the original game title (from the base game), that contribution would likely be rejected.
