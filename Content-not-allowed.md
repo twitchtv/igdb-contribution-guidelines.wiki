@@ -20,6 +20,9 @@ _Please be aware that if we believe your game is too early in development, it ma
 
 
 
+### Games without gameplay
+
+Games with little to no gameplay elements will be validated on a case by case basis and may be rejected if it goes against what we consider to be a videogame.
 
 
 
