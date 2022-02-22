@@ -245,3 +245,12 @@ _(Romanized Japanese Stylized title: Love Live! School idol festival ~ after sch
 Has a game been released internationally with a title that goes against our guidelines, we will make an exception for that game. However, unless the title has been officially released as a game, developers/publishers’ romanizations will be put as alternative titles would they be different from IGDB’s guidelines. 
 
 This is to keep IGDB as consistent as possible, as Japanese romanization has a tendency to differ from company to company, and in certain cases even from release to release even though the company might stay the same.
+
+* **How should the spelling be for series and franchises?**
+
+The spelling/romanization should adhere to the same standards as our current Japanese spelling guidelines.
+
+**Examples:**
+
+* [Chou Aniki](https://www.igdb.com/games/chou-aniki): The series/franchise for this game should be spelled “Chou Aniki” and not “Chō Aniki” which is an alternative spelling.
+* [Jikkyou Powerful Pro Yakyuu 4](https://www.igdb.com/games/jikkyou-powerful-pro-yakyuu-4): The series should be spelled Jikkyou Powerful Pro Yakyuuand not Jikkyō Powerful Pro Yakyū 4 which is an alternative spelling. 
