@@ -44,6 +44,15 @@ _Adding a cover with a new character is fine as long as the character is a part 
 
 No, as previously stated, we want seasonal covers to be part of their own 'season' page on IGDB. This is done to distinguish between the various game types that we have in the database. This also means that if you added a cover featuring a seasonal event or character but kept the original game title (from the base game), that contribution would likely be rejected.
 
+* **Tell me about covers for bundles!**
+
+Sometimes games are only available as part of a bundle, however in order to properly organize this data, we provide bundle games their own pages. This is decided on a case-by-case basis and is dependent on a variety of factors, including whether the game has its own menu screen and/or achievements. It's essential that the game covers differ in order to distinguish these individual games from the bundle as a whole. As a result, please don't use the same cover for each game. Instead, we'd use official artwork or, in certain circumstances, go without a cover altogether.
+
+**Examples:**
+
+* [Uncharted: Legacy of Thieves Collection](https://www.igdb.com/games/uncharted-legacy-of-thieves-collection) (a bundle)
+* [Uncharted: The Lost Legacy Remastered](https://www.igdb.com/games/uncharted-the-lost-legacy-remastered) (part of the bundle but not released on its own)
+
 ***
 
 Any cover can be edited in order to fit our ‘perfect cover’ standard. Partial editing is also acceptable as long as the new version is an improvement of the old upload. 
