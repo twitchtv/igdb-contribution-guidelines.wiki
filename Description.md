@@ -8,6 +8,7 @@ The description is a summary of the game that acts as the first basis of knowled
 - Copy-pasting directly from Wikipedia, App stores, etc. and thus including the markdown script.
 - Adding text that includes release dates and developer information as those are redundant.
 - Adding description with game titles that includes ™ or ®.
+- Adding text in all caps.
 - Using bad language like swear words and sexually suggestive language. 
 - Adding notes that say: (from Steam) or (from Source)
 - Adding multiple titles (like a Japanese title in kanji and romaji). Save that for the 'Alternative Titles' section instead!
