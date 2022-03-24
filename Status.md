@@ -7,7 +7,7 @@ Default option. If no other status fits the game, leave this blank. A released g
 The game has been released to a limited public. It is playable but is lacking a lot of features that would make it finished. This stage takes place before beta.
 
 **BETA:**
-The game has been released in an early phase, bugs and features are still being implemented. The stage takes place after the Alpha.
+The game has been released in an early phase, bugs and features are still being worked on. The stage takes place after the Alpha.
 
 **Early Access:**
 The game is in its early stages of development and incomplete in its features, but has been opened to the public. This stage can run in parallel with alpha and beta stages. An Early Access game is considered released and requires a release date, so users can rate and review it.
