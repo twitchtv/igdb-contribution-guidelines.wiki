@@ -14,13 +14,13 @@ Your contribution will be reviewed within 24hrs (it usually only takes a couple 
 ### What happens if my contribution gets rejected?
 You will get a notification on IGDB saying that it's been 'discarded'. We usually will give a reason via our comment system when discarding as well. 
 
-_Please note that we currently have a bug in the system when it comes to discarding new entries. If your contribution gets discarded, reach out to us in Discord or re-submit and start a chat with us in the comments field._
-
 ### Why isn’t [game title] accepted in the database?
 If an edit ends up being rejected the reason is probably one of the following:
 1. The edit is filled with incorrect information or media.
 2. The game already exists in the database (Duplicate entry).
 3. The edit contains content that isn’t supported on IGDB.
+4. We reached out to ask a question but didn't get a response.
+5. The entry has no gameplay or links so we can't validate the entry.
 
 ### I'm a game developer/publisher and I would like to own a specific game page on IGDB. Is this possible?
 It's currently not possible to own specific pages but we are hoping to look into this in the near future! 
