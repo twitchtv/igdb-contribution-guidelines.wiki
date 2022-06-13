@@ -6,7 +6,7 @@ _If a game is available to the general public, it should be possible for consume
 
 ‘**Closed Betas**’ and ‘**Alpha Play Tests**’ may not fit into these categories. The same goes for ‘**limited time releases**’.
 
-Please note that '_Edition specific_' release dates should be added on the page for that edition only.
+Please note that '_Edition specific_' release dates should be added to the page for that edition only.
 
 
 ## Platform
