@@ -4,7 +4,7 @@ We’ll always go with the earliest date first, (for example beta, early access 
 
 _If a game is available to the general public, it should be possible for consumers to rate and review it._
 
-‘**Closed Betas**’ and ‘**Alpha Play Tests**’ may not fit into these categories. The same goes for ‘**limited time releases**’.
+‘**Closed Betas**’ and ‘**Alpha Play Tests**’ may not fit into these categories. The same goes for ‘**Limited Time Releases**’.
 
 Please note that '_Edition specific_' release dates should be added to the page for that edition only.
 
