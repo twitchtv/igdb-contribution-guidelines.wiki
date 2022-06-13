@@ -8,6 +8,11 @@ _If a game is available to the general public, it should be possible for consume
 
 Please note that '_Edition specific_' release dates should be added to the page for that edition only.
 
+Currently **we do not accept** release dates for games being released via a subscription service unless it’s also released as a separate title.
+
+**Examples:** 
+_**Yakuza 0**_ being playable on _**Xbox Series X**_ via _**Xbox Game Pass**_ or _**Super Mario Bros. 3**_ being playable on _**Nintendo Switch**_ via _**Nintendo Switch Online**_.
+
 
 ## Platform
 
