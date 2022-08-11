@@ -19,7 +19,9 @@ The title must be official (localized and not translated) and written in that co
 * Please refrain from using a romanized title. That can be added as an 'Alternative Name.'
 * Stylized titles should also be added to ‘Alternative Name’ (see examples below). 
 
-Localization does not always imply a direct translation of the title. Instead of being translated verbatim into the language, a game will frequently have a whole new name in a specific location (“_Yakuza_” (NA/EU) vs. “_Like a Dragon_” (JP). **Please ensure that you are adding the official localized title rather than a translation.**
+Localization does not always imply a direct translation of the title. Instead of being translated verbatim into the language, a game will frequently have a whole new name in a specific location (“_Yakuza_” (NA/EU) vs. “_Like a Dragon_” (JP). 
+
+**Please ensure that you are adding the official localized title rather than a translation.**
 
 
 **Example:**
