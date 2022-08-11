@@ -7,7 +7,7 @@ You can currently contribute localized information to a '**Localized Title**' an
 * Korean/Korea
 * Europe
 
-Please keep in mind that each localization are limited to **one cover** and **one title**. If you try to add more than one submission per language, you will receive an error message and won't be able to submit your contribution for validation.
+Please keep in mind that each localized region is unique, and is limited to **one cover** and **one title**. If you try to add more than one submission per language, you will receive an error message and won't be able to submit your contribution for validation.
 
 _Localization will be validated separately from other game contributions, and the queue's SLA will vary depending on volume._
 
