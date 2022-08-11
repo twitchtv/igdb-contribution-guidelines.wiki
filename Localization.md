@@ -40,13 +40,13 @@ We have a section called "Symbols and Roman Letters in Japanese Original Titles"
 Europe is used for games with multiple title variations depending on the region of release (for example: EU vs NA). Think of Europe as games released in the PAL region. It does not refer to a specific country, such as "Germany," or "France". **A European title is usually still in English.**
 
 * If you want to add a title in a language that isn't listed under Localization, go to the General tab and select 'Alternative Names.' Additional languages will be added at a later time. 
-* If you want us to add a specific language for Localization, please send us a suggestion via [UserVoice](https://twitch.uservoice.com/forums/929953-igdb?category_id=389353).
+* If you want us to add a specific region for Localization, please send us a suggestion via [UserVoice](https://twitch.uservoice.com/forums/929953-igdb?category_id=389353).
 
 **Example:** 
 
 * In Europe, [**Ratchet & Clank: Going Commando**](https://www.igdb.com/games/ratchet-clank-going-commando) was renamed Ratchet & Clank 2: Locked and Loaded. So, for 'Europe,' we would use that title for localization.
 * [**Bully**](https://www.igdb.com/games/bully) was released in the EU region as Canis Canem Edit. 
-* [**Pokémon Sun**](https://www.igdb.com/games/pokemon-sun)has multiple Localized titles (such as Spanish, German, Italian and French) but none of them would fit as a title for Europe. So for this example, we would add the Japanese title ポケットモンスターサン and keep the Europe field blank.
+* [**Pokémon Sun**](https://www.igdb.com/games/pokemon-sun) has multiple Localized titles (such as Spanish, German, Italian and French) but none of them would fit as a title for Europe. So for this example, we would add the Japanese title ポケットモンスターサン and keep the Europe field blank.
 
 The NA title should be added to our '**General**' tab. If no NA title exists (for example, a game that has not been released in the West/has not received an English localization), we will use the original title (_and in romanization if applicable_).
 
