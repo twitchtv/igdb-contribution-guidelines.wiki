@@ -1,0 +1,85 @@
+### Intro
+
+On IGDB, English is the default language (NA standard). Localized data refers to official information released in a specific country and in the native tongue of that region (or to simplify: how the game is known in that region.)
+
+You can currently contribute localized information to a '**Localized Title**' and a '**Localized Cover**' in the following languages/regions:
+* Japanese/Japan
+* Korean/Korea
+* Europe
+
+Please keep in mind that each localization can only have one cover and one title. If you try to add more than one submission per language, you will receive an error message and won't be able to submit your contribution for validation.
+
+_Localization will be validated separately from other game contributions, and the queue's SLA will vary depending on volume._
+
+
+***
+
+### Titles
+The title must be official (localized and not translated) and written in that country's alphabet (such as Kana for Japanese and Hangul for Korean).
+* Please refrain from using a romanized title. That can be added as an 'Alternative Name.'
+* Stylized titles should also be added to ‘Alternative Name’ (see examples below). 
+
+Localization does not always imply a direct translation of the title. Instead of being translated verbatim into the language, a game will frequently have a whole new name in a specific location (“_Yakuza_” (NA/EU) vs. “_Like a Dragon_” (JP). **Please ensure that you are adding the official localized title rather than a translation.**
+
+
+**Example:**
+* [**Yakuza 0**](https://www.igdb.com/games/yakuza-0) is the NA title for ‘_Ryuu ga Gotoku 0: Chikai no Basho_’. The localized title for Yakuza 0 is 龍が如く0 誓いの場所.
+
+* [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂‼ちょろゴンブレス.
+
+* [**Laid-Back Camp: Virtual - Fumoto Campsite**](https://www.igdb.com/games/laid-back-camp-virtual-fumoto-campsite) is the NA title for ゆるキャン 麓キャンプ場編. The game also came out in Korea, localized as 유루캠Δ VIRTUAL CAMP ～산기슭 캠핑장 편～.
+
+* [**Nexus: The Kingdom of the Winds**](https://www.igdb.com/games/nexus-the-kingdom-of-the-winds) was released in Korea as 바람의 나라.
+
+We have a section called "Symbols and Roman Letters in Japanese Original Titles" in our guidelines for [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization) that may be useful when adding Japanese Localization.
+
+**Note**: _We are currently working on guidelines for Korean spelling in Romanization._
+
+Europe is used for games with multiple title variations depending on the region of release (for example: EU vs NA). Think of Europe as games released in the PAL region. It does not refer to a specific country, such as "Germany," or "France". **A European title is usually still in English.**
+
+* If you want to add a title in a language that isn't listed under Localization, go to the General tab and select 'Alternative Names.' Additional languages will be added at a later time. 
+* If you want us to add a specific language for Localization, please send us a suggestion via [UserVoice](https://twitch.uservoice.com/forums/929953-igdb?category_id=389353).
+
+**Example:** 
+
+* In Europe, [**Ratchet & Clank: Going Commando**](https://www.igdb.com/games/ratchet-clank-going-commando) was renamed Ratchet & Clank 2: Locked and Loaded. So, for 'Europe,' we would use that title for localization.
+* [**Bully**](https://www.igdb.com/games/bully) was released in the EU region as Canis Canem Edit. 
+* [**Pokémon Sun**](https://www.igdb.com/games/pokemon-sun)has multiple Localized titles (such as Spanish, German, Italian and French) but none of them would fit as a title for Europe. So for this example, we would add the Japanese title ポケットモンスターサン and keep the Europe field blank.
+
+The NA title should be added to our '**General**' tab. If no NA title exists (for example, a game that has not been released in the West/has not received an English localization), we will use the original title (_and in romanization if applicable_).
+
+**Example:**
+
+* [**Onegai My Melody: Yume no Kuni no Daibouken**](https://www.igdb.com/games/onegai-my-melody-yume-no-kuni-no-daibouken) - A DS game in the My Melody franchise only released in Japan.
+* [**Bienvenue chez les Ch’tis**](https://www.igdb.com/games/bienvenue-chez-les-chtis/) - A party game released in France only (based on a French movie)
+
+***
+
+### Covers
+
+A localized cover should follow the same cover guidelines that we have for our standard covers. Please read them before submitting a contribution: [**Cover Guidelines**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover) 
+
+* Verify that the title you add matches the title on the cover (stylization excluded).
+* The image should have a minimum resolution of 600x800 and a 3x4 ratio, with no company/platform logos or age rating marks.
+* If you create your own cover, make sure to use official artwork and logos.
+* Always try to upload the cover for the game's initial release. If that is no longer available, a later cover is acceptable.
+* Unless you’re adding a cover for a specific game type (i.e. Edition, DLC, Season etc.) the main cover should always be used for the main game.
+* A written title and a logo on a cover may not always match. This is acceptable as long as the data is official and correct.
+
+**Example:** 
+
+* [**Resident Evil 2**](https://www.igdb.com/games/resident-evil-2) is has the title バイオハザード 2 in Japanese, but the main title on the cover is romanized as Biohazard 2.
+* Other games will be decided on a case by case basis. [**Final Fantasy**](https://www.igdb.com/games/final-fantasy-vii) in Japan uses both Kana and the Roman alphabet due to its popularity. For the sake of Localization, we would go with the Kana ファイナルファンタジー.
+* Games like [**Until Dawn**](https://www.igdb.com/games/until-dawn), ended up getting a double title in Japan and was called Until Dawn -惨劇の山荘-. Here it makes sense to keep both.
+
+![L_p0096498552 copy](https://user-images.githubusercontent.com/27626513/184106008-e06d8800-2840-440a-98e5-e9425b55556c.jpg)
+
+
+_**For other unusual cases, we may hold a discussion before deciding what to do.**_
+
+### Visual Example
+![localizedCover_guidelines copy](https://user-images.githubusercontent.com/27626513/184106745-dbfa0ff9-d531-4890-9a17-dcf89a57a1ab.jpg)
+
+***
+
+**Removing data** for a language will result in the deletion of the entire localization. When removing data for any reason, make sure you have sources/links to send us along with the contribution (using the comments channel).
