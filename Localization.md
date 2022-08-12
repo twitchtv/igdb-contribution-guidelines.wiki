@@ -19,7 +19,7 @@ The title must be official (localized and not translated) and written in that co
 * Please refrain from using a romanized title. That can be added as an 'Alternative Name.'
 * Stylized titles should also be added to ‘Alternative Name’ (see examples below). 
 
-Localization does not always imply a direct translation of the title. Instead of being translated verbatim into the language, a game will frequently have a whole new name in a specific location (“_Yakuza_” (NA/EU) vs. “_Like a Dragon_” (JP). 
+Localization does not always imply a direct translation of the title. Instead of being translated verbatim into the language, a game will frequently have a whole new name in a specific location (“_Yakuza_” (NA/EU) vs. “_Like a Dragon_” (JP)). 
 
 **Please ensure that you are adding the official localized title rather than a translation.**
 
@@ -29,7 +29,7 @@ Localization does not always imply a direct translation of the title. Instead of
 
 * [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂‼ちょろゴンブレス.
 
-* [**Laid-Back Camp: Virtual - Fumoto Campsite**](https://www.igdb.com/games/laid-back-camp-virtual-fumoto-campsite) is the NA title for ゆるキャン 麓キャンプ場編. The game also came out in Korea, localized as 유루캠Δ VIRTUAL CAMP ～산기슭 캠핑장 편～.
+* [**Laid-Back Camp: Virtual - Fumoto Campsite**](https://www.igdb.com/games/laid-back-camp-virtual-fumoto-campsite) is the NA title for ゆるキャン 麓キャンプ場編. The game also came out in Korea, localized as 유루캠Δ VIRTUAL CAMP 산기슭 캠핑장 편.
 
 * [**Nexus: The Kingdom of the Winds**](https://www.igdb.com/games/nexus-the-kingdom-of-the-winds) was released in Korea as 바람의 나라.
 
