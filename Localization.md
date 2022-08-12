@@ -66,7 +66,7 @@ A localized cover should follow the same cover guidelines that we have for our s
 * If you create your own cover, make sure to use official artwork and logos.
 * Always try to upload the cover for the game's initial release. If that is no longer available, a later cover is acceptable.
 * Unless you’re adding a cover for a specific game type (i.e. Edition, DLC, Season etc.) the main cover should always be used for the main game.
-* A written title and a logo on a cover may not always match. This is acceptable as long as the data is official and correct.
+* In some cases, a written title and a logo on a cover may not always match. A good example would be when a game is released in Japan with a title in Kana, but the cover has a romanized logo. For these cases, we would accept the cover with the romanization (as long as it's official) but we would want the title to stay in kana.
 
 **Example:** 
 
