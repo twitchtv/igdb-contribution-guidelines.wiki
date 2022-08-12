@@ -70,7 +70,7 @@ A localized cover should follow the same cover guidelines that we have for our s
 
 **Example:** 
 
-* [**Resident Evil 2**](https://www.igdb.com/games/resident-evil-2) is has the title バイオハザード 2 in Japanese, but the main title on the cover is romanized as Biohazard 2.
+* [**Resident Evil 2**](https://www.igdb.com/games/resident-evil-2) has the title バイオハザード 2 in Japanese, but the main title on the cover is romanized as Biohazard 2.
 * [**Final Fantasy**](https://www.igdb.com/games/final-fantasy-vii) in Japan uses both Kana and the Roman alphabet due to its popularity. For the sake of Localization, we would go with the Kana ファイナルファンタジー.
 * Games like [**Until Dawn**](https://www.igdb.com/games/until-dawn), ended up getting a double title in Japan and was called Until Dawn -惨劇の山荘-. Here it makes sense to keep both.
 
