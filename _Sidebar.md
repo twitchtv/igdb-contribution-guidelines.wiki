@@ -20,6 +20,7 @@
     * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
     * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
     * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
+    * [Appeal a decision](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Appeal-a-decision)
 * **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
         * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
