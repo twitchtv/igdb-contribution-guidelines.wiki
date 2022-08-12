@@ -37,7 +37,7 @@ We have a section called "Symbols and Roman Letters in Japanese Original Titles"
 
 **Note**: _We are currently working on guidelines for Korean spelling in Romanization._
 
-Europe is used for games with multiple title variations depending on the region of release (for example: EU vs NA). Think of Europe as games released in the PAL region. It does not refer to a specific country, such as "Germany," or "France". **A European title is usually still in English.**
+Europe is used for games with multiple title variations depending on the region of release (for example: EU vs NA). Think of Europe as games released in the PAL region. It does not refer to a specific country, such as "Germany," or "France". **A European title is usually still in English** and should follow our original guidelines for '[**Titles**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)'.
 
 * If you want to add a title in a language that isn't listed under Localization, go to the General tab and select 'Alternative Names.' Additional languages will be added at a later time. 
 * If you want us to add a specific region for Localization, please send us a suggestion via [UserVoice](https://twitch.uservoice.com/forums/929953-igdb?category_id=389353).
