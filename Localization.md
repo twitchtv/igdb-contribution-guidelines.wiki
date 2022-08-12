@@ -79,7 +79,7 @@ A localized cover should follow the same cover guidelines that we have for our s
 _**For other unusual cases, we may hold a discussion before deciding what to do.**_
 
 ### Visual Example
-![localizedCover_guidelines copy](https://user-images.githubusercontent.com/27626513/184106745-dbfa0ff9-d531-4890-9a17-dcf89a57a1ab.jpg)
+![cover_example_loc (1) copy](https://user-images.githubusercontent.com/27626513/184337450-0a02a382-c58e-48f7-bba4-a1d080963b8d.jpg)
 
 ***
 
