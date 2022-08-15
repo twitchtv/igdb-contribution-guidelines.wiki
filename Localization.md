@@ -27,7 +27,9 @@ Localization does not always imply a direct translation of the title. Instead of
 **Example:**
 * [**Yakuza 0**](https://www.igdb.com/games/yakuza-0) is the NA title for ‘_Ryuu ga Gotoku 0: Chikai no Basho_’. The localized title for Yakuza 0 is 龍が如く0 誓いの場所.
 
-* [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂‼ちょろゴンブレス.
+* [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂‼ ちょろゴンブレス.
+
+_To distinguish between words in Asian titles, they often use -, ～ or middle dots/interpunct (especially if a game title is long). On IGDB, we wish to use space instead (half-width, as in a normal space that you use when typing in English)._
 
 * [**Laid-Back Camp: Virtual - Fumoto Campsite**](https://www.igdb.com/games/laid-back-camp-virtual-fumoto-campsite) is the NA title for ゆるキャン 麓キャンプ場編. The game also came out in Korea, localized as 유루캠Δ VIRTUAL CAMP 산기슭 캠핑장 편.
 
