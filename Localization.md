@@ -1,6 +1,6 @@
 ### Intro
 
-On IGDB, English is the default language (NA standard). Localized data refers to official information released in a specific country and in the native tongue of that region (or to simplify: how the game is known in that region.)
+On IGDB, English (NA standard) is the default language. Localized data refers to official information released in a specific country and in the native tongue of that region (or to simplify: how the game is known in that region.)
 
 You can currently contribute localized information to a '**Localized Title**' and a '**Localized Cover**' in the following languages/regions:
 * Japanese/Japan
