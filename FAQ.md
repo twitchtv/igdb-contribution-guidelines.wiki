@@ -7,7 +7,7 @@
 Your contribution will be pending until it's been reviewed by an admin.
 
 ### How long does it take for my contribution to get accepted?
-Your contribution will be reviewed within 24hrs (it usually only takes a couple of hours, if not less). You will get a notification on IGDB when your contribution have been accepted.
+Your contribution will be reviewed within 24hrs (it usually only takes a couple of hours, if not less). You will get a notification on IGDB when your contribution has been accepted.
 
 ℹ️ We usually do not review any contributions during the weekends and holidays. If you add/edit anything during that time, please take into consideration that it may take longer than 72 hours to have your contribution validated.
 
