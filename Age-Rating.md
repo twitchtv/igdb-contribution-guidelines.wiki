@@ -32,11 +32,9 @@ Choose the appropriate descriptors according to official ESRB information.
 * Language
 * Lyrics	
 * Mature Humor	
-* Mild Violence	
 * Nudity	
 * Partial Nudity	
 * Real Gambling	
-* Realistic Blood & Gore
 * Sexual Content	
 * Sexual Themes	
 * Sexual Violence	
@@ -46,12 +44,30 @@ Choose the appropriate descriptors according to official ESRB information.
 * Strong Sexual Content	
 * Suggestive Themes	
 * Tobacco Reference	
-* Use of Drugs	
-* Use of Alcohol	
-* Use of Tobacco	
+* Use of Alcohol
+* Use of Drugs		
+* Use of Tobacco
+* Violence	
+* Violent References
+* Animated Violence
+* Mild Language
+* Mild Violence
 * Use of Drugs and Alcohol
 * Drug and Alcohol Reference
-* Violence
+* Mild Suggestive Themes
+* Mild Cartoon Violence
+* Mild Blood
+* Realistic Blood and Gore 
+* Realistic Violence
+* Alcohol and Tobacco Reference
+* Mature Sexual Themes
+* Mild Animated Violence
+* Mild Sexual Themes
+* Use of Alcohol and Tobacco
+* Animated Blood and Gore
+* Mild Fantasy Violence
+* Mild Lyrics
+* Realistic Blood 
 
  **Summary:**
 Add the official ESRB summary (also known as synopsis), if given.
