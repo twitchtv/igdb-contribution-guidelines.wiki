@@ -39,3 +39,8 @@ IMAGE HERE
 IGDB의 가이드라인에는 [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization) (일본어 철자: 로마자) 섹션이 있습니다. 일본어 로컬라이징 정보를 추가하실 때 참고 부탁드립니다.
 
 *참고: 현재 한국어 로마자 변환을 다룬 가이드라인도 작업 중입니다.
+
+유럽은 출시일이나 지역에 따라 조금씩 다른 제목을 가진 경우가 많습니다. (예: 북미권과 유럽권의 제목 차이) IGDB의 로컬라이징에서 유럽권은 ‘독일’ 또는 ‘프랑스’처럼 특정 국가를 지칭하지 않습니다. 유럽권 제목은 대체로 영어로 표기됩니다.
+
+* 로컬라이징 목록에 없는 언어의 제목을 추가하려면 일반 탭에서 대안 제목으로 추가해주십시오. 다른 언어들도 추가될 예정입니다.
+* 만약 IGDB에 특정 언어의 로컬라이징을 추가하고 싶다면 저희에게 [UserVoice](https://twitch.uservoice.com/forums/929953-igdb?category_id=389353)를 통해 의견을 보내주십시오.
