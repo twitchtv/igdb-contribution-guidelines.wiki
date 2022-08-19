@@ -1,4 +1,4 @@
-_Age ratings are systems that are used to ensure that entertainment content, such as games, and mobile apps, is clearly labeled with a minimum age recommendation based on the content. There are numerous organizations that rate games in various regions._
+_Age ratings are a way to ensure that entertainment content, such as games, and mobile apps, are clearly labeled with a minimum age recommendation based on the content. There are numerous organizations that rate games in various regions._
 
 **Please note that we only accept official ratings**. This means that the rating must come from one of the sources listed below and should not be decided by a development studio or publisher. If no other rating exists, we will accept IARC (International Age Rating Coalition). If your game has received multiple ratings, including IARC, we prefer ESRB (and other ratings such as PEGI/CERO, etc.) as the first option.
 ***
