@@ -1,5 +1,4 @@
-Please note that we only accept official ratings. If the game has not been rated by official sources, or the rating is still pending, please leave them blank.
-
+**Please note that we only accept official ratings**. This means that the rating must come from one of the sources listed below and should not be decided by a development studio or publisher. If no other rating exists, we will accept IARC (International Age Rating Coalition). If your game has received multiple ratings, including IARC, we prefer ESRB (and other ratings such as PEGI/CERO, etc.) as the first option.
 ***
 
 ### ESRB (North American Standard)
