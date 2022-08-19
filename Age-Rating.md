@@ -3,7 +3,7 @@ Please note that we only accept official ratings. If the game has not been rated
 ***
 
 ### ESRB (North American Standard)
-ESRB ratings provide information about what’s in a game or app so parents and consumers can make informed choices about which games are right for their family. More information about specific games can be found on **www.esrb.org**
+**www.esrb.org**
 
  **Rating:**
 Choose the appropriate rating according to official ESRB information.
@@ -60,7 +60,7 @@ Add the official ESRB summary (also known as synopsis), if given.
 ***
 
 ### PEGI (European Standard)
-PEGI provides age classifications for video games in 38 European countries. The age rating confirms that the game is appropriate for players of certain age. PEGI considers the age suitability of a game, not the level of difficulty. More information about specific games can be found on **www.pegi.info**
+**www.pegi.info**
 
 **Rating:**
 Choose the appropriate rating according to official PEGI information.
@@ -89,8 +89,7 @@ Add the official PEGI summary (also known as synopsis), if given.
 
 ***
 ### CERO (Japanese Standard)
-The major objective of CERO is, as computer and video games are ever being diversified following the development of the computer entertainment culture, to provide people in general and game consumers with information necessary for them to select computer and
-video games, help young people grow in a healthy and sound environment and maintain society's ethical standards at a proper level by implementing age-appropriateness ratings for computer and video games. More information about specific games can be found on [**https://www.cero.gr.jp/en**](https://www.cero.gr.jp/en)
+[**https://www.cero.gr.jp/en**](https://www.cero.gr.jp/en)
 
 **Rating:**
 Choose the appropriate rating according to official CERO information.
@@ -117,7 +116,7 @@ Choose the appropriate descriptors according to official CERO information.
 
 ***
 ### USK (German Standard)
-Unterhaltungssoftware Selbstkontrolle (abbreviated USK) is the organization responsible for video game ratings in Germany. More information about specific games can be found on [**https://usk.de/en**](https://usk.de/en)
+[**https://usk.de/en**](https://usk.de/en)
 
 **Rating:**
 Choose the appropriate rating according to official USK information.
@@ -130,7 +129,7 @@ Choose the appropriate rating according to official USK information.
 
 ***
 ### GRAC (South Korean Standard)
-GRAC has been independently administered for the classification of game contents which are manufactured and distributed in Korea. Also, the GRAC reviews illegally distributed game websites, arcade game machines and gambling games to protect the public from negative influences such as illegal gambling, excessive violence and nudity. More information about specific games can be found on [**https://www.grac.or.kr/english/**](https://www.grac.or.kr/english/)
+[**https://www.grac.or.kr/english/**](https://www.grac.or.kr/english/)
 
 **Rating:**
 Choose the appropriate rating according to official GRAC information.
@@ -158,8 +157,7 @@ Add the official GRAC summary (also known as synopsis), if given.
 
 ***
 ### ClassInd (Brazilian Standard)
-The advisory rating Classificação Indicativa (abbreviated ClassInd) is a content rating system for the classification of games in Brazil. The ClassInd rating system is controlled by the Advisory Rating Coordination of the Department of Justice Politics. 
-Official site: [**https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1**](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1)
+[**https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1**](https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1)
 
 **Rating:**
 Choose the appropriate rating according to official ClassInd information.
@@ -191,7 +189,7 @@ Choose the appropriate descriptors according to official ClassInd information.
 _These descriptors exist also exist in Portuguese_
 ***
 ### ACB (Australian Standard)
-Every computer game has to be classified before it can be legally made available to the Australian public, unless it is exempt or is being shown at a registered event. More information about specific games can be found on [**https://www.classification.gov.au**](https://www.classification.gov.au)
+[**https://www.classification.gov.au**](https://www.classification.gov.au)
 
 **Rating:**
 Choose the appropriate rating according to official ACB information.
