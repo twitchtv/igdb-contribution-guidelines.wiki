@@ -11,6 +11,10 @@ IGDB의 디폴트 언어는 북미권 영어입니다. 유저들은 다양한 �
 
 _로컬라이징 정보 기여는 다른 정보 기여와 분리되어 별도로 검증될 예정이며, 유저들의 기여 정보량에 따라 처리 속도가 다릅니다._
 
+
+***
+
+
 ### 제목
 
 제목은 개인이 임의로 번역한 게 아닌 공식 제목으로, 해당 국가의 언어로 쓰여야 합니다. (예를 들어 한국어 제목은 한글로, 일본어 제목은 가타카나/히라가나로)
@@ -56,3 +60,6 @@ IGDB의 가이드라인에는 [Japanese Spelling: Romanization](https://github.c
 **예시:** 
 1. [Onegai My Melody: Yume no Kuni no Daibouken](https://www.igdb.com/games/onegai-my-melody-yume-no-kuni-no-daibouken) - 일본에서만 출시된 마이멜로디 프랜차이즈의 DS 게임. (로마자 변환 제목)
 1. [Bienvenue chez les Ch’tis](https://www.igdb.com/games/bienvenue-chez-les-chtis/) - 프랑스에서만 출시된 파티용 게임
+
+
+***
