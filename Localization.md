@@ -1,3 +1,9 @@
+**한국어로 쓰인 로컬라이징 가이드라인은 여기에서 확인할 수 있습니다.**
+
+(Localization Guidelines in Korean)
+
+***
+
 ### Intro
 
 On IGDB, English (NA standard) is the default language. Localized data refers to official information released in a specific country and in the native tongue of that region (or to simplify: how the game is known in that region.)
@@ -10,7 +16,6 @@ You can currently contribute localized information to a '**Localized Title**' an
 Please keep in mind that each localized region is unique, and is limited to **one cover** and **one title**. If you try to add more than one submission per language, you will receive an error message and won't be able to submit your contribution for validation.
 
 _Localization will be validated separately from other game contributions, and the queue's SLA will vary depending on volume._
-
 
 ***
 
