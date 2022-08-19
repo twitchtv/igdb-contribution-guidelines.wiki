@@ -23,7 +23,7 @@ _로컬라이징 정보 기여는 다른 정보 기여와 분리되어 별도로
 1. 한글 로마자 변환 제목 예시: ‘Eojjeonji Joeun Iri Saenggil Geot Gateun Jeonyeok’
 1. 한글 로마자 변환 참고 사이트: http://roman.cs.pusan.ac.kr/
 
-IMAGE HERE
+<img width="387" alt="screenshot of Korean romanization website" src="https://user-images.githubusercontent.com/27626513/185574760-6fd9a12f-d1ec-4843-9dab-296878c841e8.png">
 
 * 특수문자를 포함한 제목 또한 Stylized 대안 제목으로 추가되어야 합니다. (아래 예시를 참고 부탁드립니다.)
 
