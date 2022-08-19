@@ -21,15 +21,13 @@ Choose the appropriate descriptors according to official ESRB information.
 
 * Alcohol Reference	
 * Animated Blood	
-* Blood	Graphics 
+* Blood	
 * Blood and Gore	
 * Cartoon Violence	
 * Comic Mischief	
 * Crude Humor	
 * Drug Reference	
-* Edutainment	
 * Fantasy Violence	
-* Informational	
 * Intense Violence	
 * Language
 * Lyrics	
@@ -38,6 +36,7 @@ Choose the appropriate descriptors according to official ESRB information.
 * Nudity	
 * Partial Nudity	
 * Real Gambling	
+* Realistic Blood & Gore
 * Sexual Content	
 * Sexual Themes	
 * Sexual Violence	
@@ -50,6 +49,8 @@ Choose the appropriate descriptors according to official ESRB information.
 * Use of Drugs	
 * Use of Alcohol	
 * Use of Tobacco	
+* Use of Drugs and Alcohol
+* Drug and Alcohol Reference
 * Violence
 
  **Summary:**
