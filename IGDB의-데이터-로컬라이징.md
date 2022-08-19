@@ -1,3 +1,7 @@
+**[Read the Localization Guidelines in English](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization)**
+
+***
+
 ### 소개글
 
 IGDB의 디폴트 언어는 북미권 영어입니다. 유저들은 다양한 언어로 쓰인 제목, 공식은 아니지만 널리 알려졌거나 특수 문자를 포함한 대안(Alternative) 제목을 추가할 수 있습니다. (축약 버전, 특수 문자 포함 버전을 비롯한 공식 제목 및 팬들 사이에서 널리 쓰이는 비공식 제목 등). 로컬라이징 데이터란 특정 국가, 특정 언어권에서 통용되는 공식 정보를 의미합니다. (달리 쉽게 말하자면 특정 지역, 국가에서 특정 게임이 어떤 이름으로 알려졌는지를 의미합니다.) 
