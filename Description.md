@@ -4,6 +4,7 @@ The description is a summary of the game that acts as the first basis of knowled
 
 **Please refrain from:**
 
+- Adding a description in another language. It should be in US English.
 - Making the description longer than one paragraph.
 - Copy-pasting directly from Wikipedia, App stores, etc. and thus including the markdown script.
 - Adding text that includes release dates and developer information as those are redundant.
