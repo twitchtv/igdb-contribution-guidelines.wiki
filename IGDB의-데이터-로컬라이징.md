@@ -44,3 +44,15 @@ IGDB의 가이드라인에는 [Japanese Spelling: Romanization](https://github.c
 
 * 로컬라이징 목록에 없는 언어의 제목을 추가하려면 일반 탭에서 대안 제목으로 추가해주십시오. 다른 언어들도 추가될 예정입니다.
 * 만약 IGDB에 특정 언어의 로컬라이징을 추가하고 싶다면 저희에게 [UserVoice](https://twitch.uservoice.com/forums/929953-igdb?category_id=389353)를 통해 의견을 보내주십시오.
+
+**예시:**
+
+1. 유럽권에서 ‘[Ratchet & Clank: Going Commando](https://www.igdb.com/games/ratchet-clank-going-commando)’는 ‘Ratchet & Clank 2: Locked and Loaded’로 제목이 바뀌었습니다. 유럽권의 로컬라이징 제목은 이러한 경우를 의미합니다.
+1. ‘[Bully](https://www.igdb.com/games/bully)’는 유럽권에서 ‘Canis Canem Edit’라는 제목으로 출시되었습니다.
+1. ‘[Pokémon Sun’](https://www.igdb.com/games/pokemon-sun)은 여러 유럽 국가들의 로컬라이징 제목이 있지만(스페인어, 독일어, 이탈리아어 등), 이 경우는 모두 로컬라이징 제목에 해당하지 않습니다. 이런 경우에는 일본어 오리지널 제목인 ‘ポケットモンスターサン’를 남기고 유럽권은 공백으로 비워둡니다.
+
+북미권 제목은 반드시 기존에 있는 일반 탭에서 추가되어야 합니다. 만약 공식 북미권 제목이 존재하지 않는 경우라면 원제목을 고수합니다. (한국어, 일본어와 같이 로마자 변환이 가능한 경우에는 로마자 제목)
+
+**예시:** 
+1. [Onegai My Melody: Yume no Kuni no Daibouken](https://www.igdb.com/games/onegai-my-melody-yume-no-kuni-no-daibouken) - 일본에서만 출시된 마이멜로디 프랜차이즈의 DS 게임. (로마자 변환 제목)
+1. [Bienvenue chez les Ch’tis](https://www.igdb.com/games/bienvenue-chez-les-chtis/) - 프랑스에서만 출시된 파티용 게임
