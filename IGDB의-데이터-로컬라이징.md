@@ -1,5 +1,7 @@
 **[Read the Localization Guidelines in English](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization)**
 
+**[日本語のガイドラインはこちら.](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDBのローカライズガイドライン)** (_Localization Guidelines in Japanese_) 
+
 ***
 
 ### 소개글
