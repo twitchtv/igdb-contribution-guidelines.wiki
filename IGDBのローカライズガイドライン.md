@@ -1,5 +1,7 @@
 **[Read the Localization Guidelines in English](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization)**
 
+**[한국어로 쓰인 로컬라이징 가이드라인은 여기에서 확인할 수 있습니다.](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB의-데이터-로컬라이징)** (_Localization Guidelines in Korean_)
+
 ***
 
 ### 最初に 
