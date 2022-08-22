@@ -26,8 +26,8 @@ _로컬라이징 정보 기여는 다른 정보 기여와 분리되어 별도로
 제목은 개인이 임의로 번역한 게 아닌 공식 제목으로, 해당 국가의 언어로 쓰여야 합니다. (예를 들어 한국어 제목은 한글로, 일본어 제목은 가타카나/히라가나로)
 
 * 개인이 로마자로 변환한 제목은 공식 로컬라이징 제목이 아닌 대안(Alternative) 제목으로 추가되어야 합니다. 
-1. 한글 로마자 변환 제목 예시: ‘Eojjeonji Joeun Iri Saenggil Geot Gateun Jeonyeok’
-1. 한글 로마자 변환 참고 사이트: http://roman.cs.pusan.ac.kr/
+* 한글 로마자 변환 제목 예시: ‘Eojjeonji Joeun Iri Saenggil Geot Gateun Jeonyeok’
+* 한글 로마자 변환 참고 사이트: http://roman.cs.pusan.ac.kr/
 
 <img width="387" alt="screenshot of Korean romanization website" src="https://user-images.githubusercontent.com/27626513/185574760-6fd9a12f-d1ec-4843-9dab-296878c841e8.png">
 
@@ -37,18 +37,18 @@ _로컬라이징 정보 기여는 다른 정보 기여와 분리되어 별도로
 
 **예시:**
 
-1. [Yakuza 0](https://www.igdb.com/games/yakuza-0) -
+* [Yakuza 0](https://www.igdb.com/games/yakuza-0) -
 일본 게임인 ‘Yakuza 0’ 의 공식 한국어 제목은 ​​’용과 같이 0: 맹세의 장소’입니다.
 
-1. [Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) -
-‘고바야시네 메이드래곤 작렬!! 쵸로곤☆브레스’는 일본어 원제와 한국어 제목에 특수문자 별이 포함되어 있고, 이는 로컬라이징 제목이 아닌 ‘Stylized’ 제목으로 분류됩니다. 로컬라이징 제목으로는 특수문자 별을 제외한 ‘고바야시네 메이드래곤: 작렬!! 쵸로곤 브레스’을 추가 부탁드립니다.
+* [Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) -
+ ‘고바야시네 메이드래곤 작렬!! 쵸로곤☆브레스’는 일본어 원제와 한국어 제목에 특수문자 별이 포함되어 있고, 이는 로컬라이징 제목이 아닌 ‘Stylized’ 제목으로 분류됩니다. 로컬라이징 제목으로는 특수문자 별을 제외한 ‘고바야시네 메이드래곤: 작렬!! 쵸로곤 브레스’을 추가 부탁드립니다.
 
-1. [Nexus: The Kingdom of the Winds](https://www.igdb.com/games/nexus-the-kingdom-of-the-winds) -
-한국 게임 ‘바람의 나라’의 공식 영어 제목은 ‘Nexus: The Kingdom of the Winds’입니다.
+* [Nexus: The Kingdom of the Winds](https://www.igdb.com/games/nexus-the-kingdom-of-the-winds) -
+ 한국 게임 ‘바람의 나라’의 공식 영어 제목은 ‘Nexus: The Kingdom of the Winds’입니다.
 
 IGDB의 가이드라인에는 [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization) (일본어 철자: 로마자) 섹션이 있습니다. 일본어 로컬라이징 정보를 추가하실 때 참고 부탁드립니다.
 
-*참고: 현재 한국어 로마자 변환을 다룬 가이드라인도 작업 중입니다.
+* 참고: 현재 한국어 로마자 변환을 다룬 가이드라인도 작업 중입니다.
 
 유럽은 출시일이나 지역에 따라 조금씩 다른 제목을 가진 경우가 많습니다. (예: 북미권과 유럽권의 제목 차이) IGDB의 로컬라이징에서 유럽권은 ‘독일’ 또는 ‘프랑스’처럼 특정 국가를 지칭하지 않습니다. 유럽권 제목은 대체로 영어로 표기됩니다.
 
@@ -57,15 +57,15 @@ IGDB의 가이드라인에는 [Japanese Spelling: Romanization](https://github.c
 
 **예시:**
 
-1. 유럽권에서 ‘[Ratchet & Clank: Going Commando](https://www.igdb.com/games/ratchet-clank-going-commando)’는 ‘Ratchet & Clank 2: Locked and Loaded’로 제목이 바뀌었습니다. 유럽권의 로컬라이징 제목은 이러한 경우를 의미합니다.
-1. ‘[Bully](https://www.igdb.com/games/bully)’는 유럽권에서 ‘Canis Canem Edit’라는 제목으로 출시되었습니다.
-1. ‘[Pokémon Sun’](https://www.igdb.com/games/pokemon-sun)은 여러 유럽 국가들의 로컬라이징 제목이 있지만(스페인어, 독일어, 이탈리아어 등), 이 경우는 모두 로컬라이징 제목에 해당하지 않습니다. 이런 경우에는 일본어 오리지널 제목인 ‘ポケットモンスターサン’를 남기고 유럽권은 공백으로 비워둡니다.
+* 유럽권에서 ‘[Ratchet & Clank: Going Commando](https://www.igdb.com/games/ratchet-clank-going-commando)’는 ‘Ratchet & Clank 2: Locked and Loaded’로 제목이 바뀌었습니다. 유럽권의 로컬라이징 제목은 이러한 경우를 의미합니다.
+* ‘[Bully](https://www.igdb.com/games/bully)’는 유럽권에서 ‘Canis Canem Edit’라는 제목으로 출시되었습니다.
+* ‘[Pokémon Sun’](https://www.igdb.com/games/pokemon-sun)은 여러 유럽 국가들의 로컬라이징 제목이 있지만(스페인어, 독일어, 이탈리아어 등), 이 경우는 모두 로컬라이징 제목에 해당하지 않습니다. 이런 경우에는 일본어 오리지널 제목인 ‘ポケットモンスターサン’를 남기고 유럽권은 공백으로 비워둡니다.
 
 북미권 제목은 반드시 기존에 있는 일반 탭에서 추가되어야 합니다. 만약 공식 북미권 제목이 존재하지 않는 경우라면 원제목을 고수합니다. (한국어, 일본어와 같이 로마자 변환이 가능한 경우에는 로마자 제목)
 
 **예시:** 
-1. [Onegai My Melody: Yume no Kuni no Daibouken](https://www.igdb.com/games/onegai-my-melody-yume-no-kuni-no-daibouken) - 일본에서만 출시된 마이멜로디 프랜차이즈의 DS 게임. (로마자 변환 제목)
-1. [Bienvenue chez les Ch’tis](https://www.igdb.com/games/bienvenue-chez-les-chtis/) - 프랑스에서만 출시된 파티용 게임
+*[Onegai My Melody: Yume no Kuni no Daibouken](https://www.igdb.com/games/onegai-my-melody-yume-no-kuni-no-daibouken) - 일본에서만 출시된 마이멜로디 프랜차이즈의 DS 게임. (로마자 변환 제목)
+*[Bienvenue chez les Ch’tis](https://www.igdb.com/games/bienvenue-chez-les-chtis/) - 프랑스에서만 출시된 파티용 게임
 
 
 ***
@@ -88,11 +88,11 @@ _특정한 경우(에디션, 시즌, DLC 등)를 제외하고는 언제나 메�
 
 **예시:**
 
-1. [Resident Evil 2](https://www.igdb.com/games/resident-evil-2)의 일본어 제목은 ‘ バイオハザード 2’이지만 커버에 쓰인 메인 제목은 ‘Biohazard 2’를 로마자로 변환한 제목입니다.
-1. 이 밖의 다른 게임들의 정보도 때에 따라서 수락될 예정입니다. 일본에서 [Final Fantasy](https://www.igdb.com/games/final-fantasy-vii)는 한자와 일본어, 알파벳 세 가지가 유행에 따라 모두 쓰입니다. 로컬라이징 정보의 일관성을 위하여 IGDB에는 가타카나로 쓰인 ‘ファイナルファンタジー’가 로컬라이징 제목으로 등록됩니다.
-1. [Until Dawn](https://www.igdb.com/games/until-dawn)과 같은 게임의 경우, 영어 제목과 일본어 제목 ‘Until Dawn -惨劇の山荘’, 두 가지가 공식적으로 존재하기에 두 가지 버전이 등록됩니다.
+* [Resident Evil 2](https://www.igdb.com/games/resident-evil-2)의 일본어 제목은 ‘ バイオハザード 2’이지만 커버에 쓰인 메인 제목은 ‘Biohazard 2’를 로마자로 변환한 제목입니다.
+* 이 밖의 다른 게임들의 정보도 때에 따라서 수락될 예정입니다. 일본에서 [Final Fantasy](https://www.igdb.com/games/final-fantasy-vii)는 한자와 일본어, 알파벳 세 가지가 유행에 따라 모두 쓰입니다. 로컬라이징 정보의 일관성을 위하여 IGDB에는 가타카나로 쓰인 ‘ファイナルファンタジー’가 로컬라이징 제목으로 등록됩니다.
+* [Until Dawn](https://www.igdb.com/games/until-dawn)과 같은 게임의 경우, 영어 제목과 일본어 제목 ‘Until Dawn -惨劇の山荘’, 두 가지가 공식적으로 존재하기에 두 가지 버전이 등록됩니다.
 
-* 위에서 다룬 보편적인 경우 이외의 경우에는 내부 논의를 거쳐 해당 사항을 결정할 예정입니다.
+_위에서 다룬 보편적인 경우 이외의 경우에는 내부 논의를 거쳐 해당 사항을 결정할 예정입니다._
 
 ***
 
