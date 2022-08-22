@@ -76,7 +76,13 @@ NAタイトル（IGDBスタンダード）の情報は必ず「General（ジェ�
 * 人気タイトルの「[**Resident Evil 2**](https://www.igdb.com/games/resident-evil-2)」と「[**Final Fantasy**](https://www.igdb.com/games/final-fantasy-vii)」のような現地でもローマ字のままで知られているソフトの場合、ローカライズタイトルはローマ字ではなく、カナとさせていただきます。
 * 「[**Persona 2: Innocent Sin**](https://www.igdb.com/games/persona-2-innocent-sin)」の日本ジャケットには「ペルソナ2 罪 Innocent Sin」と記載されていますが、実際の日本タイトルは「ペルソナ2 罪」ですので、英語の部分を除いて日本語タイトルを入力してください。
 
+![cover2](https://user-images.githubusercontent.com/27626513/185990767-420dfdcd-6e00-498a-809b-d800834741fd.jpg)
+
 _**以上の例以外のレアケースの場合、一旦チーム内で話し合い後判断します。**_
+
+***
+
+![cover_example_loc_JP2](https://user-images.githubusercontent.com/27626513/185991090-c19d3012-2e73-4155-b552-7717656c3bfd.jpg)
 
 ***
 
