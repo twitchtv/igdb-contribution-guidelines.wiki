@@ -63,6 +63,8 @@ IGDB의 가이드라인에는 [Japanese Spelling: Romanization](https://github.c
 
 북미권 제목은 반드시 기존에 있는 일반 탭에서 추가되어야 합니다. 만약 공식 북미권 제목이 존재하지 않는 경우라면 원제목을 고수합니다. (한국어, 일본어와 같이 로마자 변환이 가능한 경우에는 로마자 제목)
 
+_**만약 북미권과 유럽권의 제목이 같을 경우 로컬라이징 제목란은 비워두십시오.**_
+
 **예시:** 
 
 * [Onegai My Melody: Yume no Kuni no Daibouken](https://www.igdb.com/games/onegai-my-melody-yume-no-kuni-no-daibouken) - 일본에서만 출시된 마이멜로디 프랜차이즈의 DS 게임. (로마자 변환 제목)
