@@ -51,6 +51,8 @@ EU（ヨーロッパ）はいわゆるPALリージョンに発売されたタイ
 
 NAタイトル（IGDBスタンダード）の情報は必ず「General（ジェネラル）」のところに入力してください。NA発売がなかった場合、言語のタイトルをラテン文字で入力してください。
 
+_**NAタイトルとEUリージョンの英語発売タイトルが同じだった場合、「EUタイトル」を空欄でお願いします。**_
+
 **例：**
 
 * DSゲームの「[**Onegai My Melody: Yume no Kuni no Daibouken**](https://www.igdb.com/games/onegai-my-melody-yume-no-kuni-no-daibouken)」は日本で発売されましたが、海外発売はなかったためローマ字のタイトルはIGDBスタンダードとなります。
