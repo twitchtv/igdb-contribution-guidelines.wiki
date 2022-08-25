@@ -47,3 +47,7 @@ _Furthermore, if you are a developer with only one game released, do not add a s
 * [**Gwent: The Witcher Card Game**](https://www.igdb.com/games/gwent-the-witcher-card-game) is a part of _The Witcher_ franchise.
 
 * [**Poppy Playtime**](https://www.igdb.com/games/poppy-playtime) is **NOT** a franchise in our opinion. Although the game contains both merchandise and NFTs, it has not yet been fully released.
+
+***
+
+**Fangames/Unofficial and unlicensed games should not be tagged with an official game series &/or franchise.**
