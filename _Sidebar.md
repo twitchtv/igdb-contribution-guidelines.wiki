@@ -1,6 +1,7 @@
 * [Home](https://github.com/twitchtv/igdb-contribution-guidelines/wiki)
 
 * **Introduction**
+    * [How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [IGDB now powers Twitch!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB-now-powers-Twitch!)
     * [The TLDR List](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/The-TLDR-List)
