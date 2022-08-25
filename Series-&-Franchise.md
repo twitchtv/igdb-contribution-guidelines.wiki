@@ -57,4 +57,4 @@ _Furthermore, if you are a developer with only one game released, do not add a s
 
 **Series:** One type of game, and the continuation of that. Games in a series should relate to each other. A series will always belong to at least two games.
 
-**Franchise:** Franchise is part of related media without being the same format. Being part of a franchise means that a medium can branch out.
+**Franchise:** Franchise is part of related media without being the same format. Being part of a franchise means that a medium can branch out beyond the gaming sphere.
