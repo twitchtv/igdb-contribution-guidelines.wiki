@@ -154,3 +154,12 @@ A standalone expansion is a title that expands a story or uses the same engine w
 
 * [Red Dead Redemption: Undead Nightmare](https://www.igdb.com/games/red-dead-redemption-undead-nightmare)
 * [Far Cry 3: Blood Dragon](https://www.igdb.com/games/far-cry-3-blood-dragon)
+
+
+***
+### What is the difference between a DLC and an Expansion?
+**DLC (Downloadable Content):** This is a broad term for additional parts of a game that you can obtain online and that automatically will be added to your game after downloaded. It’s usually reserved for official content from the original company. DLC tends to be smaller than expansions and is often small content added to the base game. This is not the same as cosmetic packs.
+
+**Expansion:** An expansion is usually a separate, larger piece of content that builds on top of the existing game to add significant new features. The content can be large enough to put on a CD and be sold in a store. It expands the game and makes the title larger together with the base game.
+
+Today a lot of companies see DLC and Expansions as the same thing. If you’re not sure then ask for feedback from the community via our Discord!
