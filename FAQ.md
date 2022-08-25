@@ -9,7 +9,7 @@ Your contribution will be pending until it's been reviewed by an admin.
 ### How long does it take for my contribution to get accepted?
 Your contribution will be reviewed within 24hrs (it usually only takes a couple of hours, if not less). You will get a notification on IGDB when your contribution has been accepted.
 
-ℹ️ We usually do not review any contributions during the weekends and holidays. If you add/edit anything during that time, please take into consideration that it may take longer than 72 hours to have your contribution validated.
+ℹ️ We usually do not review any contributions during the weekends and holidays. If you contribute anything during that time, please take into consideration that it may take longer than 72 hours to have your entry validated.
 
 ### What happens if my contribution gets rejected?
 You will get a notification on IGDB saying that it's been 'discarded'. We usually will give a reason via our comment system when discarding as well. 
@@ -18,12 +18,12 @@ You will get a notification on IGDB saying that it's been 'discarded'. We usuall
 If an edit ends up being rejected the reason is probably one of the following:
 1. The edit is filled with incorrect information or media.
 2. The game already exists in the database (Duplicate entry).
-3. The edit contains content that isn’t supported on IGDB.
+3. The edit contains content that isn’t supported/allowed on IGDB.
 4. We reached out to ask a question but didn't get a response.
 5. The entry has no gameplay or links so we can't validate the entry.
 
 ### I'm a game developer/publisher and I would like to own a specific game page on IGDB. Is this possible?
-It's currently not possible to own specific pages but we are hoping to look into this in the near future! 
+It's currently not possible to own specific pages.
 
 ### I/my company wants to add a brand new game but we don't want it to go online until a special date. What do I do?
 We currently do not have an embargo feature on IGDB, which means that once a game has been validated and accepted, it will appear immediately on IGDB and other sites that use our data (Twitch included). If you have a project that is heavily reliant on a release date, please contact us in Discord first so that we can look into how we can assist you. Please keep in mind that everything is dependent on the game and the situation. 
