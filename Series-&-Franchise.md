@@ -1,13 +1,49 @@
 ### Series
-Is the game a part of a game series? Select or write the game series that the game is a part of.
+A video game series is a collection of titles that share a common theme and frequently follow an overarching main story. It may or may not follow the plot in a logical or sequential order, but the main intent is still there.
 
-**Examples:** **[Star Wars: The Old Republic](https://www.igdb.com/games/star-wars-the-old-republic)** is a part of the series _Star Wars: Knights of the Old Republic_ and **[Batman: Arkham City](https://www.igdb.com/games/batman-arkham-city)** is a part of the series _Batman Arkham_.
+**Examples:** 
+
+**Uncharted Series**
+
+* [Uncharted: Drake's Fortune](https://www.igdb.com/games/uncharted-drake-s-fortune)
+* [Uncharted 2: Among Thieves](https://www.igdb.com/games/uncharted-2-among-thieves)
+* [Uncharted 3: Drake's Deception](https://www.igdb.com/games/uncharted-3-drake-s-deception)
+* [Uncharted 4: A Thief's End](https://www.igdb.com/games/uncharted-4-a-thief-s-end)
+
+**The Witcher Series**
+* [The Witcher](https://www.igdb.com/games/the-witcher)
+* [The Witcher 2: Assassins of Kings](https://www.igdb.com/games/the-witcher-2-assassins-of-kings)
+* [The Witcher 3: Wild Hunt](https://www.igdb.com/games/the-witcher-3-wild-hunt)
+
+**Batman: Arkham Series**
+* [Batman: Arkham Asylum](https://www.igdb.com/games/batman-arkham-asylum)
+* [Batman: Arkham City](https://www.igdb.com/games/batman-arkham-city)
+* [Batman: Arkham Origins](https://www.igdb.com/games/batman-arkham-origins)
+* [Batman: Arkham Knight](https://www.igdb.com/games/batman-arkham-knight)
+* [Suicide Squad: Kill the Justice League](https://www.igdb.com/games/suicide-squad-kill-the-justice-league)
+
+**Please avoid using series to connect other types such as main game and DLCs, versions, and so on. That is not the proper way to use series on IGDB.**
+
+***
+
 
 ### Franchise
-Is the game a part of a franchise? Franchises typically are not exclusive to games however some franchises may have grown so large in the video game medium that they do standalone as a franchise. Select or write the franchise that the game is a part of.
+A video game franchise frequently stretches beyond the limits of a main game series to include sub-series and offshoots. It  may also include other media that explores the series in some way, such as cartoons, television shows, movies, comic books, toys, and so on.
 
-**Examples:** **[Star Wars: The Old Republic](https://www.igdb.com/games/star-wars-the-old-republic)** is a part of the franchise _Star Wars_ and **[Batman: Arkham City](https://www.igdb.com/games/batman-arkham-city)** is a part of the franchise **Batman**. **Command & Conquer** has grown so large in the video game medium that it would be considered a franchise.
+_**Please keep in mind that just because a game has merchandise doesn't mean it's a franchise.**_
 
-**[Animal Crossing: New Horizons](https://www.igdb.com/games/animal-crossing-new-horizons)** is a part of the franchise _Animal Crossing_. Not only are there multiple games in the series, but Animal Crossing also got an animated movie in Japan + has an extensive catalogue of merchandise.
+_Furthermore, if you are a developer with only one game released, do not add a series to your game. Even if multiple games within the same main story are planned, please release the second game first before adding a series._
 
-**[The Last of Us](https://www.igdb.com/games/the-last-of-us)** has grown so large in popularity that it has become a franchise thanks to the success of the games. TLOU now has other media entries, such as a comic book mini-series and a planned television series. This makes it larger than just a video game medium.
+**Examples:** 
+
+* **[Star Wars: The Old Republic](https://www.igdb.com/games/star-wars-the-old-republic)** is a part of the _Star Wars_ franchise.
+
+* **[Animal Crossing: New Horizons](https://www.igdb.com/games/animal-crossing-new-horizons)** is a part of the _Animal Crossing_ franchise. Not only are there multiple games in the series, but Animal Crossing also got an animated movie in Japan + has an extensive catalogue of merchandise.
+
+* **[The Last of Us](https://www.igdb.com/games/the-last-of-us)** has grown so large in popularity that it has become a franchise thanks to the success of the games. TLOU now has other media entries, such as a comic book mini-series and a planned television series. This makes it larger than just a video game medium.
+
+* Although [**Uncharted: The Lost Legacy**](https://www.igdb.com/games/uncharted-the-lost-legacy) is not part of the main series, it's part of the _Uncharted_ franchise.
+
+* [**Gwent: The Witcher Card Game**](https://www.igdb.com/games/gwent-the-witcher-card-game) is a part of _The Witcher_ franchise.
+
+* [**Poppy Playtime**](https://www.igdb.com/games/poppy-playtime) is **NOT** a franchise in our opinion. Although the game contains both merchandise and NFTs, it has not yet been fully released.
