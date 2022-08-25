@@ -1,9 +1,4 @@
-Please review our **[Content Policy](https://www.igdb.com/content-policy)** before proceeding.
-
-
-### Games of Skills
-ℹ️  An addition to online gambling games not allowed may include "games of skill" such as remote controlled ufo catchers if the payout rate is being set by the owner. 
-
+Please start by reviewing our **[Content Policy](https://www.igdb.com/content-policy)** before proceeding.
 
 ### Games in early development
 At the moment, we accept games with the following statuses: Alpha, Beta, and Early Access. When submitting a game to IGDB, you must be able to present gameplay via images and/or videos. This media must be available online for easy access. If your game is in a very early stage of development (**Pre-Alpha**), please wait a bit longer before submitting it to IGDB. 
@@ -17,14 +12,16 @@ _Please be aware that if we believe your game is too early in development, it ma
 
 * **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games.
 
-
-
+### Games of Skills
+Any games that permit the wagering of monetary funds is not allowed. This may also include "games of skill" where the payout rate is being set by the owner/developer. A good example of this would be remote controlled ufo catchers where a player can use an app to play online.
 
 ### Games without gameplay
 
-Games with little to no gameplay elements will be validated on a case by case basis and may be rejected if it goes against what we consider to be a videogame.
+Games with little to no gameplay elements will be validated on a case by case basis and may be rejected if it goes against what we consider to be a video game. This also includes:
 
-
+* Virtual Experiences, such as music videos or simulators, that are lacking any objective or goal.
+* Dress-up/make-up games or apps in which the goal is simply to stylize a character and save the result.
+* Social Hubs / Virtual Communities 
 
 ***
 
