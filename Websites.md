@@ -9,6 +9,7 @@ _Please consider the following while adding links:_
 
 **Links not supported:**
 * Patreon
+* Only fans
 * Kickstarter 
 * Links to sites where you can download romhacks
 * Store links as official sites 
