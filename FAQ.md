@@ -31,5 +31,15 @@ We currently do not have an embargo feature on IGDB, which means that once a gam
 ***
 
 ### Talk to us in the comments!
-We have a comments feature that's connected with the change page of the contribution you make. After creating your edit, you can click the validation notification that pops up, or scroll down to the bottom of the game page and click 'previous changes'.
-There you will be able to leave a comment with your edit. Maybe you have something you want to explain or ask an Admin? You can do that here! You will also be able to get a comment/question from an Admin regarding your contribution.
+We have a comments feature that is linked to the contribution's change page. Leaving a comment is optional, but it will increase the likelihood that your entry will be accepted. Additional information, links, and gameplay will also help us validate everything faster, so please send us a message if you have time!
+
+**How to find the comments channel**
+There are two paths you can take to get to the comments:
+
+* After adding your contribution, you will see a header above the description on the game page. Click the link to get to the comments.
+
+![Screenshot at Aug 25 12-54-34](https://user-images.githubusercontent.com/27626513/186647088-62187cba-842b-42f1-9808-a9deeaf616f9.png)
+
+On the validation page you can take a look at your own contributions, as well as leave a comment on the right side.
+
+* The second way is to simply scroll down to the bottom of the page until you see a small menu on the right side with a clickable link that says '**Previous changes**' (under 'Other').
