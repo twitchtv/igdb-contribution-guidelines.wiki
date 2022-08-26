@@ -24,6 +24,12 @@ A platform is either the name of the console or the operating system of a comput
 
 The release date can be found from official channels such as the publisher’s or developer’s website. Keeping this blank will default to TBA (To Be Announced).
 
+
+**Early Access vs. Full Release**
+
+We can currently only add one type of release date, making it difficult to distinguish between their status (Early Access, Beta, Full Launch etc). Even though a full release has been announced, we will save the earliest release date until a fix has been implemented. That’s because it's very easy to find the current release date online, but once an Early Access or Beta release exits its respective status, the information becomes very hard to find. 
+
+
 ## Region
 
 Select the region for this particular release. When unsure it is best to keep it blank (default). 
