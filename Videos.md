@@ -19,3 +19,6 @@ Always use official videos from the company/companies when it comes to new video
 Older games may not have official videos available online. For these games, it is okay to add unofficial videos as long as they have no commentary.
 
 Please refrain from adding unofficial videos like “Let’s Plays” and review videos. Videos with pornographic/sexual content are not allowed.
+
+## Videos in other languages
+We do allow videos in multiple languages, especially if a game is only available in one country. We also allow a mix of languages as long as the trailers are different. A story trailer, for example, may be different in Japan than in the United States or Europe. Simply avoid adding the same trailer in multiple languages.
