@@ -2,8 +2,8 @@
 
 * **Introduction**
     * [How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works)
-    * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [IGDB now powers Twitch!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB-now-powers-Twitch!)
+    * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
 * **What can I add?**
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
     * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased)
