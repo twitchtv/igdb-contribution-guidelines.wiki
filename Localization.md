@@ -5,7 +5,9 @@
 ***
 ## IMPORTANT!
 
-Please do not remove the Japanese - original, Korean, and Europe titles from the "Alternative Name" fields when adding Localized data. Because our API partners rely on that data, we move/delete already existing information in phases. If "Alternative Names" is deleted with a contribution, your entry may be discarded.
+Please do not remove the **Japanese - original**, **Korean**, and **Europe titles** from the "_Alternative Name_" fields when adding Localized data. Because our API partners rely on that data, we move/delete already existing information in phases. If "_Alternative Names_" is deleted with a contribution, your entry may be discarded.
+
+_This does not apply to incorrect or bad data._
 
 ***
 
@@ -109,3 +111,7 @@ No. If a game does not have a dedicated title or cover for Europe, leave that se
 2. **I'd like to add localized data to a game that has the same title and cover in North America and Europe. Should I add it?**
 
 No. It would be redundant information. Leave the EU section empty if the game's name is the same in both regions.
+
+3. **I'm going to add localized data to a game that's only been released in Japan. Do I add the Japanese romanization as the EU title?**
+
+No. We recommend that you only include a Japanese title for Japan and leave EU blank. If a game has not yet been released in the West, the romanized title is utilized for IGDB pages. That's not the same as official NA or EU localization.
