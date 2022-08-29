@@ -3,6 +3,11 @@
 **[日本語のガイドラインはこちら.](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDBのローカライズガイドライン)** (_Localization Guidelines in Japanese_) 
 
 ***
+## IMPORTANT!
+
+Please do not remove the Japanese - original, Korean, and Europe titles from the "Alternative Name" fields when adding Localized data. Because our API partners rely on that data, we move/delete already existing information in phases. If "Alternative Names" is deleted with a contribution, your entry may be discarded.
+
+***
 
 ### Intro
 
