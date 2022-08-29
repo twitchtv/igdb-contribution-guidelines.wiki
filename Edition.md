@@ -1,3 +1,7 @@
+
+
+
+
 We are currently re-modeling our taxonomy for game types with 'version' becoming 'edition'!
 
 This means that all special versions of a main game (like gold edition, ultimate edition, collector's edition) should be marked as such.
