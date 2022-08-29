@@ -93,3 +93,14 @@ _**For other unusual cases, we may hold a discussion before deciding what to do.
 ***
 
 **Removing data** for a language will result in the deletion of the entire localization. When removing data for any reason, make sure you have sources/links to send us along with the contribution (using the comments channel).
+
+***
+### FAQ
+
+1. **I want to add localized data to a game, but there is no specific title/cover for Europe. Can I use the French or Spanish title as the European title?**
+
+No. If a game does not have a dedicated title or cover for Europe, leave that section blank. When we expand our localization form to include more countries, other specific titles, such as a French, Spanish, or Italian title, will be placed under that language.
+
+2. **I'd like to add localized data to a game that has the same title and cover in North America and Europe. Should I add it?**
+
+No. It would be redundant information. Leave the EU section empty if the game's name is the same in both regions.
