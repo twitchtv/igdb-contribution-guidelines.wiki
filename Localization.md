@@ -114,4 +114,4 @@ No. It would be redundant information. Leave the EU section empty if the game's 
 
 3. **I'm going to add localized data to a game that's only been released in Japan. Do I add the Japanese romanization as the EU title?**
 
-No. We recommend that you only include a Japanese title for Japan and leave EU blank. If a game has not yet been released in the West, the romanized title is utilized for IGDB pages. That's not the same as official NA or EU localization.
+No. We recommend that you only include a Japanese Kanji/Kana title for Japan and leave EU blank. If a game has not yet been released in the West, the romanized title is utilized for IGDB pages. That's not the same as official NA or EU localization.
