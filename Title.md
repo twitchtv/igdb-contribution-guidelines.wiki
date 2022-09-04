@@ -34,3 +34,9 @@ Some titles can cause duplicates. Games including numbers, odd spelling, styliza
 The title can end up like:
 > - Guitar Hero Encore: Rocks the '80s
 > - Guitar Hero Encore: Rocks the 80's
+
+***
+### Should I use the original title as the main title for foreign games?
+If a game has been released in multiple regions, including the United States, please use NA as the main title. If the game was only released in one country/a few regions and no English title is available, it is acceptable to use the original title. Please use romanization so that anyone, regardless of language ability, can read the title.
+
+_Please do not use fan translations or google translations as main titles._
