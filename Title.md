@@ -10,7 +10,7 @@ A title is one of a video game's primary identifiers, describing a word or sente
 * No emojis
 * For subtitles, we always go with : before - 
 
-> The best method is to always use the same title as the English cover.
+> The best method is to always use the same title as the NA cover.
 
 **Examples:**  
 
