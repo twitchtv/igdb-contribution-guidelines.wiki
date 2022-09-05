@@ -15,10 +15,10 @@ The game is in its early stages of development and incomplete in its features, b
 **Offline:**
 The game is currently unavailable to play. A date the game went offline is possible to add. For example, servers for the MMO **[WildStar](https://www.igdb.com/games/wildstar)** shut down in 2018 and is therefore no longer playable.
 
-**Cancelled:**
-The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of **[Starcraft Ghost](https://www.igdb.com/games/starcraft-ghost)** never saw a full release (and probably never will :/ )
+**Canceled:**
+The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of **[Starcraft Ghost](https://www.igdb.com/games/starcraft-ghost)** never saw a full release. All canceled games added to IGDB must have the following data points: Title, Description, Companies and some kind of media. This is to prove that the title once existed. 
 
-All cancelled games added to IGDB must have the following data points: Title, Description, Companies. The canceled game must also have at least a cover or one screenshot.
+Note: We would still consider a game ‘canceled’ if the development reached for example a beta status but never got any form of release available for download (such as a demo). For games that got some kind of release in the past, but are no longer available, then a “delisted” or “offline” status might be more appropriate. If you're unsure, you can always reach out to us in [**Discord**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki#:~:text=Please%20join%20our-,Discord,-if%20you%20have) for a discussion. 
 
 **[Rumored](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased):** 
 The game has been rumored or leaked by multiple media sources. This tends to happen around big events such as E3 or through job postings by a developer/publisher. Typically only a title will exist for these games.
