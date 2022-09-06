@@ -1,5 +1,7 @@
 With IGDB being the most comprehensive video game database, we want to ensure that our game covers are original and of high quality. 
 
+**For guidelines regarding localized covers, visit our** [Localization guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization).
+
 Before contributing with a cover we ask you to review the guidelines below:
  
 ### Preferences
