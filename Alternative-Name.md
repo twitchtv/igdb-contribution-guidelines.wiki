@@ -1,22 +1,21 @@
-Some games can be known by various names, either because of regional languages, acronyms, project titles, etc. It is important to note that documenting alternative titles will help prevent duplicates as well as improve our search!
+Many games have a variety of names, including regional titles, acronyms, former working titles, and other nicknames. Documenting multiple names for a particular game in the database assists us in preventing duplicates and improves our search! 
 
-⚠️  We often refer to "_Alternative Name_" as "_Alternative Title_". Please note that these are the same.
-We now have the following multiple choices in the dropdown to make it easier when adding your contribution.
+⚠️ We often refer to "**Alternative Name**" as "**Alternative Title**". Please note that these are the same.
 
-**Languages:** Chinese, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian and Spanish titles.
+**Languages:** Chinese, French, German, Italian, Polish, Portuguese, Russian and Spanish titles.
 
-ℹ️  Chinese titles have 2 options: _simplified_ and _traditional_
+***
+**European**, **Japanese** and **Korean** regions have been moved to the Localization tab. Take a look at our [guidelines for localized data here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization). 
+***
 
-ℹ️  Japanese titles have 3 options:
-_Original:_ The title in Japanese letters
-_Romanization:_ The title in Non-Japanese letters.
-_Translated:_ The English unofficial/fan or direct translation.
+ℹ️ Japanese titles have 3 options: Original (the title in kana), Romanization (the title in Non-Japanese letters) and Translated (the English unofficial title or direct translation). While the original title has been moved to Localization, you will still be able to add Japanese title - Romanization and Japanese title - Translated under Alternative name. 
 
-ℹ️  The official name of the game in other languages (this can include names in foreign alphabets). 
+Read more about Japanese games and spelling [HERE](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization).
 
-For example, **ゼルダの伝説 ブレス オブ ザ ワイルド** is the Japanese title for **[The Legend of Zelda: Breath of the Wild](https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild)**.
+ℹ️ Chinese titles have 2 options: simplified and traditional
 
-- Read more about Japanese games and spelling **[HERE](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)**.
+
+***
 
 ## **Abbreviation**
 An abbreviation is a shortened form of a word or phrase.
