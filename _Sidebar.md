@@ -29,6 +29,8 @@
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status)
     * [Edition](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Edition)
     * [Alternative Name](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Name)
+* **Localization**
+    * [Titles & Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization)
  * **Categorization**
     * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Themes)
     * [Genres](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Genres)
