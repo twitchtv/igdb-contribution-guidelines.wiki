@@ -3,6 +3,8 @@ Add a new company name or select from previous companies. There are 4 types of c
 ### Publisher
 The company has published the video game that it has either created internally or has had developed by another game developer. The game can have multiple publishers. The name of the publisher(s) can be found on the cover of the game case or the official website of the game.
 
+Avoid adding websites like DLsite.com or Romhacking.net as publishers. These are websites that distribute games, aka distribution platforms. However, you should be able to find the developers/publishers through these websites.
+
 ### Developer
 The company (or person) that developed the game. The name can be found on their official homepage or on the cover of the game.
 
