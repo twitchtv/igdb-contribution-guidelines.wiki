@@ -10,7 +10,7 @@ With a romanized version, we mean the original title written in Non-Japanese let
 
 Romanized Japanese titles should follow IGDB guidelines (see [Titles](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) for more information) and specific Stylized titles should be added as an _Alternative Titles_.
 
-One day when IGDB is localized in Japanese, the titles will mainly be in kanji/hiragana with romaji as the alternative title.
+Titles for localized data in Japanese should be in kana (hiragana/katakana/kanji), with stylization (such as ☆ and ～ ) excluded and romanization added as an alternative title. Click here for [more information](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization) on localization guidelines.
 
 Sometimes Japanese video games end up in the West with another title, often in English. The English version should always be the main title.
 However, changing the titles into Romaji is easier said than done as you can spell words differently in Romaji. There are different types of romanization:
