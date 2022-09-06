@@ -12,6 +12,12 @@ A title is one of a video game's primary identifiers, describing a word or sente
 
 > The best method is to always use the same title as the NA cover.
 
+***
+
+**For guidelines regarding localized titles, visit our** [Localization guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization).
+
+***
+
 **Examples:**  
 
 [**Pathfinder: Kingmaker - Definitive Edition**](https://www.igdb.com/games/pathfinder-kingmaker-definitive-edition)  
