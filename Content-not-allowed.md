@@ -12,6 +12,8 @@ _Please be aware that if we believe your game is too early in development, it ma
 
 * **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games.
 
+* Physical Pinball Machines
+
 ### Games of Skills
 Any games that permit the wagering of monetary funds is not allowed. This may also include "games of skill" where the payout rate is being set by the owner/developer. A good example of this would be remote controlled ufo catchers where a player can use an app to play online.
 
