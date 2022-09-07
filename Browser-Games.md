@@ -1,8 +1,8 @@
-It is allowed to add a browser game that's on its own or part of a small bundle of online games. Every game will be judged independently and validated based on our guidelines. This means that a site might have browser games that will be both allowed and prohibited. 
-
-It’s also important to note that a game will need to be size-able enough to qualify as a “game” rather than a “demo”.
+On IGDB, browser games are allowed. Every game added to this platform, however, must have a significant amount of gameplay and be a fully released game, not a **demo**. We will research and judge each and every game independently upon validating. This means that some games from certain online gaming sites may be available on IGDB, while others may not be.
 
 Examples of Browser Games that are allowed:
-* **[ZombieGrinder 60000](https://www.igdb.com/games/zombiegrinder-60000)**
 * **[OGame](https://www.igdb.com/games/ogame)**
-
+* **[Worlde](https://www.igdb.com/games/wordle--1)**
+* **[Geostatic](https://www.igdb.com/games/geostatic)**
+* **[Polygonle](https://www.igdb.com/games/polygonle)**
+* **[One Piece Tetris](https://www.igdb.com/games/one-piece-tetris)**
