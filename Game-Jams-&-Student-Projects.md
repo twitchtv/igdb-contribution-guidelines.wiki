@@ -8,6 +8,7 @@ We allow Student Projects and Game Jam titles on IGDB if the following criteria 
 * Technical prototypes
 * Demos that will never get a full release
 * Games still in pre-alpha
+* Visual Experiences without any form of gameplay other than walking
 
 
 ***
