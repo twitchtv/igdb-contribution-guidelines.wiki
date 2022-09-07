@@ -139,9 +139,17 @@ A season is an expansion of a game where gameplay has been updated or changed in
 * [Apex Legends: Season 2](https://www.igdb.com/games/apex-legends-season-2)
 * [Fortnite: Season 4](https://www.igdb.com/games/fortnite-season-4)
 
-**Please note that 'Timed Events' that takes place over a shorter period of time does not qualify as a season. We currently don't accept 'Timed Events' as we have no good way of organizing this data.**
+Make sure that you connect the Season to the correct parent. 
 
-**Example:** Marvel's Avengers is a game that has a lot of 'Timed Events' that we currently don't support. 
+**Examples:**
+
+[Destiny 2: Forsaken - Black Armory ](https://www.igdb.com/games/destiny-2-forsaken-season-of-the-forge) should be connected to Destiny 2: Forsaken and not Destiny 2.
+
+**Please note that 'Timed Events' that take place over a shorter period of time do not qualify as a season. We currently don't accept 'Timed Events' as we have no good way of organizing this data.**
+
+**Example:** 
+
+[Marvel's Avengers](https://www.igdb.com/games/marvels-avengers) is a game that has a lot of 'Timed Events' that we currently don't support. 
 
 
 _*Not to be confused with episodic games that become a 'Season' when bundled together to complete the game._
