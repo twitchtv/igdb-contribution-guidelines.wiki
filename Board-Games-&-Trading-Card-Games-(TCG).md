@@ -1,4 +1,15 @@
-We do not allow **physical** board games and trading card games on IGDB, however many have standalone digital versions that are playable online or digitally. As long as it's an official digital version of the physical game, and it forms of-quality gameplay or interaction, it’s considered a game by IGDB’s standards and will be allowed in the database. The exceptions to this are games that fall under the '[Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)' category (such as gambling with real life money, game of skills etc.), or non-official digital versions.
+We do not allow physical board games and trading card games on IGDB, however many have standalone digital versions that are playable online or digitally. Those will be accepted as long as it meets the following criteria; 
+
+* It is an official digital version of the physical game
+* It is of equal quality gameplay or interaction as its physical edition
+* It is considered a game by IGDB’s standards
+* It does not fall under the '[Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)' category or go against other guidelines or content policies (such as gambling with real life money, game of skills etc.). 
+* It is a standalone release that does not require any specific tool or additional game in order to play it.
+* It is not a tool for creation of maps or a companion app to a physical board game.
+
+
+***
+
 
 _Examples of official digital versions **allowed** on IGDB:_
 * [Ticket to Ride](https://www.igdb.com/games/ticket-to-ride) 
