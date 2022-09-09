@@ -13,6 +13,10 @@ A title is one of a video game's primary identifiers, describing a word or sente
 > The best method is to always use the same title as the NA cover.
 
 ***
+We allow titles with roman letters that do not exist in English if the game was only released in a specific region (such as Brazil, Spain or France). When adding games like this, make sure to include a 'Alternative Spelling' without these specific letters so that a user can search for the game in multiple ways.
+
+Please keep in mind that this is different from Stylized titles. WW games with non-English roman letters will be validated on a case-by-case basis.
+***
 
 **For guidelines regarding localized titles, visit our** [Localization guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization).
 
