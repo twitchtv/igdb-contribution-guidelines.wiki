@@ -9,6 +9,7 @@ _**If a game contains any of the following, it will be rejected on IGDB:**_
 * Sexual content including minors (ie. lolicon/shotacon)
 * Incest (Blood and Non-Blood)
 * Erotic games that aren’t properly tagged (see Keywords section below)
+* We may also reject covers and/or screenshots that we deem to be too sexually suggestive.
 
 ### Safe for Work Versions
 
