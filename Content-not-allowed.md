@@ -14,6 +14,12 @@ _Please be aware that if we believe your game is too early in development, it ma
 
 * Physical Pinball Machines
 
+* **Prologues & Demos**
+
+**Demos**: Games that were just made available as a demo and haven't been finished/have no plans to be finished are not allowed on IGDB (unless there is an extremely convincing reason to have it, such as newsworthiness or gaming history). However, if a game has a set release date and its development stage is "alpha" or higher, we do allow it (for example, if a game has a Steam page and a demo comes out). Make sure the word "demo" is not included in the title when creating a game page since the page will represent the full release only.
+
+**Prologues**: Prologues and Preludes that are a part of the main story and are used as a demo to promote the game are not allowed as it will only create duplicated pages. However, it is acceptable to add if the Prologue or Prelude tells a different story than the one found in the full release.
+
 ### Games of Skills
 Any games that permit the wagering of monetary funds is not allowed. This may also include "games of skill" where the payout rate is being set by the owner/developer. A good example of this would be remote controlled ufo catchers where a player can use an app to play online.
 
