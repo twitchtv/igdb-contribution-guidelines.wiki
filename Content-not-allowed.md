@@ -14,6 +14,16 @@ _Please be aware that if we believe your game is too early in development, it ma
 
 * Physical Pinball Machines
 
+* Learning software/apps
+
+* Social Platforms/hubs
+
+* Private Servers
+
+* **Simulators that requires specific equipment**
+
+We allow games with peripherals if they are connected to a well-known platform, such as the [Ring Fit Adventure](https://www.igdb.com/games/ring-fit-adventure). Other simulator games that call for specialized, pricey equipment and are used primarily for skill development are not yet allowed on IGDB at this time.
+
 * **Prologues & Demos**
 
 **Demos**: Games that were just made available as a demo and haven't been finished/have no plans to be finished are not allowed on IGDB (unless there is an extremely convincing reason to have it, such as newsworthiness or gaming history). However, if a game has a set release date and its development stage is "alpha" or higher, we do allow it (for example, if a game has a Steam page and a demo comes out). Make sure the word "demo" is not included in the title when creating a game page since the page will represent the full release only.
