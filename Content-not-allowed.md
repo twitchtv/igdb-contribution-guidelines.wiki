@@ -1,47 +1,64 @@
 Please start by reviewing our **[Content Policy](https://www.igdb.com/content-policy)** before proceeding.
 
+**_The content below will not be allowed on IGDB:_**
+
+***
+
 ### Games in early development
 At the moment, we accept games with the following statuses: Alpha, Beta, and Early Access. When submitting a game to IGDB, you must be able to present gameplay via images and/or videos. This media must be available online for easy access. If your game is in a very early stage of development (**Pre-Alpha**), please wait a bit longer before submitting it to IGDB. 
 
 _Please be aware that if we believe your game is too early in development, it may be discarded._
 
+***
+### Kickstarter Projects
+If your game is reliant on crowdfunding, please wait until the campaign is complete before submitting it to IGDB. The campaign must've been successful. This applies for other platforms as well, such as _Indiegogo_, _Patreon_, and _GoFundMe_.
 
-* **Owning a page**: You can't currently own your game's IGDB page. This also includes titles. Please don't just upload your game to claim a page if you haven't even begun developing it yet.
-
-* **Kickstarter Projects**: If your game is reliant on crowdfunding, please wait until the campaign is complete before submitting it to IGDB. The campaign must've been successful. This applies for other platforms as well, such as _Indiegogo_, _Patreon_, and _GoFundMe_.
-
-* **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games.
-
-* Physical Pinball Machines
-
-* Learning software/apps
-
-* Social Platforms/hubs
-
-* Private Servers
+***
+### Specific Simulators
 
 * **Simulators that requires specific equipment**
 
 We allow games with peripherals if they are connected to a well-known platform, such as the [Ring Fit Adventure](https://www.igdb.com/games/ring-fit-adventure). Other simulator games that call for specialized, pricey equipment and are used primarily for skill development are not yet allowed on IGDB at this time.
 
-* **Prologues & Demos**
+* **Create & Play**
+
+Simulators that imitate creation software/tools are not permitted on IGDB. However, if it is a game with multiple features that allows you to create and play what you or others have created, it is allowed. A good example would be [Super Mario Maker](https://www.igdb.com/games/super-mario-maker).
+
+***
+### Prologues & Demos
 
 **Demos**: Games that were just made available as a demo and haven't been finished/have no plans to be finished are not allowed on IGDB (unless there is an extremely convincing reason to have it, such as newsworthiness or gaming history). However, if a game has a set release date and its development stage is "alpha" or higher, we do allow it (for example, if a game has a Steam page and a demo comes out). Make sure the word "demo" is not included in the title when creating a game page since the page will represent the full release only.
 
 **Prologues**: Prologues and Preludes that are a part of the main story and are used as a demo to promote the game are not allowed as it will only create duplicated pages. However, it is acceptable to add if the Prologue or Prelude tells a different story than the one found in the full release.
 
+***
 ### Games of Skills
+
 Any games that permit the wagering of monetary funds is not allowed. This may also include "games of skill" where the payout rate is being set by the owner/developer. A good example of this would be remote controlled ufo catchers where a player can use an app to play online.
 
+***
 ### Games without gameplay
 
 Games with little to no gameplay elements will be validated on a case by case basis and may be rejected if it goes against what we consider to be a video game. This also includes:
 
-* Virtual Experiences, such as music videos or simulators, that are lacking any objective or goal.
+* Virtual Experiences, such as music videos or simulators, that are lacking any objective or goal.
 * Dress-up/make-up games or apps in which the goal is simply to stylize a character and save the result.
-* Social Hubs / Virtual Communities 
+* Social Platforms/hubs & Virtual Communities
+* Learning software/apps
 
 ***
+### Other
 
+* **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games.
+
+* Achievement games with little to no gameplay in which the only goal is to farm for achievements.
+
+* Physical Pinball Machines
+
+* Private Servers
+
+* **Owning a page**: You can't currently own your game's IGDB page. This also includes titles. Please don't just upload your game to claim a page if you haven't even begun developing it yet.
+
+***
 
 If you spot content that does not follow our guidelines for being on the site, you can either make an edit to remove them or get in touch to let us know! 
