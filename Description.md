@@ -15,7 +15,7 @@ The description is a summary of the game that serves as the first point of conta
 - Adding notes that say: (from Steam) or (from Source)
 - Adding multiple titles (like a Japanese title in kanji and romaji). Save that for the 'Alternative Titles' section instead!
 - Adding links to official sites, app stores or social media.
-- Adding any list of "features" or "requirements" (unless the game is an Edition that includes extra items).
+- Adding any list of "features" or "requirements" (the exception being **Editions** and **Mods**)
 
 ***
 
