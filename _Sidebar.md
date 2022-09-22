@@ -4,6 +4,7 @@
     * [How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works)
     * [IGDB now powers Twitch!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB-now-powers-Twitch!)
     * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
+    * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
 * **What can I add?**
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
     * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased)
@@ -18,7 +19,6 @@
 * **What do I do with?**
     * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
     * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
-    * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
     * [Appeal a decision](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Appeal-a-decision)
 * **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
