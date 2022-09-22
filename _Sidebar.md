@@ -3,7 +3,7 @@
 * **Introduction**
     * [How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works)
     * [IGDB now powers Twitch!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB-now-powers-Twitch!)
-    * [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
+    * [Frequently Asked Questions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
 * **What can I add?**
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
