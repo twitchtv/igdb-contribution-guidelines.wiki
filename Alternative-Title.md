@@ -1,6 +1,6 @@
 Many games have a variety of names, including regional titles, acronyms, former working titles, and other nicknames. Documenting multiple names for a particular game in the database assists us in preventing duplicates and improves our search! 
 
-⚠️ We often refer to "**Alternative Name**" as "**Alternative Title**". Please note that these are the same.
+⚠️ "**Alternative Title**" was previously called "**Alternative Name**".
 
 **Languages:** Chinese, French, German, Italian, Polish, Portuguese, Russian and Spanish titles.
 
