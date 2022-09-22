@@ -5,6 +5,10 @@
     * [IGDB now powers Twitch!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB-now-powers-Twitch!)
     * [Frequently Asked Questions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)
     * [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)
+* **What do I do with?**
+    * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
+    * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
+    * [Appeal a decision](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Appeal-a-decision)
 * **What can I add?**
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
     * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased)
@@ -16,10 +20,6 @@
     * [Board Games/TCG](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Board-Games-&-Trading-Card-Games-(TCG))
     * [Fan Games/Unlicensed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Fan-Games-&-Unlicensed)
     * [NFT, Crypto & Blockchain](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/NFT,-Crypto-&-Blockchain)
-* **What do I do with?**
-    * [Duplicates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Duplicates)
-    * [Incorrect Entries](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Incorrect-Entries)
-    * [Appeal a decision](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Appeal-a-decision)
 * **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
         * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
