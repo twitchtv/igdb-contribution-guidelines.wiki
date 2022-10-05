@@ -19,6 +19,8 @@ On IGDB, a game is often identified and marked as a specific type. A title can b
 
 **For other types (such as DLC, Remaster, Remake etc), please use our game type selection.**
 
+Please refrain from adding store-specific sets, sometimes known as bundles, that aren't editions or bundles of several main games, DLCs, or game types that we allow on IGDB. A good example would be "Game" + "Soundtrack". Unless stated in the title, a set like this would not be an Edition nor can we make it a bundle as it only includes a single game. If you have any questions about this topic, please contact us.
+
 _Examples:_
 
 * [Uncharted 3: Drake's Deception - Collector's Edition](https://www.igdb.com/games/uncharted-3-drakes-deception-collectors-edition)
