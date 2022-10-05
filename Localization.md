@@ -29,27 +29,39 @@ _Localization will be validated separately from other game contributions, and th
 ### Titles
 The title must be official (localized and not translated) and written in that country's alphabet (such as Kana for Japanese and Hangul for Korean).
 * Please refrain from using a romanized title. That can be added as an 'Alternative Name.'
-* Stylized titles should also be added to ‘Alternative Name’ (see examples below). 
+* Stylized titles should also be added to ‘Alternative Name’ (see examples below) as Japanese title - stylized.
 
 Localization does not always imply a direct translation of the title. Instead of being translated verbatim into the language, a game will frequently have a whole new name in a specific location (“_Yakuza_” (NA/EU) vs. “_Like a Dragon_” (JP)). 
 
 **Please ensure that you are adding the official localized title rather than a translation.**
 
+### Japanese
+
+**When adding a Japanese title, please think of the following:**
+* **Using middle dots/interpunct is acceptable** (especially if the game title is long) because it divides the words and makes it easier to read.
+
+**Example:** 遊戯王デュエルモンスターズ レガシー・オブ・ザ・デュエリスト：リンク・エボリューション
+
+* It is acceptable to include a full-width colon in games that only include kana (example: オリ：ザ・コレクション). Please use half-width or a "normal" space for titles that contain both English roman letters and Japanese characters.
+* **Do not use stylization** such as stars, hearts, and emoticons/emojis. Please put that under Japanese title - stylized in Alternative title.
+* **Please remove - and ～**, especially if they are only used to frame a specific word. These would also be classified as stylization.
 
 **Example:**
 * [**Yakuza 0**](https://www.igdb.com/games/yakuza-0) is the NA title for ‘_Ryuu ga Gotoku 0: Chikai no Basho_’. The localized title for Yakuza 0 is 龍が如く0 誓いの場所.
 
-* [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂‼ ちょろゴンブレス.
+* [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂! ! ちょろゴンブレス.
 
-_To distinguish between words in Asian titles, they often use -, ～ or middle dots/interpunct (especially if a game title is long). On IGDB, we wish to use space instead (half-width, as in a normal space that you use when typing in English)._
+We have a section called "Symbols and Roman Letters in Japanese Original Titles" in our guidelines for [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization) that may be useful when adding Japanese Localization.
+
+### Korea
 
 * [**Laid-Back Camp: Virtual - Fumoto Campsite**](https://www.igdb.com/games/laid-back-camp-virtual-fumoto-campsite) is the NA title for ゆるキャン 麓キャンプ場編. The game also came out in Korea, localized as 유루캠Δ VIRTUAL CAMP 산기슭 캠핑장 편.
 
 * [**Nexus: The Kingdom of the Winds**](https://www.igdb.com/games/nexus-the-kingdom-of-the-winds) was released in Korea as 바람의 나라.
 
-We have a section called "Symbols and Roman Letters in Japanese Original Titles" in our guidelines for [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization) that may be useful when adding Japanese Localization.
-
 **Note**: _We are currently working on guidelines for Korean spelling in Romanization._
+
+### Europe
 
 Europe is used for games with multiple title variations depending on the region of release (for example: EU vs NA). Think of Europe as games released in the PAL region. It does not refer to a specific country, such as "Germany," or "France". **A European title is usually still in English** and should follow our original guidelines for '[**Titles**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)'.
 
