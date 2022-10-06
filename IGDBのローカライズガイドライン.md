@@ -30,13 +30,19 @@ _ローカライズデータは通常の24時間以内の確認とは異なり�
 * ローマ字のタイトルは「General（ジェネラル）」にある「Alternative Name（オルタナティブネーム』」のところに入力してください。
 * 「Stylized（スタイライズ）」のタイトルは「Japanese title - stylized」のところに入力してください。
 
+
 ローカライズタイトルと翻訳されたタイトルは異なる場合があります。データ提供の際に翻訳されたタイトルではなく、ローカライズされたタイトルを入力する事に十分気をつけてください。
+
+日本語タイトルによくある中点「・」はIGDBではスタイライズタイトルではなく、ローカライズタイトルとして入力してください。
+しかし、「〜」や「♪」などあるタイトルは「Alternative Name（オルタナティブネーム）」の「Japanese title - stylized」のところに入力してください。
+
+
 
 **例：**
 
 *「[**龍が如く0誓いの場所**](https://www.igdb.com/games/yakuza-0)」は米国では「Yakuza 0」として販売されてます。この場合「龍が如く0」が日本語のローカライズタイトルとなります。ローマ字の「Ryuu ga Gotoku 0: Chikai no Basho」を「Alternative Name（オルタナティブネーム）」のところに入力してください。
 
-*「[**小林さんちのメイドラゴン炸裂‼ちょろゴン☆ブレス**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short)」のタイトルに☆があり「Stylized Title（スタイライズ）」に分類されるので「Alternative Name（オルタナティブネーム）」のところに入力してください。ローカライズタイトルは「小林さんちのメイドラゴン炸裂‼ちょろゴンブレス」になります。
+*「[**小林さんちのメイドラゴン炸裂！！ちょろゴン☆ブレス**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short)」のタイトルに☆があり「Stylized Title（スタイライズ）」に分類されるので「Alternative Name（オルタナティブネーム）」のところに入力してください。ローカライズタイトルは「小林さんちのメイドラゴン炸裂！！ちょろゴンブレス」になります。
 
 *「[**ゆるキャン 麓キャンプ場編**](https://www.igdb.com/games/laid-back-camp-virtual-fumoto-campsite)」の米国（IGDBスタンダード）のローカライズタイトルは「Laid-Back Camp: Virtual - Fumoto Campsite」で韓国では「유루캠Δ VIRTUAL CAMP ～산기슭 캠핑장 편～」として発売されました。
 
