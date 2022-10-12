@@ -211,7 +211,7 @@ A Game Update (also sometimes known as a Version) is a significant update that e
 
 * Check that a game update is not a Season. On IGDB, seasons have their own pages.
 * If you have to pay to get the updated gameplay, the entry should be labeled as a DLC or an expansion rather than an update. 
-* A Game Update is more than just a list of patches and bug fixes. New things, such as worlds, levels, characters, and storylines, must be unlocked in addition to various fixes.
+* A Game Update is more than just a list of patches and bug fixes. New things, such as worlds, levels, characters, and storylines, must be added in addition to various fixes.
 * Smaller updates (such as a new costume, more coins, and a few bug fixes) will not be accepted.
 * The update should contain enough information and media to fill the majority of an IGDB game page. 
 * Big updates usually have their own sub-title, which is a good indication that they are significant.
