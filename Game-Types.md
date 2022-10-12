@@ -18,11 +18,11 @@ A compilation of several games into one.
 **Please note that a bundle should be games only. A set that comes with a game, a soundtrack, a figure etc should be marked as an edition and not as a bundle.**
 
 ***
-### DLC/Add-on
+### DLC
 
 A small piece of additional content but still sizable enough to increase the life-span of a game (by adding new levels/missions, characters, feature or storyline).
 
-_*This is not the same as cosmetic packs, which we discourage from adding._
+_*This is not the same as packs._
 
 Sometimes you might come across downloadable ‘game modes’. In most cases, this is the same as a DLC and should be treated as such. In rare cases a game mode could also be an expansion depending on the size.
 
@@ -88,6 +88,46 @@ _*If you are unsure if the mod you are adding is acceptable, please refer back t
 
 * [Enderal: Forgotten Stories](https://www.igdb.com/games/enderal-forgotten-stories)
 * [Beyond Skyrim](https://www.igdb.com/games/beyond-skyrim)
+
+***
+### Pack/Addon
+
+Game Packs are smaller pieces of downloadable content that are often themed. It may include new gameplay features/characters, objects, and clothing, among other things. This is optional content that increases gameplay time and variety but isn't required to play and complete the game.
+
+While DLCs and Expansions primarily focus on expanding the gameplay with additional storyline, packs are mostly added for customization and depth details. In addition, packs are also almost included as part of the game title (such as character pack, level pack, item pack etc).
+
+On IGDB, we allow larger packs that improve or expand the gameplay. The pack should add something new to the base game and contain enough information and media to warrant its own game page. Furthermore, costume/cometic packs are allowed if they contain multiple items. Singular item packs should only be added if they significantly alter the gameplay of the base game.
+
+**Note:** When adding a description for an entry with the pack game type, you can include a list of items that are part of that pack (just like we do with Editions and Bundles).Game Packs are smaller pieces of downloadable content that are often themed. It may include new gameplay features/characters, objects, and clothing, among other things. This is optional content that increases gameplay time and variety but isn't required to play and complete the game.
+
+**Packs that are allowed:**
+* Characters
+* Maps
+* Cosmetic (bundles)
+* Costume (bundles)
+* Levels
+* Objects/Items (bundles)
+
+**Examples:**
+* [Streets of Rogue: Character Pack](https://www.igdb.com/games/streets-of-rogue-character-pack)
+* [One Piece: Burning Blood - Character Pack](https://www.igdb.com/games/one-piece-burning-blood-character-pack)
+* [The Sims 4: Moschino Stuff](https://www.igdb.com/games/the-sims-4-moschino-stuff)
+* [Icarus: Styx Map Pack](https://www.igdb.com/games/icarus-styx-map-pack)
+* [Bus Simulator 21: IVeco Bus Pack](https://www.igdb.com/games/bus-simulator-21-iveco-bus-pack)
+
+**Packs that are NOT allowed:**
+* Sound effects, voice, BGM and music packs 
+* Music packs are allowed if they also add new game levels
+* Textures and presets
+* Wallpapers
+* Power, booster, starter, time saver, early access packs
+* Supporter packs 
+* Token, coins, chest, orb packs
+* Digital goodies 
+* Upgrade packs
+* Unlocks
+
+New types of packs will be taken into account on an individual basis. If you are unsure whether a specific pack falls under the 'accepted' category, please reach out to us in [Discord](https://discord.com/invite/igdb)!
 
 ***
 ### Port
@@ -163,6 +203,26 @@ A standalone expansion is a title that expands a story or uses the same engine w
 * [Red Dead Redemption: Undead Nightmare](https://www.igdb.com/games/red-dead-redemption-undead-nightmare)
 * [Far Cry 3: Blood Dragon](https://www.igdb.com/games/far-cry-3-blood-dragon)
 
+***
+### Update
+A Game Update (also sometimes known as a Version) is a significant update that expands and improves on the base game. Some updates are time-based, while others are permanent. Larger updates may also have their own subtitles. Updates are almost always downloaded and installed automatically on top of the base game without your involvement or additional payments. 
+
+**Please double-check the following before submitting a 'update' as a new game entry:**
+
+* Check that a game update is not a Season. On IGDB, seasons have their own pages.
+* If you have to pay to get the updated gameplay, the entry should be labeled as a DLC or an expansion rather than an update. 
+* A Game Update is more than just a list of patches and bug fixes. New things, such as worlds, levels, characters, and storylines, must be unlocked in addition to various fixes.
+* Smaller updates (such as a new costume, more coins, and a few bug fixes) will not be accepted.
+* The update should contain enough information and media to fill the majority of an IGDB game page. 
+* Big updates usually have their own sub-title, which is a good indication that they are significant.
+
+**Examples:**
+
+* [Warframe: Empyrean](https://www.igdb.com/games/warframe-empyrean)
+* [Spiritfarer: Beverly Update](https://www.igdb.com/games/spiritfarer-beverly-update)
+* [Turnip Boy Commits Tax Evasion: The Sunset Station Update](https://www.igdb.com/games/turnip-boy-commits-tax-evasion-the-sunset-station-update)
+
+_Please keep in mind that we will validate 'Updates' on a case-by-case basis, and some contributions may be discarded if the update is deemed too minor._
 
 ***
 ### What is the difference between a DLC and an Expansion?
