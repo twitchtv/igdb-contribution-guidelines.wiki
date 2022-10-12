@@ -50,3 +50,13 @@ The title can end up like:
 If a game has been released in multiple regions, including the United States, please use NA as the main title. If the game was only released in one country/a few regions and no English title is available, it is acceptable to use the original title. Please use romanization so that anyone, regardless of language ability, can read the title.
 
 _Please do not use fan translations or google translations as main titles._
+
+### What about game versions for big franchises that has a different title depending on region? What title should I use then?
+If a game version was only released in Japan, use the Japanese title even if it is more commonly known in the West as something else. This is done to match the consistency of the cover and release region. It is encouraged to add additional titles in our "Alternative title" field.
+
+**Example:**
+Resident Evil is famous worldwide for its name/franchise. But some bundles and editions were only ever released in Japan. For those games, we will go with the Japanese title "Biohazard", with "Resident Evil" as an alternative title.
+
+* [Biohazard Revival Collection](https://www.igdb.com/games/biohazard-revival-selection) 
+* [Biohazard: 5th Anniversary Special Package](https://www.igdb.com/games/biohazard-5th-anniversary-special-package)
+* [Biohazard Chronicles HD Selection](https://www.igdb.com/games/biohazard-chronicles-hd-selection)
