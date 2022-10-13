@@ -98,7 +98,7 @@ While DLCs and Expansions primarily focus on expanding the gameplay with additio
 
 On IGDB, we allow larger packs that improve or expand the gameplay. The pack should add something new to the base game and contain enough information and media to warrant its own game page. Furthermore, costume/cometic packs are allowed if they contain multiple items. Singular item packs should only be added if they significantly alter the gameplay of the base game.
 
-**Note:** When adding a description for an entry with the pack game type, you can include a list of items that are part of that pack (just like we do with Editions and Bundles).Game Packs are smaller pieces of downloadable content that are often themed. It may include new gameplay features/characters, objects, and clothing, among other things. This is optional content that increases gameplay time and variety but isn't required to play and complete the game.
+**Note:** When adding a description for an entry with the pack game type, you can include a list of items that are part of that pack (just like we do with Editions and Bundles). Game Packs are smaller pieces of downloadable content that are often themed. It may include new gameplay features/characters, objects, and clothing, among other things. This is optional content that increases gameplay time and variety but isn't required to play and complete the game.
 
 **Packs that are allowed:**
 * Characters
