@@ -54,7 +54,7 @@ Previous generation games playable on next generation platforms only through bac
 
 **We would accept next generation platform release dates in the following scenarios:**
 
-* A game gets an upgraded native version for next generation platforms. 
+* **A game gets an upgraded native version for next generation platforms.**
 
 **Example**: [**Resident Evil 7: Biohazard**](https://www.igdb.com/games/resident-evil-7-biohazard)
 
@@ -63,7 +63,7 @@ Xbox games that have a next generation upgrade have the following capability lis
 
 Playstation games are easier to check, as their store pages will only list PS5 if a specific PS5 version exists, and PS4 games are not listed for PS5 despite being playable through backward compatibility.
 
-* An emulated game gets a new standalone release not utilizing backwards compatibility. 
+* **An emulated game gets a new standalone release not utilizing backwards compatibility.**
 
 **Example**: Virtual Console releases such as [**Super Mario World**](https://www.igdb.com/games/super-mario-world)
 
@@ -71,6 +71,35 @@ For emulated games with enough new features and enhancements to set them apart f
 
 **Example**: Arcade Archive games such as [**Arcade Archives: Frogger**](https://www.igdb.com/games/arcade-archives-frogger), as well as enhanced PS1 games released for PS4 and PS5 with trophy support and other new features, such as [**Ape Escape**](https://www.igdb.com/games/ape-escape--2). 
 
-* Games that are only playable via backwards compatibility will not have new platform release dates added. 
+* **Games that are only playable via backwards compatibility will not have new platform release dates added**. 
 
 **Example**: [**Sunset Overdrive**](https://www.igdb.com/games/sunset-overdrive) 
+
+***
+### Bundled Games
+
+**Games released for a particular platform on their own will have their standalone release date tracked and not the bundle date.**
+
+_Games released in bundles and not released on their own for a particular platform fall under a few scenarios, which are each handled a bit differently:_
+* **Games running under emulation:**
+
+If there are no significant differences from the original version, we would not consider this to be a new release date for the original game and would not consider this bundled version to be its own entry. 
+
+**Example**: Games contained in [**Atari Vault**](https://www.igdb.com/games/atari-vault) 
+
+If there are significant differences, we would consider it to be a new game and treat it as a port of the original or some other type depending on the changes. The bundle release date would be added to the new game in this scenario. 
+
+**Example**: Games contained in [**Castlevania Advance Collection**](https://www.igdb.com/games/castlevania-advance-collection) 
+
+* **Games running natively:**
+
+If there are no significant differences, we would track the bundle date on the original game page. Ex: Devil May Cry’s remaster has been released in different bundles across multiple generations of consoles, and these bundle releases are tracked on the same remaster page [**Devil May Cry**](https://www.igdb.com/games/devil-may-cry--1).
+
+If there are significant differences, we would consider it to be a new game and treat it as a remaster or expanded game of the original, or some other type depending on the changes. The bundle release date would be added to the new game in this scenario. 
+
+**Example**: Games contained in [**Spyro Reignited Trilogy**](https://www.igdb.com/games/spyro-reignited-trilogy) 
+
+* **Games also released on their own:**
+If a game was released by itself on the same platform as a bundled release, we will not accept the bundle release date. 
+
+**Example**: [**Super Mario Bros.**](https://www.igdb.com/games/super-mario-bros) vs. [**Super Mario Bros. / Duck Hunt**](https://www.igdb.com/games/super-mario-bros-slash-duck-hunt) 
