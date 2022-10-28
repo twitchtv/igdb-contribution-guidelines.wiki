@@ -46,3 +46,31 @@ Select the region for this particular release. When unsure it is best to keep it
 * Asia (AS)
 * Korea (KR)
 * Brazil (BR)
+
+***
+### Backwards Compatibility vs. Re-Releases
+
+Previous generation games playable on next generation platforms only through backwards compatibility are not listed with a release date for next generation platforms. _This frequently applies to Xbox One and PS4 games playable on Xbox Series and PS5_. 
+
+**We would accept next generation platform release dates in the following scenarios:**
+
+* A game gets an upgraded native version for next generation platforms. 
+
+**Example**: [**Resident Evil 7: Biohazard**](https://www.igdb.com/games/resident-evil-7-biohazard)
+
+On modern platforms like Xbox and Playstation where digital storefronts are selling copies for last generation and next generation platforms on the same store listings, you can check for the following indicators that a game has a next generation upgrade
+Xbox games that have a next generation upgrade have the following capability listed on the store page
+
+Playstation games are easier to check, as their store pages will only list PS5 if a specific PS5 version exists, and PS4 games are not listed for PS5 despite being playable through backward compatibility.
+
+* An emulated game gets a new standalone release not utilizing backwards compatibility. 
+
+**Example**: Virtual Console releases such as [**Super Mario World**](https://www.igdb.com/games/super-mario-world)
+
+For emulated games with enough new features and enhancements to set them apart from the original releases, we would create a new game page. 
+
+**Example**: Arcade Archive games such as [**Arcade Archives: Frogger**](https://www.igdb.com/games/arcade-archives-frogger), as well as enhanced PS1 games released for PS4 and PS5 with trophy support and other new features, such as [**Ape Escape**](https://www.igdb.com/games/ape-escape--2). 
+
+* Games that are only playable via backwards compatibility will not have new platform release dates added. 
+
+**Example**: [**Sunset Overdrive**](https://www.igdb.com/games/sunset-overdrive) 
