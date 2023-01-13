@@ -1,5 +1,7 @@
 * [Home](https://github.com/twitchtv/igdb-contribution-guidelines/wiki)
 
+* [Guidelines Patch Notes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Guidelines-Patch-Notes)
+
 * **Introduction**
     * [How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works)
     * [IGDB now powers Twitch!](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB-now-powers-Twitch!)
