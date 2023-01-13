@@ -57,6 +57,10 @@ Games with little to no gameplay elements will be validated on a case by case ba
 
 * Private Servers
 
+* **Streamer Categories**: Despite being part of Twitch, we do not allow specific streamer categories on IGDB. This also includes non-gaming categories. It is up to Twitch as a platform to manually add unique categories, and the best way to request a category is through their [UserVoice](https://twitch.uservoice.com/).
+
+**Example:** "_Just Chatting_" is not a category that was created through IGDB.
+
 * **Owning a page**: You can't currently own your game's IGDB page. This also includes titles. Please don't just upload your game to claim a page if you haven't even begun developing it yet.
 
 ***
