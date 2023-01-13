@@ -46,6 +46,15 @@ The title can end up like:
 > - Guitar Hero Encore: Rocks the 80's
 
 ***
+**Edge Cases**
+
+There are times when a game series or franchise has multiple title variations that are not a result of localization, acronyms, or abbreviations. We may prefer one variation (or alternative title) over the other depending on the game in order to accurately document and sort the game data.
+
+**Example:** Both the [Tex Murphy](https://www.igdb.com/search?type=1&q=Tex+Murphy) and [James Bond](https://www.igdb.com/search?type=1&q=James+Bond) video games have multiple title variations. On IGDB, we decided to include Tex Murphy and 007 as part of these titles.
+
+_These kinds of edge cases are handled and validated on a case-by-case basis._
+
+***
 ### Should I use the original title as the main title for foreign games?
 If a game has been released in multiple regions, including the United States, please use NA as the main title. If the game was only released in one country/a few regions and no English title is available, it is acceptable to use the original title. Please use romanization so that anyone, regardless of language ability, can read the title.
 
