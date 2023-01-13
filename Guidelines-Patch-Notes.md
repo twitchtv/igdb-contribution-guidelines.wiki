@@ -1,0 +1,1 @@
+Here you can find information and news about updated and improved contribution guidelines.
