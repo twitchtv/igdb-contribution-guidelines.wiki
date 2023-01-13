@@ -1,5 +1,4 @@
 * [Home](https://github.com/twitchtv/igdb-contribution-guidelines/wiki)
-
 * [Guidelines Patch Notes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Guidelines-Patch-Notes)
 
 * **Introduction**
