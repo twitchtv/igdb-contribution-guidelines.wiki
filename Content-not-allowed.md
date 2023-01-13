@@ -37,6 +37,14 @@ Simulators that imitate creation software/tools are not permitted on IGDB. Howev
 Any games that permit the wagering of monetary funds is not allowed. This may also include "games of skill" where the payout rate is being set by the owner/developer. A good example of this would be remote controlled ufo catchers where a player can use an app to play online.
 
 ***
+### Websites/Services with mini-games
+
+We do not allow the creation of individual game pages on IGDB for websites that include multiple random mini-games, such as Newgrounds, Minigames.com, and Facebook Gaming. If you come across an interesting game on one of these websites, please create an entry for that specific game instead.
+
+We do, however, allow pages where you can play a specific game in the web browser by visiting that URL. [https://www.igdb.com/games/ronron--1](RonRon), [Online-Go](https://www.igdb.com/games/online-go-dot-com), and [Wordle](https://www.igdb.com/games/wordle) are a few good examples.
+
+***
+
 ### Games without gameplay
 
 Games with little to no gameplay elements will be validated on a case by case basis and may be rejected if it goes against what we consider to be a video game. This also includes:
