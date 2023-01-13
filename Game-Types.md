@@ -17,6 +17,8 @@ A compilation of several games into one.
 
 **Please note that a bundle should be games only. A set that comes with a game, a soundtrack, a figure etc should be marked as an edition and not as a bundle.**
 
+Sometimes stores create their own un-official physical bundles by combining series or franchises, making unique bundles for sale events, and so on. These bundles will be validated on a case-by-case basis. Please keep this in mind when adding bundles to IGDB.
+
 For more information about release dates for bundles and individual games part of a bundle/collection, take a look [**HERE**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date).
 
 ***
