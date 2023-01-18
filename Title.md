@@ -46,13 +46,53 @@ The title can end up like:
 > - Guitar Hero Encore: Rocks the 80's
 
 ***
-**Edge Cases**
+## Edge Cases
 
 There are times when a game series or franchise has multiple title variations that are not a result of localization, acronyms, or abbreviations. We may prefer one variation (or alternative title) over the other depending on the game in order to accurately document and sort the game data.
 
 **Example:** Both the [Tex Murphy](https://www.igdb.com/search?type=1&q=Tex+Murphy) and [James Bond](https://www.igdb.com/search?type=1&q=James+Bond) video games have multiple title variations. On IGDB, we decided to include Tex Murphy and 007 as part of these titles.
 
 _These kinds of edge cases are handled and validated on a case-by-case basis._
+
+---
+
+### Disney Games
+Disney games have a lot of titles under their belt and sometimes it can be hard to know if 'Disney' should be part of the full game title or not. 
+
+**On IGDB, we do the following:**
+* If the title says "**Disney's**", then it should be included in the full title.
+
+**Examples:**
+
+[Disney's Hercules Action Game](https://www.igdb.com/games/disneys-hercules-action-game)
+
+[Disney's Lilo & Stitch 2: Hämsterviel Havoc](https://www.igdb.com/games/disneys-lilo-and-stitch-2-hamsterviel-havoc)
+
+* If the title contains the words "**Disney**" or "**Disney/Pixar**," it should **not** be included. Typically, this is just an indication that the game is a Disney or Pixar property, and it does not have to be part of the game title. Most of the time, you can see this on the cover, where the logo is usually smaller than the game title (*some exceptions apply).
+
+**Examples:**
+
+[Epic Mickey 2: The Power of Two](https://www.igdb.com/games/epic-mickey-2-the-power-of-two)
+
+[Fantasia: Music Evolved](https://www.igdb.com/games/disney-fantasia-music-evolved)
+
+[Toy Story 2: Buzz Lightyear to the Rescue!](https://www.igdb.com/games/toy-story-2-buzz-lightyear-to-the-rescue)
+
+* Unfortunately, not all Disney games follow the same set of rules. Some titles should include Disney because it is a part of the title and the property. These games are usually well known by their titles and should not cause any confusion.
+
+**Examples:**
+
+[Disney Dreamlight Valley](https://www.igdb.com/games/disney-dreamlight-valley)
+
+[Disney Infinity](https://www.igdb.com/games/disney-infinity)
+
+[Disney Golf](https://www.igdb.com/games/disney-golf)
+
+[Disney Princess: Enchanting Storybooks](https://www.igdb.com/games/disney-princess-enchanting-storybooks)
+
+[Disney Classic Games: Aladdin and The Lion King](https://www.igdb.com/games/disney-classic-games-aladdin-and-the-lion-king)
+
+If you're not sure whether a game title should include Disney or not, feel free to ask us in [Discord](discord.gg/igdb) for advice!
 
 ***
 ### Should I use the original title as the main title for foreign games?
