@@ -4,8 +4,11 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
+**2023-01-18**
+* More information about spelling for **Disney** and **Pixar** titles can now be found under the **Edge Cases** section of our [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) page.
+
 **2023-01-13**
 
 * [Content not Allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed) has been updated with information about **Websites/Services with mini-games** and **Streamer Categories**.
 * The "Bundle" section of the [Game Types page](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types) now includes information about **store-specific bundles**.
-* Our [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) page has been updated to include edge cases, specifically title variations. This section will be regularly updated as new edge cases are discovered.
+* Our [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) page has been updated to include **edge cases**, specifically title variations. This section will be regularly updated as new edge cases are discovered.
