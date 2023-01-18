@@ -74,7 +74,7 @@ Disney games have a lot of titles under their belt and sometimes it can be hard 
 
 [Epic Mickey 2: The Power of Two](https://www.igdb.com/games/epic-mickey-2-the-power-of-two)
 
-[Fantasia: Music Evolved](https://www.igdb.com/games/disney-fantasia-music-evolved)
+[Fantasia: Music Evolved](https://www.igdb.com/games/fantasia-music-evolved)
 
 [Toy Story 2: Buzz Lightyear to the Rescue!](https://www.igdb.com/games/toy-story-2-buzz-lightyear-to-the-rescue)
 
