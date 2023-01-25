@@ -140,7 +140,7 @@ A port can be a re-release of a game, or a completely separate game entirely. Th
 
 **At launch:** This is often the case for games releasing across many different platforms (Home console and Handheld) where it is marketed as the same game but really can be completely different (engine, graphics, player perspective, companies involved..)
 
-**Post launch:** This is generally the case for new console launches, Nintendo Switch or VR.
+**Post launch:** This is generally the case when a game is brought to a new platform with significant visual or gameplay changes to accommodate the difference in hardware capabilities or drastically different control schemes.
 
 _*Please note that not all VR games are ports._
 
@@ -150,6 +150,8 @@ _*Please note that not all VR games are ports._
 * [Harry Potter and the Sorcerer's Stone](https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone) for PlayStation also had releases on [Game Boy Advance](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--1), [Game Boy Color](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone), and [PC/Mac](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--2), all separate versions.
 * [Genma Onimusha](https://www.igdb.com/games/genma-onimusha) was a later port from PS2 to Xbox.
 * [DOOM on Switch](https://www.igdb.com/games/doom--1) was released later with new controls and modes.
+* [Stellaris: Console Edition](https://www.igdb.com/games/stellaris-console-edition) was released on consoles with a reworked interface to support controllers instead of using keyboard and mouse.
+* [New Play Control! Pikmin](https://www.igdb.com/games/new-play-control-pikmin) released on the Wii with the controls changed significantly to use the pointer and motion controls.
 
 ***
 ### Remake
