@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
+**2023-01-25**
+* We updated our guidelines for Ports (with additional examples), which can be found under [General/Types page](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types).
+
 **2023-01-18**
 * More information about spelling for **Disney** and **Pixar** titles can now be found under the **Edge Cases** section of our [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) page.
 
