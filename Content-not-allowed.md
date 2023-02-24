@@ -57,7 +57,7 @@ Games with little to no gameplay elements will be validated on a case by case ba
 ***
 ### Other
 
-* **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games.
+* **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games or games from similar tools like [FlowLab](https://flowlab.io/), etc.
 
 * Achievement games with little to no gameplay in which the only goal is to farm for achievements.
 
