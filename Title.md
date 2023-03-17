@@ -13,9 +13,35 @@ A title is one of a video game's primary identifiers, describing a word or sente
 > The best method is to always use the same title as the NA cover.
 
 ***
-We allow titles with roman letters that do not exist in English if the game was only released in a specific region (such as Brazil, Spain or France). When adding games like this, make sure to include a 'Alternative Spelling' without these specific letters so that a user can search for the game in multiple ways.
+### Titles containing foreign words and letters
+For region-specific releases, we allow titles with roman letters that do not exist in English (such as Brazil, Spain, France etc.). This also applies to worldwide releases if the title includes special letters or words from specific alphabets (Nordic, Latin, Greek, Hebrew etc.). Please keep in mind that this is not the same as Stylized or Localized titles. All of these edge cases must still adhere to our preceding list.
 
-Please keep in mind that this is different from Stylized titles. WW games with non-English roman letters will be validated on a case-by-case basis.
+**Examples of titles we allow:**
+* [God of War: Ragnarök ](https://www.igdb.com/games/god-of-war-ragnarok)
+* [Märchen Forest](https://www.igdb.com/games/marchen-forest)
+* [Disney’s Lilo & Stitch 2: Hämsterviel Havoc](https://www.igdb.com/games/disneys-lilo-and-stitch-2-hamsterviel-havoc)
+* [Naïca](https://www.igdb.com/games/naica)
+* [Assassin's Creed II: Battle of Forlì](https://www.igdb.com/games/assassins-creed-ii-battle-of-forli)
+* [Whale's Voyage II: Die Übermacht](https://www.igdb.com/games/whales-voyage-ii-die-ubermacht)
+* [Mônica Dentuça](https://www.igdb.com/games/monica-dentuca)
+* [Dynamic Chord feat. Rêve Parfait: V Edition](https://www.igdb.com/games/dynamic-chord-feat-reve-parfait-v-edition)
+* [Abuzittinin Maceraları: Yüzük Arkadaşlığı](https://www.igdb.com/games/abuzittinin-maceralari-yuzuk-arkadasligi)
+* [Sven Bømwøllen](https://www.igdb.com/games/sven-bomwollen)
+* [Viva Piñata](https://www.igdb.com/games/viva-pinata)
+* [Bibi & Tina: Das große Unwetter](https://www.igdb.com/games/bibi-and-tina-das-grosse-unwetter)
+* [Out There: Ω The Alliance](https://www.igdb.com/games/out-there-o-the-alliance)
+
+
+For titles containing foreign words or letters, please make sure to include a '**Alternative Spelling**' version in **Alternative Titles** that excludes these specific letters so that users can search for the game in multiple ways.
+
+**Examples:**
+* The alternative spelling for **God of War: Ragnarök** is **God of War: Ragnarok**.
+* **Bibi & Tina: Das große Unwetter** can also be written as **Bibi & Tina: Das Grosse Unwetter**.
+* You can add **Naica** as the alternative spelling for **Naïca**.
+
+
+_If a title contains symbols that do not belong to a specific alphabet and you are unable to find an alternative spelling for that stylistic choice, please contact us as these will be handled on a case-by-case basis._
+
 ***
 
 **For guidelines regarding localized titles, visit our** [Localization guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization).
