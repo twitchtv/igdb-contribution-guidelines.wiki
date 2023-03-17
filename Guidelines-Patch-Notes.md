@@ -5,7 +5,7 @@ This page contains information about updated and improved contribution guideline
 ## [2023]
 
 **2023-03-17**
-* We added a section about 'Titles containing foreign words and letters' (with additional examples), which can be found on our [Title] page(https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title).
+* We added a section about 'Titles containing foreign words and letters' (with additional examples), which can be found on our [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) page.
 
 **2023-01-25**
 * We updated our guidelines for Ports (with additional examples), which can be found under [General/Types page](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types).
