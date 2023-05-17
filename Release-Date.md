@@ -26,7 +26,7 @@ The release date can be found from official channels such as the publisher’s o
 
 ## Status
 
-Prior to its full release, a game often has more than one status during the development.These statuses typically have varying dates depending on when the game's information is accessible to the general public. We are able to track the progress of various statuses via our release dates. The definitions for each status are listed below: 
+Prior to its full release, a game often has more than one status during the development. These statuses typically have varying dates depending on when the game's information is accessible to the general public. We are able to track the progress of various statuses via our release dates. The definitions for each status are listed below: 
 
 **Alpha:** This date should be when the game was released in its alpha status to a limited public. When a game is in this status, it is playable but generally lacks a lot of features.
 
