@@ -24,6 +24,30 @@ A platform is either the name of the console or the operating system of a comput
 
 The release date can be found from official channels such as the publisher’s or developer’s website. Keeping this blank will default to TBA (To Be Announced).
 
+## Status
+
+Prior to its full release, a game often has more than one status during the development.These statuses typically have varying dates depending on when the game's information is accessible to the general public. We are able to track the progress of various statuses via our release dates. The definitions for each status are listed below: 
+
+**Alpha:** This date should be when the game was released in its alpha status to a limited public. When a game is in this status, it is playable but generally lacks a lot of features.
+
+**Beta:** This date should be when the game was released in Beta, meaning it is still in the early phases but has gotten further along than Alpha. Though it generally would have bugs and features that are not fully developed.
+
+**Canceled:** This date should be the date the game’s development was canceled. Read more about what makes a canceled game [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status). 
+
+**Early Access:** This date reflects when the game was publicly released. Usually a game in Early Access is incomplete in its features but playable. This stage can run in parallel with the Alpha and Beta stages.
+
+**Full Release:** This date reflects when the game was fully released in completion. This is typically the date that most stores and official websites will list as release date.
+
+**Offline:** This is the date the game’s servers were shut down and the game became unavailable to play.
+
+**No status:** You can leave this field empty if you're unsure about the status of a release date.
+
+_**Note:**_ Leaving the release date field blank will default to TBA (To Be Announced).
+
+Please be aware that our general tab’s status field differs from the status by release dates.
+The the status in general shows information around the present state of the game (**example:** Game A is currently in Early Access, previously released as an open beta). This section can also show information on games that have been canceled across all platforms. For status by release dates, the status is specifically around a date for a platform and not for the entire game.
+
+---
 
 **Early Access vs. Full Release**
 
