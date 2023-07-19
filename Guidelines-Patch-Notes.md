@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
+**2023-07-19**
+* We added a section about 'Arcade Covers', which can be found on our [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover) page.
+
 **2023-03-17**
 * We added a section about 'Titles containing foreign words and letters' (with additional examples), which can be found on our [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) page.
 
