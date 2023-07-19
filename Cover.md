@@ -31,6 +31,11 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - A cover should only be removed if it's invalid. **Contributions that remove a cover without providing a replacement will be discarded.**
 - Adding a DLC/Expansion or Season cover to a main game. Since those game types have their own page on IGDB, the cover for the main/base game should be different. 
 
+### Arcade Covers
+Arcade games can be difficult to find proper cover art. IGDB pages tracking arcade games fall under two scenarios:
+- For IGDB pages that only track the arcade version of a game, we accept marquee art or arcade flyers, favoring whichever one is the closest match for our other guidelines.
+- For IGDB pages that track arcade and home releases, we go with box art from the home release.
+
 ## FAQ
 * **We decided to revamp our presskit and add new marketing material for our game. Is it possible to update our IGDB cover using our new media assets?**
 
