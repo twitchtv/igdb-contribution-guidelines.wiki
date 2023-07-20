@@ -62,6 +62,8 @@ Persona 5 Royal is a perfect example of an Expanded Game. The main game stayed t
 * [Catherine: Full Body](https://www.igdb.com/games/catherine-full-body)
 * [Monster Hunter Generations Ultimate](https://www.igdb.com/games/monster-hunter-generations-ultimate)
 
+Of note, there are rare examples where a game is re-released with new content that replaces old content rather than adding onto it, such as [The Legend of Zelda: Ocarina of Time - Master Quest](https://www.igdb.com/games/the-legend-of-zelda-ocarina-of-time-master-quest), which keeps the same story, items, overworld, etc., but changes all of the puzzles present in dungeons. Games like this would **not** be considered Expanded Games on IGDB, and would more likely fall under the [Standalone Expansion](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#standalone-expansion) type.
+
 ***
 ### Expansion 
 
