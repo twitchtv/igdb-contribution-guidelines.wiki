@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
+**2023-07-20**
+* We updated our guidelines on the [Expanded Game type](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#expanded-game) to be more clear around edge cases.
+
 **2023-07-19**
 * We added a section about 'Arcade Covers', which can be found on our [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover#arcade-covers) page.
 
