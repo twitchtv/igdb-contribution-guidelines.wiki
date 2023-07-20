@@ -14,6 +14,6 @@ We allow Student Projects and Game Jam titles on IGDB if the following criteria 
 ***
 
 _**Examples of projects that were allowed:**_
-* **[En Garde!](https://www.igdb.com/games/en-garde)**
+* **[En Garde!: Student Project](https://www.igdb.com/games/en-garde-student-project)**
 
 * **[5 More Minutes](https://www.igdb.com/games/5-more-minutes)**
