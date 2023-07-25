@@ -5,7 +5,8 @@ This page contains information about updated and improved contribution guideline
 ## [2023]
 
 **2023-07-25**
-* We also updated the formatting of our guidelines on the [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status) page to be easier to read.
+* We updated the name and wording of the Rumored/Unreleased page to [Rumored/Unannounced](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-%26-Unannounced/) and added a note specifying that developers adding their own upcoming game should not use the rumored status to alleviate confusion.
+* We updated the formatting of our guidelines on the [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status) page to be easier to read.
 
 **2023-07-20**
 * We updated our guidelines on the [Expanded Game type](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#expanded-game) to be more clear around edge cases.
