@@ -12,7 +12,7 @@
     * [Appeal a decision](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Appeal-a-decision)
 * **What can I add?**
     * [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)
-    * [Rumored/Unreleased](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased)
+    * [Rumored/Unannounced](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-%26-Unannounced/)
     * [Visual Novels](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Visual-Novels)
     * [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games)
     * [Mobile Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mobile-Games)
