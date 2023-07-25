@@ -26,7 +26,7 @@ The game’s development has been canceled during its production and will not be
 Note: We would still consider a game ‘canceled’ if the development reached for example a beta status but never got any form of release available for download (such as a demo). For games that got some kind of release in the past, but are no longer available, then a “delisted” or “offline” status might be more appropriate. If you're unsure, you can always reach out to us in [**Discord**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki#:~:text=Please%20join%20our-,Discord,-if%20you%20have) for a discussion. 
 
 ***
-### [Rumored](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-&-Unreleased):
+### [Rumored](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-%26-Unannounced/):
 The game has been rumored or leaked by multiple media sources. This tends to happen around big events such as E3 or through job postings by a developer/publisher. Typically only a title will exist for these games.
 
 ***
