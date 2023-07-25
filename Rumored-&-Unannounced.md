@@ -5,4 +5,4 @@ It's important to be careful when adding a rumored/unannounced game to IGDB as t
 
  A good rule of thumb is ‘**No name, no game**’. If there’s no title whatsoever, don’t add it to the database until there’s a title!
 
-Note: If you are a developer adding your own unannounced and upcoming game, please do not use the rumored status when submitting your own game.
+**Note**: If you are a developer adding your own unannounced and upcoming game, please do not use the rumored status when submitting your own game.
