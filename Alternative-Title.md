@@ -3,16 +3,34 @@ Many games have a variety of names, including regional titles, acronyms, former 
 ⚠️ "**Alternative Title**" was previously called "**Alternative Name**".
 
 **Languages:** Chinese, French, German, Italian, Polish, Portuguese, Russian and Spanish titles.
-
-***
-**European**, **Japanese** and **Korean** regions have been moved to the Localization tab. Take a look at our [guidelines for localized data here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization). 
-***
-
-ℹ️ Japanese titles have 3 options: Original (the title in kana), Romanization (the title in Non-Japanese letters) and Translated (the English unofficial title or direct translation). While the original title has been moved to Localization, you will still be able to add Japanese title - Romanization and Japanese title - Translated under Alternative name. 
-
-Read more about Japanese games and spelling [HERE](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization).
-
 ℹ️ Chinese titles have 2 options: simplified and traditional
+
+***
+
+* **European title**
+* **Japanese title - Original**
+* **Korean title - Original**
+
+The three titles listed above have been relocated to the Localization tab. These alternatives will no longer be available in the Alternative Titles menu. We strongly encourage you to continue adding these original titles via Localization. 
+
+Please keep in mind that the IGDB's standards for Japanese/Korean originals differ from the stylized version of the same title.
+
+Take a look at our [guidelines for localized data here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization).
+
+Read more about Japanese games and spelling [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization).
+
+You can still find alternative titles that do not adhere to the ISO standard here. 
+
+* **That includes:**
+* Japanese title - stylized
+* Japanese title - romanization
+* Japanese title - translated
+* Korean title - romanization
+* Korean title - translated
+
+The drop down covers all of the currently available alternative titles on IGDB. 
+
+Please contact us if you can't find what you're looking for and believe it should be in the database.
 
 
 ***
