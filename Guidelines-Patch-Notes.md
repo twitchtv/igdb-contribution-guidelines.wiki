@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
+**2023-09-15**
+* We revised our alternative title guidelines, adding additional information around Japanese/Korean Original and European titles. The update can be found at the top of the [Alternative Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Title) page.
+
 **2023-07-25**
 * We updated the name and wording of the Rumored/Unreleased page to [Rumored/Unannounced](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-%26-Unannounced/) and added a note specifying that developers adding their own upcoming game should not use the rumored status to alleviate confusion.
 * We updated the formatting of our guidelines on the [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status) page to be easier to read.
