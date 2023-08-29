@@ -20,7 +20,6 @@ A video game series is a collection of titles that share a common theme and freq
 * [Batman: Arkham City](https://www.igdb.com/games/batman-arkham-city)
 * [Batman: Arkham Origins](https://www.igdb.com/games/batman-arkham-origins)
 * [Batman: Arkham Knight](https://www.igdb.com/games/batman-arkham-knight)
-* [Suicide Squad: Kill the Justice League](https://www.igdb.com/games/suicide-squad-kill-the-justice-league)
 
 **Please avoid using series to connect other types such as main game and DLCs, versions, and so on. That is not the proper way to use series on IGDB.**
 
