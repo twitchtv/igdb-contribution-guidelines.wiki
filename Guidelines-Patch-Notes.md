@@ -4,7 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
-**2023-09-15**
+**2023-08-29**
+* Updated the [Screenshots](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Screenshots) to reflect the current limit of 20 screenshots per game page.
+
+**2023-08-15**
 * We revised our alternative title guidelines, adding additional information around Japanese/Korean Original and European titles. The update can be found at the top of the [Alternative Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Title) page.
 
 **2023-07-25**
