@@ -1,6 +1,6 @@
 Screenshots can be acquired manually during gameplay or found on the official game page. Sometimes the company or publisher can have a page about the game on their website as well. 
 
-_The current limit is 12 pictures._
+_The current limit is 20 pictures._
 
 * Make sure that the screenshots are of high quality.
 * There should be no 3rd party watermarks on the images.
