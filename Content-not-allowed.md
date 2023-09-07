@@ -63,6 +63,8 @@ Games with little to no gameplay elements will be validated on a case by case ba
 
 * Physical Pinball Machines
 
+* **Desktop Pets/Girls/Items**: We do not accept characters/pets/girls/items for your desktop that just appear as an animation in the background when you use your computer/play games. However, it may be accepted if the application features gameplay and allows you to engage with it like a game. When submitting a contribution that falls under this category, please include gameplay footage or verification of the gameplay aspects. 
+
 * Private Servers
 
 * **Streamer Categories**: Despite being part of Twitch, we do not allow specific streamer categories on IGDB. This also includes non-gaming categories. It is up to Twitch as a platform to manually add unique categories, and the best way to request a category is through their [UserVoice](https://twitch.uservoice.com/).
