@@ -1,5 +1,8 @@
 We allow adult games on IGDB as long as they abide by the following guidelines.
 
+**Please note:**
+_We are aware that there are several games on IGDB that go against our own guidelines. We're currently working on a solution that will permit all games in the near future. Until that solution has been implemented, we are placing a freeze on adult games with specific themes. This means that we will maintain our current collection (they won't be deleted), but we won't accept new games that violate our policies. We will let you know when things have been updated._
+
 ## **Restricted Types of Adult Games**
 
 _**If a game contains any of the following, it will be rejected on IGDB:**_
