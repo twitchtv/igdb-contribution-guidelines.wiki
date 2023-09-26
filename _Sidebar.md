@@ -36,7 +36,7 @@
     * [Themes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Themes)
     * [Genres](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Genres)
     * [Keywords](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Keywords)
-    * [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series-&-Franchise)
+    * [Series, Spin-off, & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series,-Spin%E2%80%90off,-&-Franchise)
     * [Player Perspectives](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Player-Perspectives)
     * [Game Modes](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Modes)
 * **[Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date)**
