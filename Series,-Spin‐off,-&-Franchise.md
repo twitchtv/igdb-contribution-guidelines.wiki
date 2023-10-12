@@ -74,7 +74,7 @@ _**Please keep in mind that just because a game has merchandise doesn't mean it'
 
 ***
 
-**Fangames/Unofficial and unlicensed games should not be tagged with an official game series &/or franchise.**
+**Fangames/Unofficial and unlicensed games should not be tagged with an official game series and/or franchise.**
 
 ***
 ### What is the difference between Series and Franchise?
