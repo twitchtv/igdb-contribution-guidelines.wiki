@@ -21,7 +21,13 @@ A video game series is a collection of titles that share a common theme and freq
 * [Batman: Arkham Origins](https://www.igdb.com/games/batman-arkham-origins)
 * [Batman: Arkham Knight](https://www.igdb.com/games/batman-arkham-knight)
 
-**Please avoid using series to connect other types such as main game and DLCs, versions, and so on. That is not the proper way to use series on IGDB.**
+**Please avoid using series to connect the following:**
+* Rumoured games
+* Mods, Fangames and Forks
+* Packs
+* Editions
+* Bundles
+* Ports should be added to series on a case-by-case basis. A good way is to look at the license. If the license is still there, it can be added as part of the series.
 
 _Furthermore, if you are a developer with only one game released, do not add a series to your game. Even if multiple games within the same main story are planned, please release the second game first before adding a series._
 
