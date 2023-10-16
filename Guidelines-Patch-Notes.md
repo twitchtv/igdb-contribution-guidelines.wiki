@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
+**2023-10-16**
+* We updated our [[Series, Spin-off, & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series,-Spin%E2%80%90off,-&-Franchise)] page to make it clear which game types should not be added to series on IGDB.
+
 **2023-09-26**
 * Updated the [Series & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series,-Spin%E2%80%90off,-&-Franchise) page with guidelines around the new features for being able to track multiple series on a game, as well as being able to track spin-offs.
 
