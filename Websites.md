@@ -1,44 +1,60 @@
-Websites are links to the game's **official sources**. The sites are typically created by the developer/studio or publisher, or they exist on well-known fan sites/in-depth Wikias. 
+## General guidelines when adding websites
+* Websites are links to the game's official sources. These sites are typically created by the developer/publisher or community.
+* English links should always be prioritized.  If there are no English sources, the original language is acceptable.
 
-_Please consider the following while adding links:_
-
-* Always use English links first. If there are no English sources, the original region is acceptable.
-* Store links should always lead to the correct game type (such as the game editions for our edition pages).
-* The Twitch link could either lead to a company/studio account or directly to the game category.
-* For smaller titles (games on Gamejolt, Itchio and sometimes also Steam), it is acceptable to use the studios social media account if they do not have dedicated accounts for the game. For solo devs, private accounts are also okay provided that they are public.
-
-**Links not supported:**
-* Patreon
-* Only fans
-* Kickstarter 
-* Links to sites where you can download romhacks
-* Store links as official sites 
-* Store links going to the incorrect game type
-* Broken/unlisted game pages
-* Password protected pages
 
 ***
 
-Currently IGDB supports the following external websites:
 
-### Store links
-* Steam
-* GOG
-* Epic Store
-* Google Play
-* App Store (iPhone)
-* App Store (iPad)
-* Itch
+## Supported store links and guidelines
 
-### Social Links
+* All store links should be public and not require a password to access.
+* All store links should go to the specific game type.  For example, https://www.igdb.com/games/sid-meiers-civilization-vi-platinum-edition  should have the EGS store link https://store.epicgames.com/en-US/p/sid-meiers-civilization-vi--platinum-edition and not https://store.epicgames.com/en-US/p/sid-meiers-civilization-vi .
+* All store links should be live and listed pages at the time of adding to a game.
+
+### Supported Store Links
+
+ * Steam
+ * GOG
+ * Epic Store
+ * Google Play
+ * App Store (iPhone)
+ * App Store (iPad)
+ * Itch.io
+
+
+***
+
+
+## Supported social links and guidelines
+
+* For smaller titles that may not have dedicated game social links, it’s acceptable to use the studios social links.  The same is true for solo dev projects where it is acceptable to link to the specific developers social links if a dedicated social media presence isn’t available for the game.
+
+### Supported Social Links
 
 * Official Website
+  * This should not link to a store page.
+  * A privately owned page is always preferred however if one doesn’t exist we will accept a Tumblr, ModDB or Github link.
 * Twitch
+  * Twitch category pages should always be prioritized over studio account pages.  For example, https://www.twitch.tv/directory/category/halo-infinite should be added instead of  https://www.twitch.tv/halo . 
 * YouTube
+  * The YouTube link should always be to a channel page instead of a specific video.
 * Facebook
-* Twitter 
+* Twitter (X)
 * Instagram
 * Discord
 * Subreddit
-* Wikia (now called Fandom)
+* Community Wiki
+  * Official developer/publisher supported wikis should always be prioritized, followed by third party community led independent wikis and lastly any other wiki.  For example, we would prefer https://hollowknight.wiki/w/Hollow_Knight_Wiki over https://hollowknight.fandom.com/wiki/Hollow_Knight_Wiki . 
 * Wikipedia
+
+
+***
+
+
+## Websites not supported
+* Patreon
+* Fansly
+* OnlyFans
+* Kickstarter
+* Direct links to download the game (mega, dropbox, google drive, etc)
