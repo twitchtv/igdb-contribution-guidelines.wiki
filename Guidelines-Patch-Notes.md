@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2023]
 
+**2023-11-16**
+* We updated our [[Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites)] page to make it clear what we are looking for in each field specifically around "community wiki", "twitch" and "youtube".
+
 **2023-10-16**
 * We updated our [[Series, Spin-off, & Franchise](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Series,-Spin%E2%80%90off,-&-Franchise)] page to make it clear which game types should not be added to series on IGDB.
 
