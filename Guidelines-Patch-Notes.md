@@ -6,7 +6,7 @@ This page contains information about updated and improved contribution guideline
 
 **2023-12-15**
 
-We updated our [[Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description)] page to make it clear that we do not allow for any call to action in the field.
+* We updated our [[Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description)] page to make it clear that we do not allow for any call to action in the field.
 
 **2023-11-16**
 * We updated our [[Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites)] page to make it clear what we are looking for in each field specifically around "community wiki", "twitch" and "youtube".
