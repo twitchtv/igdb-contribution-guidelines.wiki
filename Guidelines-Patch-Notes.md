@@ -2,6 +2,12 @@ This page contains information about updated and improved contribution guideline
 
 ***
 
+## [2024]
+
+**2024-01-08**
+
+* We updated our [[Edition](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Edition)] page to remove "Definitive Edition" in our examples, as several games with "Definitive Edition" in the title do not fit as proper editions in IGDB.
+
 ## [2023]
 
 **2023-12-15**
