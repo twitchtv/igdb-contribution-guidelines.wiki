@@ -15,7 +15,6 @@ On IGDB, a game is often identified and marked as a specific type. A title can b
 * Collector's Edition
 * The Starlight Box 
 * The Cosmic Collection
-* The Definitive Edition 
 
 **For other types (such as DLC, Remaster, Remake etc), please use our game type selection.**
 
