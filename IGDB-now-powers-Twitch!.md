@@ -2,7 +2,7 @@
 IGDB is powering Twitch with data, making it easier to find more accurate categories to watch and stream.
 
 **What data from IGDB is Twitch ingesting?**  
-Currently the only metadata that is ingested by Twitch is the game title, cover (also known as boxart) and categorization data. 
+Currently the only metadata that is ingested by Twitch is the game title, cover (also known as boxart), description and categorization data. 
 
 **I added my cover on IGDB. Will it show up on Twitch?**  
 Twitch covers are now supported by IGDB!
