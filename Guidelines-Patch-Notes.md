@@ -4,6 +4,12 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-01-18**
+
+* We updated the following pages with our new SLA: [[How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works)], [[FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)], [[IGDBのローカライズガイドライン
+](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/IGDB%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%A9%E3%82%A4%E3%82%BA%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3)], [[Add a user review
+](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Add-a-user-review)].
+
 **2024-01-08**
 
 * We updated our [[Edition](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Edition)] page to remove "Definitive Edition" in our examples, as several games with "Definitive Edition" in the title do not fit as proper editions in IGDB.
