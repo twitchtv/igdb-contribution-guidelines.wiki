@@ -7,12 +7,12 @@
 Your contribution will be pending until it's been reviewed by an admin.
 
 ### How long does it take for my contribution to get accepted?
-Your contribution will be reviewed within 24hrs (it usually only takes a couple of hours, if not less). You will get a notification on IGDB when your contribution has been validated.
+Your contribution will be reviewed within 48hrs (it usually only takes a couple of hours, if not less). You will get a notification on IGDB when your contribution has been validated.
 
 ### How long does it take for Localized contributions for be validated?
-The SLA for localized data is currently 48 hours. This may be extended based on staff availability. You will get a notification on IGDB when your contribution has been validated.
+The SLA for localized data is currently 72 hours. This may be extended based on staff availability. You will get a notification on IGDB when your contribution has been validated.
 
-ℹ️ We usually do not review any contributions during the weekends and holidays. If you contribute anything during that time, please take into consideration that it may take longer than 72 hours to have your entry validated.
+ℹ️ We usually do not review any contributions during the weekends and holidays. If you contribute anything during that time, please take into consideration that it may take longer to have your entry validated.
 
 ### What happens if my contribution gets rejected?
 You will get a notification on IGDB saying that it's been 'discarded'. We usually will give a reason via our comment system when discarding as well. 
