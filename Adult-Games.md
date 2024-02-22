@@ -27,11 +27,12 @@ Screenshots will not be allowed if they contain nudity or sexual acts. Even if t
 ### Videos
 All videos, including teasers, trailers, and gameplay need to be free of nudity and sexual acts to be accepted.
 
+### Themes
+Adult games with pornographic content _**should always**_ be tagged with the "Erotic" theme.
+
+**Note:** Sometimes it's hard to know if a game deserves the 'erotic' theme or not. If a game has nudity or sexual content and the intent of the game is arousal, the 'erotic' theme should be added. Video Games that might have a sexual scene or two for the sake of the story doesn't need the tag, but it would still be good to add 'sexual content' or 'nudity' as a keyword when relevant.
+
 ### Keywords
-Adult games with pornographic content _**should always**_ be tagged with the "Erotic" theme. Keywords such as “adult”, "nudity" and "sexual content" should also be added when relevant. Other sexually loaded keywords will not be accepted.
+Any sexually loaded keywords will not be accepted.
 
 If you add a SFW version of an adult game, you should add the keyword “nsfw version exist”. Keywords like “nsfw_dlc” or “nsfw_patch” can also be added (if applicable).
-
-**Note:** Sometimes it's hard to know if a game deserves the 'erotic' tag or not. If a game has nudity or sexual content and the intent of the game is arousal, the 'erotic' tag should be added. Video Games that might have a sexual scene or two for the sake of the story doesn't need the tag, but it would still be good to add 'sexual content' as a keyword.
-
-Adult games will be researched and moderated by the IGDB team. If we find games in the database that are against our guidelines, they will be edited or removed. If you find a game that you think shouldn't be included in the database, please contact us right away.
