@@ -4,6 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-02-22**
+
+* We updated our [[Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games)] page to remove the need around keywords for games already having the "Erotic" theme and made some additional small changes to avoid any confusion.
+
 **2024-01-18**
 
 * We updated the following pages with our new SLA: [[How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works)], [[FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ)], [[IGDBのローカライズガイドライン
