@@ -23,9 +23,9 @@ The game is currently unavailable to play. A date the game went offline is possi
 ### Canceled:
 The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of **[Starcraft Ghost](https://www.igdb.com/games/starcraft-ghost)** never saw a full release. All canceled games added to IGDB must have the following data points: Title, Description, some kind of media, and a reliable source of information about the game. This is to prove that the title once existed.
 
-For games that released on some platforms but were cancelled for others, if the game would have been essentially the same on the cancelled platforms, you can add those platforms to the same game page. For example, [[Frogger 2: Swampy's Revenge](https://www.igdb.com/games/frogger-2-swampys-revenge)] released for PC, Dreamcast, and PlayStation, but was cancelled for N64.
+For games that released on some platforms but were cancelled for others, if the game would have been essentially the same on the cancelled platforms, you can add those platforms to the same game page. For example, [Frogger 2: Swampy's Revenge](https://www.igdb.com/games/frogger-2-swampys-revenge) released for PC, Dreamcast, and PlayStation, but was cancelled for N64.
 
-Games that were cancelled on older platforms and significantly changed before releasing on newer platforms should be submitted as their own page. For example, [[Rayman](https://www.igdb.com/games/rayman--2)] was originally in development for the Super Nintendo, [[but ultimately released on PlayStation](https://www.igdb.com/games/rayman--4)].
+Games that were cancelled on older platforms and significantly changed before releasing on newer platforms should be submitted as their own page. For example, [Rayman](https://www.igdb.com/games/rayman--2) was originally in development for the Super Nintendo, [but ultimately released on PlayStation](https://www.igdb.com/games/rayman--4).
 
 The following will not be accepted on IGDB:
 * Tech demos that released as full games with a different name and theming
