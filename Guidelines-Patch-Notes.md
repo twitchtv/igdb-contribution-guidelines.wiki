@@ -8,6 +8,8 @@ This page contains information about updated and improved contribution guideline
 
 * We updated our [[Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)] page to allow for simulators requiring specialized expensive equipment as long as they have significant gameplay.
 
+* We updated our [[Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)] page to disallow submitting portraits of developers as game covers.
+
 **2024-02-22**
 
 * We updated our [[Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games)] page to remove the need around keywords for games already having the "Erotic" theme and made some additional small changes to avoid any confusion.
