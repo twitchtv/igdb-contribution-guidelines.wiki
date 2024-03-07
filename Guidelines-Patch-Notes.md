@@ -10,6 +10,8 @@ This page contains information about updated and improved contribution guideline
 
 * We updated our [[Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)] page to disallow submitting portraits of developers as game covers.
 
+* We updated our [[Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status#canceled)] page to clarify requirements around Cancelled games.
+
 **2024-02-22**
 
 * We updated our [[Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games)] page to remove the need around keywords for games already having the "Erotic" theme and made some additional small changes to avoid any confusion.
