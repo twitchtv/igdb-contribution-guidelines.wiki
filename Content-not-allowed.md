@@ -18,7 +18,7 @@ If your game is reliant on crowdfunding, please wait until the campaign is compl
 
 * **Simulators that requires specific equipment**
 
-We allow games with peripherals if they are connected to a well-known platform, such as the [Ring Fit Adventure](https://www.igdb.com/games/ring-fit-adventure). Other simulator games that call for specialized, pricey equipment and are used primarily for skill development are not yet allowed on IGDB at this time.
+We allow games with peripherals if they are connected to a well-known platform, such as the [Ring Fit Adventure](https://www.igdb.com/games/ring-fit-adventure). Simulator games that require specialized expensive equipment must showcase significant gameplay to be accepted into IGDB.
 
 * **Create & Play**
 
