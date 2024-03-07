@@ -29,7 +29,8 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - No advertisements or calls-to-action
 - Covers cannot make use of fanart
 - A cover should only be removed if it's invalid. **Contributions that remove a cover without providing a replacement will be discarded.**
-- Adding a DLC/Expansion or Season cover to a main game. Since those game types have their own page on IGDB, the cover for the main/base game should be different. 
+- Adding a DLC/Expansion or Season cover to a main game. Since those game types have their own page on IGDB, the cover for the main/base game should be different.
+- Portraits of developers
 
 ### Arcade Covers
 Arcade games can be difficult to find proper cover art. IGDB pages tracking arcade games fall under two scenarios:
