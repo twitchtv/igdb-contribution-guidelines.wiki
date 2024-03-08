@@ -31,7 +31,7 @@ The following will not be accepted on IGDB:
 * Tech demos that released as full games with a different name and theming
 * Failed pitches
 * Unannounced/unstarted sequels to games with cliffhanger endings
-* Cancelled fangames
+* Cancelled fangames that did not get significantly far into development
 * Games mentioned as a theoretical possibility in interviews with developers
 * Games that changed title and direction as a natural part of development
 
