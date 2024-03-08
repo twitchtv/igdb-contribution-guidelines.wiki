@@ -1,4 +1,4 @@
-Here you can assign a status to a game, e.g. if it has been canceled or if an MMO game is no longer available. You can consult the game’s official website to verify a game’s status.
+Here you can assign a status to a game, e.g. if it has been cancelled or if an MMO game is no longer available. You can consult the game’s official website to verify a game’s status.
 
 ### Empty:
 Default option. If no other status fits the game, leave this blank. A released game should always have this field empty.
@@ -20,8 +20,8 @@ The game is in its early stages of development and incomplete in its features, b
 The game is currently unavailable to play. A date the game went offline is possible to add. For example, servers for the MMO **[WildStar](https://www.igdb.com/games/wildstar)** shut down in 2018 and is therefore no longer playable.
 
 ***
-### Canceled:
-The game’s development has been canceled during its production and will not be shipped as a complete product. For example, the development of **[Starcraft Ghost](https://www.igdb.com/games/starcraft-ghost)** never saw a full release. All canceled games added to IGDB must have the following data points: Title, Description, some kind of media, and a reliable source of information about the game. This is to prove that the title once existed.
+### Cancelled:
+The game’s development has been cancelled during its production and will not be shipped as a complete product. For example, the development of **[Starcraft Ghost](https://www.igdb.com/games/starcraft-ghost)** never saw a full release. All cancelled games added to IGDB must have the following data points: Title, Description, some kind of media, and a reliable source of information about the game. This is to prove that the title once existed.
 
 For games that released on some platforms but were cancelled for others, if the game would have been essentially the same on the cancelled platforms, you can add those platforms to the same game page. For example, [Frogger 2: Swampy's Revenge](https://www.igdb.com/games/frogger-2-swampys-revenge) released for PC, Dreamcast, and PlayStation, but was cancelled for N64.
 
@@ -35,7 +35,7 @@ The following will not be accepted on IGDB:
 * Games mentioned as a theoretical possibility in interviews with developers
 * Games that changed title and direction as a natural part of development
 
-Note: We would still consider a game ‘canceled’ if the development reached for example a beta status but never got any form of release available for download (such as a demo). For games that got some kind of release in the past, but are no longer available, then a “delisted” or “offline” status might be more appropriate. If you're unsure, you can always reach out to us in [**Discord**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki#:~:text=Please%20join%20our-,Discord,-if%20you%20have) for a discussion. 
+Note: We would still consider a game ‘cancelled’ if the development reached for example a beta status but never got any form of release available for download (such as a demo). For games that got some kind of release in the past, but are no longer available, then a “delisted” or “offline” status might be more appropriate. If you're unsure, you can always reach out to us in [**Discord**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki#:~:text=Please%20join%20our-,Discord,-if%20you%20have) for a discussion. 
 
 ***
 ### [Rumored](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-%26-Unannounced/):
