@@ -4,7 +4,7 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
-**2024-03-07**
+**2024-04-01**
 
 * We updated our [[Release Date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date#status)] page to remove outdated guidelines, as well as to discourage users from removing older release dates when a game's status changes.
 
