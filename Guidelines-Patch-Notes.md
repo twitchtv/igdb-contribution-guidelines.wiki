@@ -6,6 +6,10 @@ This page contains information about updated and improved contribution guideline
 
 **2024-03-07**
 
+* We updated our [[Release Date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date#status)] page to remove outdated guidelines, as well as to discourage users from removing older release dates when a game's status changes.
+
+**2024-03-07**
+
 * We updated our [[Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed)] page to allow for simulators requiring specialized expensive equipment as long as they have significant gameplay.
 
 * We updated our [[Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)] page to disallow submitting portraits of developers as game covers.
