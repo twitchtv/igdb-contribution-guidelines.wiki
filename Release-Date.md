@@ -47,11 +47,9 @@ _**Note:**_ Leaving the release date field blank will default to TBA (To Be Anno
 Please be aware that our general tab’s status field differs from the status by release dates.
 The the status in general shows information around the present state of the game (**example:** Game A is currently in Early Access, previously released as an open beta). This section can also show information on games that have been canceled across all platforms. For status by release dates, the status is specifically around a date for a platform and not for the entire game.
 
+Additionally, we can track multiple dates with different statuses on any particular platform, so please do not remove existing dates when a game changes status. As an example, when an early access game gets a full release, we want to track both the early access release date and full release date.
+
 ---
-
-**Early Access vs. Full Release**
-
-We can currently only add one type of release date, making it difficult to distinguish between their status (Early Access, Beta, Full Launch etc). Even though a full release has been announced, we will save the earliest release date until a fix has been implemented. That’s because it's very easy to find the current release date online, but once an Early Access or Beta release exits its respective status, the information becomes very hard to find. 
 
 
 ## Region
