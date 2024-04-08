@@ -54,6 +54,8 @@ Games with little to no gameplay elements will be validated on a case by case ba
 * Social Platforms/hubs & Virtual Communities
 * Learning software/apps
 
+Some non-game software for older systems will be accepted for historical purposes. You can read more about this over [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Non%E2%80%90Game-Software).
+
 ***
 ### Other
 
