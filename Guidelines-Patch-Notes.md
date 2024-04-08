@@ -4,6 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-04-08**
+
+* We add a new page for guidelines around [Non-Game Software](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Non%E2%80%90Game-Software) that we accept, as well as our [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed) page to mention this guidelines in the [Games without gameplay](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#games-without-gameplay) section.
+
 **2024-04-01**
 
 * We updated our [[Release Date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date#status)] page to remove outdated guidelines, as well as to discourage users from removing older release dates when a game's status changes.
