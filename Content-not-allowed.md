@@ -57,6 +57,16 @@ Games with little to no gameplay elements will be validated on a case by case ba
 Some non-game software for older systems will be accepted for historical purposes. You can read more about this over [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Non%E2%80%90Game-Software).
 
 ***
+
+### Games inside other games
+
+IGDB recognizes that sometimes games have other games inside them. These typically fall into three scenarios:
+* **Bonus games** - These are usually older games included as a bonus and not the core selling point of the main game. Examples include NES games found in [Animal Crossing](https://www.igdb.com/games/animal-crossing) and arcade games found in the [Yakuza: Like a Dragon](https://www.igdb.com/collections/yakuza-like-a-dragon) series. We do not track these connections at this time.
+* **Minigames** - Small activities within games, sometimes appearing as a “full video game” within the world of the main game. Examples include Twinbee Returns in [Tokimeki Memorial](https://www.igdb.com/games/tokimeki-memorial-forever-with-you), and Journey of the Prairie King in [Stardew Valley](https://www.igdb.com/games/stardew-valley). We do not track these on IGDB, as we would consider them to be part of their parent game.
+* **User-generated games** - Games created by users made in main games like [Roblox](https://www.igdb.com/games/roblox), [Dreams](https://www.igdb.com/games/dreams), and [Fortnite](https://www.igdb.com/games/fortnite). In general, we do not track these, as we would consider them covered by the associated main game.
+* * We have made exceptions for [LEGO Fortnite](https://www.igdb.com/games/lego-fortnite--4), [Rocket Racing](https://www.igdb.com/games/rocket-racing), and [Fortnite Festival](https://www.igdb.com/games/fortnite-festival), as each of these are first-party creations and have full store pages on console storefronts.
+
+***
 ### Other
 
 * **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games or games from similar tools like [FlowLab](https://flowlab.io/), etc.
