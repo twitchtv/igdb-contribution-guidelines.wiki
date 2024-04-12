@@ -4,9 +4,13 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-04-12**
+
+* We added a new section under [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#games-inside-other-games) regarding games inside of other games.
+
 **2024-04-08**
 
-* We add a new page for guidelines around [Non-Game Software](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Non%E2%80%90Game-Software) that we accept, as well as our [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed) page to mention this guidelines in the [Games without gameplay](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#games-without-gameplay) section.
+* We added a new page for guidelines around [Non-Game Software](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Non%E2%80%90Game-Software) that we accept, as well as our [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed) page to mention this guidelines in the [Games without gameplay](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#games-without-gameplay) section.
 
 **2024-04-01**
 
