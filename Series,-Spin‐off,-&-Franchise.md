@@ -56,7 +56,7 @@ A Spin-off is a game that moves away from the established norms of a series, usu
 * [Mega Man X](https://www.igdb.com/games/mega-man-x) is a spin-off of Mega Man. As it got several sequels, it is also part of the Mega Man X series.
 * [Clash Royale](https://www.igdb.com/games/clash-royale) is a spin-off of Clash of Clans. While Clash of Clans did not have a sequel, we can only set games as spin-offs of series, so in this instance, Clash of Clans is a series with one game (this is the only exception where we allow a series to be associated with one game).
 
-Of note for spin-off games that spawn their own series, we would **only** consider the first game to be a spin-off. For example, Super Mario Kart would be listed as part of the Mario Kart series and as a spin-off of Super Mario Bros., while Mario Kart 64 onward would simply be listed as part of the Mario Kart series, and not as spin-offs.
+Of note for spin-off games that spawn their own series, we would **only** consider the first game to be a spin-off. For example, Super Mario Kart would be listed as part of the Mario Kart series and as a spin-off of Super Mario Bros., while Mario Kart 64 onward would simply be listed as part of the Mario Kart series, and not as spin-offs. We would also not consider unique demos / prologues to be spin-offs, and would only track that on the main game release.
 
 ***
 ### Franchise
