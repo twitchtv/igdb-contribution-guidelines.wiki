@@ -4,6 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-05-28**
+
+* We updated our [Frequently Asked Questions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ) regarding our SLA and shifting to a priority system.
+
 **2024-04-12**
 
 * We added a new section under [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#games-inside-other-games) regarding games inside of other games.
