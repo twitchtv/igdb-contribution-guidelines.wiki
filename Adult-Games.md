@@ -36,3 +36,6 @@ Adult games with pornographic content _**should always**_ be tagged with the "Er
 Any sexually loaded keywords will not be accepted.
 
 If you add a SFW version of an adult game, you should add the keyword “nsfw version exist”. Keywords like “nsfw_dlc” or “nsfw_patch” can also be added (if applicable).
+
+### Non-erotic games with nudity
+Some games contain nudity but would not be considered erotic. If nudity is present in marketing materials for these games, such as the official cover, screenshots, and videos, we will accept them on a case-by-case basis. Some examples of games like this are [Genital Jousting](https://www.igdb.com/games/genital-jousting) and [Oshiri Tantei: Pupu Mirai no Meitantei Toujou!](https://www.igdb.com/games/oshiri-tantei-pupu-mirai-no-meitantei-toujou).
