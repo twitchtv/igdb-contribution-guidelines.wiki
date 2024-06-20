@@ -4,6 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-06-20**
+
+* We updated our [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#non-erotic-games-with-nudity) page to add a section covering non-erotic games with nudity.
+
 **2024-05-28**
 
 * We updated our [Frequently Asked Questions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ) regarding our SLA and shifting to a priority system.
