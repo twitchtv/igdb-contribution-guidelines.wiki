@@ -150,7 +150,6 @@ _*Please note that not all VR games are ports._
 
 * [Call of Duty 4: Modern Warfare](https://www.igdb.com/games/call-of-duty-4-modern-warfare) was released day 1 on [Wii](https://www.igdb.com/games/call-of-duty-modern-warfare-reflex-edition--1), [Nintendo DS](https://www.igdb.com/games/call-of-duty-4-modern-warfare-nintendo-ds), and [Mobile Phones](https://www.igdb.com/games/call-of-duty-4-modern-warfare-mobile).	
 * [Harry Potter and the Sorcerer's Stone](https://www.igdb.com/games/harry-potter-and-the-sorcerer-s-stone) for PlayStation also had releases on [Game Boy Advance](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--1), [Game Boy Color](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone), and [PC/Mac](https://www.igdb.com/games/harry-potter-and-the-sorcerers-stone--2), all separate versions.
-* [Genma Onimusha](https://www.igdb.com/games/genma-onimusha) was a later port from PS2 to Xbox.
 * [DOOM on Switch](https://www.igdb.com/games/doom--1) was released later with new controls and modes.
 * [Stellaris: Console Edition](https://www.igdb.com/games/stellaris-console-edition) was released on consoles with a reworked interface to support controllers instead of using keyboard and mouse.
 * [New Play Control! Pikmin](https://www.igdb.com/games/new-play-control-pikmin) released on the Wii with the controls changed significantly to use the pointer and motion controls.
