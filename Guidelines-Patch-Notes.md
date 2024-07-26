@@ -4,6 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-07-26**
+
+* Added [Event](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Events) guidelines to provide a better understand of what events we support.
+
 **2024-06-20**
 
 * We updated our [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#non-erotic-games-with-nudity) page to add a section covering non-erotic games with nudity.
