@@ -60,4 +60,4 @@
     * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Websites)
 * **Other**
     * [Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Add-a-user-review)
-    * [Events] (https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Events)
+    * [Events](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Events)
