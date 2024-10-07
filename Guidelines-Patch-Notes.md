@@ -4,6 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-10-07**
+
+* Updated [Blockchain](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/NFT,-Crypto-&-Blockchain) guidelines to note that we require a whitepaper.
+
 **2024-07-26**
 
 * Added [Event](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Events) guidelines to provide a better understand of what events we support.
