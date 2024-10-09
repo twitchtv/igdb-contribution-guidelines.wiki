@@ -85,6 +85,8 @@ IGDB recognizes that sometimes games have other games inside them. These typical
 
 * **Owning a page**: You can't currently own your game's IGDB page. This also includes titles. Please don't just upload your game to claim a page if you haven't even begun developing it yet.
 
+* **Bad faith use of intellectual property**: Submissions must not contain content that primarily relies on the use of well-known intellectual property (such as game franchises, characters, or brands) for recognition, without providing substantive gameplay or content related to the referenced IP.
+
 ***
 
 If you spot content that does not follow our guidelines for being on the site, you can either make an edit to remove them or get in touch to let us know! 
