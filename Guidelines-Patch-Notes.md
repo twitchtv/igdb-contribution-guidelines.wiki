@@ -7,6 +7,7 @@ This page contains information about updated and improved contribution guideline
 **2024-10-09**
 
 * Updated [Release Date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date) guidelines to add "Advanced Access" release date status.
+* Updated [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#other) guidelines to add guidelines around bad faith use of existing intellectual property.
 
 **2024-10-07**
 
