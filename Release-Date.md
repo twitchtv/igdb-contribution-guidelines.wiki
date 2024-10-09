@@ -36,6 +36,13 @@ Prior to its full release, a game often has more than one status during the deve
 
 **Early Access:** This date reflects when the game was publicly released. Usually a game in Early Access is incomplete in its features but playable. This stage can run in parallel with the Alpha and Beta stages.
 
+**Advanced Access:**  This date reflects the availability of the game to players that have pre-ordered or purchased a specific edition.  This date should be added to the parent game of editions.  The edition itself should have a full release date matching the advanced access date.  
+
+For example, Starfield had an advanced access release if you preordered the premium edition.  In this case Starfield would have an advanced access release of Sept. 1, 2024 and a full release of Sept. 6, 2024.  The premium edition would have a full release date of Sept. 1, 2024.
+
+⚠️ Advanced Access is not the same as Early Access.  Please make sure when you are adding an Advanced Access release that it follows along with our guidelines.
+
+
 **Full Release:** This date reflects when the game was fully released in completion. This is typically the date that most stores and official websites will list as release date.
 
 **Offline:** This is the date the game’s servers were shut down and the game became unavailable to play.
