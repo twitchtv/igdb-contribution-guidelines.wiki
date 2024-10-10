@@ -71,8 +71,6 @@ IGDB recognizes that sometimes games have other games inside them. These typical
 
 * **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games or games from similar tools like [FlowLab](https://flowlab.io/), etc.
 
-* Achievement games with little to no gameplay in which the only goal is to farm for achievements.
-
 * Physical Pinball Machines
 
 * **Desktop Pets/Girls/Items**: We do not accept characters/pets/girls/items for your desktop that just appear as an animation in the background when you use your computer/play games. However, it may be accepted if the application features gameplay and allows you to engage with it like a game. When submitting a contribution that falls under this category, please include gameplay footage or verification of the gameplay aspects. 
