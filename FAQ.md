@@ -7,10 +7,12 @@
 Your contribution will be pending until it's been reviewed by an admin.
 
 ### How long does it take for my contribution to get accepted?
-Your contribution will be reviewed based on an internal priority system.  The current system is looking at FIFO (First In, First Out).  You will get a notification on IGDB when your contribution has been validated.
-
-### How long does it take for Localized contributions for be validated?
-Your contribution will be reviewed based on an internal priority system.  The current system is looking at FIFO (First In, First Out). This may be extended based on staff availability. You will get a notification on IGDB when your contribution has been validated.
+Your contribution will be reviewed based on an internal priority system. You will get a notification on IGDB when your contribution has been validated. Priority is based on:
+* Who contributed to the change group (Admins/Keepers)
+* Association with an Event page within a 30 day window
+* Association with a release date within a 30 day window.  This is something that anyone can add that will directly influence the priority score.
+* Votes on your change group.  This is something that anyone can do to directly influence the priority score.
+* Verification.  This is reserved for publishers and developers who have had their account verified.  The priority score will only be influenced by the games that your company is associated with.
 
 ℹ️ We usually do not review any contributions during the weekends and holidays. If you contribute anything during that time, please take into consideration that it may take longer to have your entry validated.
 
