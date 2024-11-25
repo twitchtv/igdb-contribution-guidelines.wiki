@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2024]
 
+**2024-11-25**
+* Updated the [How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works) page to reflect the change in wait time for validation of contributions.
+
 **2024-11-22**
 * Updated the "How long does it take for my contribution to get accepted?" section in the [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ) to reflect our new priority system.
 
