@@ -11,5 +11,3 @@ In order to get your review approved as fast as possible, you can take a look at
 * Refrain from using excessive profanity in your review.
 * Reviews are allowed on erotic games but refrain from going into details about sexual acts.
 * Please be mindful of spoilers!
-
-_If it's been over 48 hours and you still can't see your review, feel free to contact us via email or on our Discord._
