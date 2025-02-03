@@ -132,6 +132,7 @@ On IGDB, we allow larger packs that improve or expand the gameplay. The pack sho
 * Digital goodies 
 * Upgrade packs
 * Unlocks
+* Cosmetics from in-game stores
 
 New types of packs will be taken into account on an individual basis. If you are unsure whether a specific pack falls under the 'accepted' category, please reach out to us in [Discord](https://discord.com/invite/igdb)!
 
