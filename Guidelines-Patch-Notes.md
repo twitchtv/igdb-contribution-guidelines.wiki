@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-03-19**
+* Updated the [Editions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Edition) page to be more concrete about what we do and do not track as editions.
+
 **2025-02-03**
 * Updated the [Types](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types) page to note that we don't accept packs of cosmetics from in-game stores.
 * Updated the [Release Dates](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date) page to add a new status called Digital Compatibility Release.
