@@ -15,6 +15,8 @@ Updated releases with improved visuals or expanded gameplay that would be tracke
 * [Baldur’s Gate II: Enhanced Edition](https://www.igdb.com/games/baldur-s-gate-ii-enhanced-edition)
 * [Dear Esther: Landmark Edition](https://www.igdb.com/games/dear-esther-landmark-edition)
 
+To be tracked on IGDB as an edition, the game must be the main product. For example, a graphics card that comes with a free copy of a game would not be considered an edition of that game.
+
 ## How to mark a game as an edition:
 
 1. On the **General** page, under '_Status_' you have a checkbox called "**This game is an edition**" (previously known as Version). 
