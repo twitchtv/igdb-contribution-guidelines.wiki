@@ -135,3 +135,12 @@ Resident Evil is famous worldwide for its name/franchise. But some bundles and e
 * [Biohazard Revival Collection](https://www.igdb.com/games/biohazard-revival-selection) 
 * [Biohazard: 5th Anniversary Special Package](https://www.igdb.com/games/biohazard-5th-anniversary-special-package)
 * [Biohazard Chronicles HD Selection](https://www.igdb.com/games/biohazard-chronicles-hd-selection)
+
+***
+### Titles containing multiple words but no spacing between them
+We allow for an uppercase letter in the middle of a title with no spaces when it's a mashing of words
+
+**Examples:**
+* [ConnecTrade](https://www.igdb.com/games/connectrade)
+* [AdVenture Capitalist](https://www.igdb.com/games/adventure-capitalist/)
+* [MultiVersus](https://www.igdb.com/games/multiversus/)
