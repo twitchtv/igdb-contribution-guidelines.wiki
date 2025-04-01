@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-04-01**
+* Updated the [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title#titles-containing-multiple-words-but-no-spacing-between-them) page to include guidelines on titles containing multiple words with no spacing between them.
+
 **2025-03-19**
 * Updated the [Editions](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Edition) page to be more concrete about what we do and do not track as editions.
 
