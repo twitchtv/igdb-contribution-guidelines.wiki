@@ -85,6 +85,8 @@ IGDB recognizes that sometimes games have other games inside them. These typical
 
 * **Bad faith use of intellectual property**: Submissions must not contain content that primarily relies on the use of well-known intellectual property (such as game franchises, characters, or brands) for recognition, without providing substantive gameplay or content related to the referenced IP.
 
+* **Unauthorized and monetized use of intellectual property**: Fangames, unofficial ports/remakes, etc. that use existing IP without permission and monetize by selling the game, using ads, or other forms of monetization will not be allowed on IGDB.
+
 ***
 
 If you spot content that does not follow our guidelines for being on the site, you can either make an edit to remove them or get in touch to let us know! 
