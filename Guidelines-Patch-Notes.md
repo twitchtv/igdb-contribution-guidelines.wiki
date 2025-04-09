@@ -5,7 +5,7 @@ This page contains information about updated and improved contribution guideline
 ## [2025]
 
 **2025-04-09**
-* Updated the [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed) page to include Unauthorized and monetized use of intellectual property.
+* Updated the [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed) page to add guidelines around unauthorized and monetized use of intellectual property.
 
 **2025-04-01**
 * Updated the [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title#titles-containing-multiple-words-but-no-spacing-between-them) page to include guidelines on titles containing multiple words with no spacing between them.
