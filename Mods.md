@@ -7,7 +7,6 @@ _Linking to big, reliable sources such as [Moddb](http://www.moddb.com) is OK._
 
 **Examples of mods that are allowed:**
 * **[ElDewrito](https://www.igdb.com/games/eldewrito)**
-* **[AM2R: Return of Samus](https://www.igdb.com/games/am2r-return-of-samus)**
 * **[Pokémon Gaia Version](https://www.igdb.com/games/pokemon-gaia-version)**
 * **[The Yoshi Garden](https://www.igdb.com/games/the-yoshi-garden)**
 * **[Mario & Luigi: Kola Kingdom Quest](https://www.igdb.com/games/mario-and-luigi-kola-kingdom-quest)**
