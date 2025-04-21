@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-04-21**
+* Removed outdated cover guidelines on the [Localization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization) page.
+
 **2025-04-09**
 * Updated the [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed) page to add guidelines around unauthorized and monetized use of intellectual property.
 
