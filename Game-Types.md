@@ -15,6 +15,14 @@ A compilation of several games into one.
 * [The Orange Box](https://www.igdb.com/games/the-orange-box) contains several titles from Valve.
 * [Rare Replay](https://www.igdb.com/games/rare-replay) compiles all the past games from Rare in one package.
 
+To be considered a bundle, the games inside should meet the following requirements:
+* The games included should be full games. A good indicator for this is that each game included has a title screen, credits, etc.
+> * Demos, such as those included with [Super Smash Bros. Brawl](https://www.igdb.com/games/super-smash-bros-brawl), are not full games.
+> * Minigames, such as those included in [Mario Party](https://www.igdb.com/games/mario-party), are not full games.
+* The games included should be a main focus of the product.
+> * [UFO 50](https://www.igdb.com/games/ufo-50) is sold as a collection of 50 games and is tracked as a bundle.
+> * [Animal Crossing](https://www.igdb.com/games/animal-crossing) has bonus NES games present, but these are not the main focus of the game and would not warrant tracking Animal Crossing as a bundle.
+
 **Please note that a bundle should be games only. A set that comes with a game, a soundtrack, a figure etc should be marked as an edition and not as a bundle.**
 
 Sometimes stores create their own un-official physical bundles by combining series or franchises, making unique bundles for sale events, and so on. These bundles will be validated on a case-by-case basis. Please keep this in mind when adding bundles to IGDB.
