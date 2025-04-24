@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-04-24**
+* Updated [Bundle](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#bundle) guidelines to be more specific.
+
 **2025-04-21**
 * Removed outdated cover guidelines on the [Localization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization) page.
 
