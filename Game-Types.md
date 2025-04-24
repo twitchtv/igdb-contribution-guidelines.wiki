@@ -17,7 +17,7 @@ A compilation of several games into one.
 
 To be considered a bundle, the games inside should meet the following requirements:
 * The games included should be full games. A good indicator for this is that each game included has a title screen, credits, etc.
-> * Demos, such as those included with [Super Smash Bros. Brawl](https://www.igdb.com/games/super-smash-bros-brawl), are not full games.
+* * Demos, such as those included with [Super Smash Bros. Brawl](https://www.igdb.com/games/super-smash-bros-brawl), are not full games.
 > * Minigames, such as those included in [Mario Party](https://www.igdb.com/games/mario-party), are not full games.
 * The games included should be a main focus of the product.
 > * [UFO 50](https://www.igdb.com/games/ufo-50) is sold as a collection of 50 games and is tracked as a bundle.
