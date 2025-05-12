@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-05-12**
+* Updated the [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover) guidelines to note our preference for digital covers over physical covers when they are available.
+
 **2025-04-24**
 * Updated [Bundle](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#bundle) guidelines to be more specific.
 
