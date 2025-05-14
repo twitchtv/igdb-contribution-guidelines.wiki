@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-05-14**
+* Updated the [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites#supported-store-links-and-guidelines) guidelines around newly supported store links for Nintendo US, PlayStation US, Meta Store US, and Xbox US.
+
 **2025-05-12**
 * Updated the [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover) guidelines to note our preference for digital covers over physical covers when they are available.
 
