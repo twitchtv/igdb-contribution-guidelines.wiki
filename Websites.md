@@ -11,6 +11,7 @@
 * All store links should be public and not require a password to access.
 * All store links should go to the specific game type.  For example, https://www.igdb.com/games/sid-meiers-civilization-vi-platinum-edition  should have the EGS store link https://store.epicgames.com/en-US/p/sid-meiers-civilization-vi--platinum-edition and not https://store.epicgames.com/en-US/p/sid-meiers-civilization-vi .
 * All store links should be live and listed pages at the time of adding to a game.
+* Please ensure that you provide NA store links for stores that have different stores depending on the region. Currently other regions will not be accepted. For example: https://www.nintendo.com/us/store/products/story-of-seasons-grand-bazaar-switch/ this link would be accepted as it is the NA Nintendo store link, however https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/STORY-OF-SEASONS-Grand-Bazaar-2777792.html would have to be discarded, as it is from the UK store. 
 
 ### Supported Store Links
 
@@ -21,6 +22,10 @@
  * App Store (iPhone)
  * App Store (iPad)
  * Itch.io
+ * Nintendo US
+ * PlayStation US
+ * Meta Store US
+ * Xbox US
 
 
 ***
