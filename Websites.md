@@ -24,6 +24,7 @@
  * Itch.io
  * Nintendo US
  * PlayStation US
+   * NOTE: For PlayStation URLs, we are only accepting "concept" URLs right now. For example, Marvel's Spider-Man 2 has two different URLs available to reach the same page. We would accept https://store.playstation.com/en-us/concept/10002456 but we would not accept https://store.playstation.com/en-us/product/UP9000-PPSA03016_00-MARVELSPIDERMAN2 at this time. We are looking into ways to accept both in the near future.
  * Meta Store US
  * Xbox US
 
