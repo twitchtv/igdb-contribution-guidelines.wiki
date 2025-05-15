@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-05-15**
+* Updated the [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites#supported-store-links-and-guidelines) guidelines to note that we only support concept URLs for PlayStation US at this time.
+
 **2025-05-14**
 * Updated the [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites#supported-store-links-and-guidelines) guidelines around newly supported store links for Nintendo US, PlayStation US, Meta Store US, and Xbox US.
 
