@@ -54,16 +54,35 @@ This date reflects when the game was fully released in completion. This is typic
 This is the date the game’s servers were shut down and the game became unavailable to play.
 
 ### Digital Compatibility Release
-This date would apply to digitally purchasable games from the previous console of the same family with no notable changes or enhancements to them.  
+This date would apply to digitally purchasable games from the previous console of the same family with no notable changes or enhancements to them and that are otherwise playable with backwards compatibility. The intent is to track that a game became purchasable for that particular console without owning a physical copy/digital license to play on the previous console.
 
 Some examples include:
 * Digital PS1 games on PS3 and PSP
 * PS2 Classics on PS3
 * Digital Wii games on Wii U
 * Digital Original Xbox games on 360 and XBONE
-* Digital 360 games on XBONE
+* Digital 360 games on XBONE*
 
 ⚠️ Digital Compatibility Release DOES NOT apply to services such as Nintendo Switch Online or PS Now.  It also DOES NOT apply to situations where the digital license and store page from the previous generation remained available on the next generation such as digital PS4 games on PS5 or Digital PS1 and PSP games on PS Vita.
+
+*360 games were not initially backwards compatible with Xbox One, nor were they made compatible all at once, which is why we allow Digital Compatibility Release dates for digital 360 releases on Xbox One.
+
+### Optimization Patch Release
+This date would apply to games that received a patch to perform better on next-generation hardware without getting a native release.
+
+Examples:
+* [Assassin's Creed Odyssey](https://www.igdb.com/games/assassins-creed-odyssey) received a patch to make it run at 60 frames per second on Xbox Series and PS5. While it does not have native version for those platforms, we would track the date this patch was released for those platforms with the “Optimization Patch Release” status.
+* [The Walking Dead: Saints & Sinners](https://www.igdb.com/games/the-walking-dead-saints-and-sinners) received a patch to add graphical enhancements on Meta Quest 3, so we would track the date this patch was released for those platforms with the “Optimization Patch Release” status.
+* [Super Mario Odyssey](https://www.igdb.com/games/super-mario-odyssey) is getting a patch to improve resolution and add HDR. As it is not getting a Switch 2 store page or native release, we would track the date this patch was released for those platforms with the “Optimization Patch Release” status.
+* [Star Wars Jedi: Fallen Order](https://www.igdb.com/games/star-wars-jedi-fallen-order) got a patch for the PS4 and Xbox One versions to perform better on PS5 and Xbox Series. It also got a native release on PS5 and Xbox Series at a later date. We would track the date of the performance patch with the “Optimization Patch Release” status, as well as the date of the native release with the “Full Release” status.
+* [The Last of Us Part II](https://www.igdb.com/games/the-last-of-us-part-ii) got a patch for the PS4 version to perform better on PS5, but also got a paid upgrade path at a later date to get [The Last of Us Part II: Remastered](https://www.igdb.com/games/the-last-of-us-part-ii-remastered) as a native PS5 game. We would track the date of the performance patch on PS5 with the “Optimization Patch Release” status, and we would track the release date of the Remaster on its own page with the status of “Full Release”.
+
+Examples where this status would not apply:
+* [Clubhouse Games: 51 Worldwide Classics](https://www.igdb.com/games/clubhouse-games-51-worldwide-classics) is getting a patch to support GameShare. However, as GameShare is a feature on both Nintendo Switch and Nintendo Switch 2, and no improvements are being made specific to playing on Nintendo Switch 2, we would not track a release date for Nintendo Switch 2.
+* [Super Mario Party Jamboree](https://www.igdb.com/games/super-mario-party-jamboree) requires a paid upgrade that adds new content to the Nintendo Switch 2 version. As this adds significant new content, we would not track the Nintendo Switch 2 date on the same page, and instead track it on an expanded game page over here - [Super Mario Party Jamboree: Nintendo Switch 2 Edition + Jamboree TV](https://www.igdb.com/games/super-mario-party-jamboree-nintendo-switch-2-edition-plus-jamboree-tv )
+* [Story of Seasons: Grand Bazaar](https://www.igdb.com/games/story-of-seasons-grand-bazaar) requires a paid upgrade for the native Nintendo Switch 2 version. However, as this upgrade does not add any new content, only providing better performance and mouse controls, we would track it as a full release on the same IGDB page as the Nintendo Switch version.
+* We would not consider system-level FPS boost / Boost mode / Auto HDR improvements to warrant tracking a date for next-generation platforms, as no update was made to the game itself, and these are simply features of the backwards compatibility layer.
+* We would not consider a game performing better on a next-gen system “out of the box” to warrant tracking a date for next-generation platforms. This usually occurs when a framerate or resolution cap is not set, or is set higher than can be achieved on original hardware, resulting in some extra performance when running through backwards compatibility.
 
 ### No status
 You can leave this field empty if you're unsure about the status of a release date.
