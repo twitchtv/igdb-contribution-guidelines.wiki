@@ -4,6 +4,10 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-05-21**
+* Updated guidelines around [Digital Compatibility Release](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date#digital-compatibility-release) on the Release Dates page to be more clear about the intent of this status.
+* Added guidelines for [Optimization Patch Release status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date#optimization-patch-release) to the Release Dates page.
+
 **2025-05-14**
 * Updated the [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites#supported-store-links-and-guidelines) guidelines around newly supported store links for Nintendo US, PlayStation US, Meta Store US, and Xbox US.
 
