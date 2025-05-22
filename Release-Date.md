@@ -63,7 +63,7 @@ Some examples include:
 * Digital Original Xbox games on 360 and XBONE
 * Digital 360 games on XBONE*
 
-⚠️ Digital Compatibility Release DOES NOT apply to services such as Nintendo Switch Online or PS Now.  It also DOES NOT apply to situations where the digital license and store page from the previous generation remained available on the next generation such as digital PS4 games on PS5 or Digital PS1 and PSP games on PS Vita.
+⚠️ Digital Compatibility Release DOES NOT apply to services such as Nintendo Switch Online or PS Plus.  It also DOES NOT apply to situations where the digital license and store page from the previous generation remained available on the next generation such as digital PS4 games on PS5 or Digital PS1 and PSP games on PS Vita.
 
 *360 games were not initially backwards compatible with Xbox One, nor were they made compatible all at once, which is why we allow Digital Compatibility Release dates for digital 360 releases on Xbox One.
 
