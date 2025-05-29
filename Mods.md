@@ -14,4 +14,4 @@ _Linking to big, reliable sources such as [Moddb](http://www.moddb.com) is OK._
 **Example of a mod that is not allowed:**
 * **[Blood Moon: Manhunt](https://www.moddb.com/mods/blood-moon-manhunt)**
 * **[Webbed Suit (Classic) - Movie Accuracy](https://www.nexusmods.com/marvelsspidermanremastered/mods/1395)**
-* **[Upscaled 4k Textures](https://www.moddb.com/mods/upscaled-4k-textures)**
+* **Upscaled 4k Textures**
