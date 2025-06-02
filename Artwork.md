@@ -3,7 +3,7 @@ Artwork uploaded to IGDB must be official. Fanart is **not permitted** due to co
 We support 3 types of Artworks:
 * **Key art without logo:** The key art is the main promotional art used for representing the game, often matching the game cover.
 * **Key art with logo:** As above, but with the game's branding included.
-* **Concept art:** sketches or drawing from game productions, this can range from environment design, character designs, inspirational sketches etc..
+* **Concept art:** sketches or drawing from game productions, this can range from environment design, character designs, inspirational sketches etc.
 
 ### Logos
 We support three types of logos: black, white, and color. These naturally also need to be official as well as preferably of a high quality, though a small logo is better than no logo at all. **We strongly recommend uploading transparent PNG for the logos.**
