@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 
+**2025-06-05**
+* Updated [Release Date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date) guidelines to reflect the rename of Optimization Patch Release to Next-Gen Optimization Patch Release.
+
 **2025-06-02**
 * Added guidelines for [**Artwork & Game Logos**](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork).
 
