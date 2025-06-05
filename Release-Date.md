@@ -67,7 +67,7 @@ Some examples include:
 
 *360 games were not initially backwards compatible with Xbox One, nor were they made compatible all at once, which is why we allow Digital Compatibility Release dates for digital 360 releases on Xbox One.
 
-### Optimization Patch Release
+### Next-Gen Optimization Patch Release
 This date would apply to games that received a patch to perform better on next-generation hardware without getting a native release.
 
 Examples:
