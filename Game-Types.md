@@ -106,32 +106,27 @@ _*If you are unsure if the mod you are adding is acceptable, please refer back t
 ***
 ### Pack/Addon
 
-Game Packs are smaller pieces of downloadable content that are often themed. It may include new gameplay features/characters, objects, and clothing, among other things. This is optional content that increases gameplay time and variety but isn't required to play and complete the game.
+Game Packs are smaller pieces of downloadable content that usually contain cosmetics or other things that don't significantly alter gameplay.
 
-While DLCs and Expansions primarily focus on expanding the gameplay with additional storyline, packs are mostly added for customization and depth details. In addition, packs are also almost included as part of the game title (such as character pack, level pack, item pack etc).
+While DLCs and Expansions primarily focus on expanding the gameplay with additional storyline, packs are mostly added for customization and depth details.
 
-On IGDB, we allow larger packs that improve or expand the gameplay. The pack should add something new to the base game and contain enough information and media to warrant its own game page. Furthermore, costume/cometic packs are allowed if they contain multiple items. Singular item packs should only be added if they significantly alter the gameplay of the base game.
+On IGDB, packs should add something new to the base game and contain enough information and media to warrant its own game page.
 
-**Note:** When adding a description for an entry with the pack game type, you can include a list of items that are part of that pack (just like we do with Editions and Bundles). Game Packs are smaller pieces of downloadable content that are often themed. It may include new gameplay features/characters, objects, and clothing, among other things. This is optional content that increases gameplay time and variety but isn't required to play and complete the game.
+**Note:** When adding a description for an entry with the pack game type, you can include a list of items that are part of that pack (just like we do with Editions and Bundles). 
 
 **Packs that are allowed:**
-* Characters
-* Maps
-* Cosmetic (bundles)
-* Costume (bundles)
-* Levels
-* Objects/Items (bundles)
+* Cosmetics
+* Costumes
+* Customization options
+* Sound effects, voice, BGM and music packs 
 
 **Examples:**
-* [Streets of Rogue: Character Pack](https://www.igdb.com/games/streets-of-rogue-character-pack)
-* [One Piece: Burning Blood - Character Pack](https://www.igdb.com/games/one-piece-burning-blood-character-pack)
 * [The Sims 4: Moschino Stuff](https://www.igdb.com/games/the-sims-4-moschino-stuff)
-* [Icarus: Styx Map Pack](https://www.igdb.com/games/icarus-styx-map-pack)
-* [Bus Simulator 21: IVeco Bus Pack](https://www.igdb.com/games/bus-simulator-21-iveco-bus-pack)
+* [Granblue Fantasy: Relink - Color Pack 5](https://www.igdb.com/games/granblue-fantasy-relink-color-pack-5)
+* [https://www.igdb.com/games/monster-hunter-rise-kingdom-collection-dlc-pack](https://www.igdb.com/games/monster-hunter-rise-kingdom-collection-dlc-pack)
+* [https://www.igdb.com/games/fall-guys-arcade-classics-pack](https://www.igdb.com/games/fall-guys-arcade-classics-pack)
 
 **Packs that are NOT allowed:**
-* Sound effects, voice, BGM and music packs 
-* Music packs are allowed if they also add new game levels
 * Textures and presets
 * Wallpapers
 * Power, booster, starter, time saver, early access packs
