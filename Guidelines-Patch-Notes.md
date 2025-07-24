@@ -3,6 +3,9 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2025]
+**2025-07-24**
+
+* Updated [Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos) guidelines to reflect our stance on deletion of videos.
 
 **2025-06-17**
 * Updated [Pack/Addon](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#packaddon) guidelines to better reflect how we currently treat Packs.
