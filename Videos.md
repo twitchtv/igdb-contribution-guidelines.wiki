@@ -20,7 +20,7 @@ Older games may not have official videos available online. For these games, it i
 
 Please refrain from adding unofficial videos like “Let’s Plays” and review videos. Videos with pornographic/sexual content are not allowed.
 
-Additionally, please do **not** remove videos when providing a new one. As we want to keep the history of a game, we'd rather videos do not be removed. If you find that a particular video should be removed, make sure to provide a reason in the comment field of the change group.
+Generally we do **not** remove videos on IGDB. As we want to keep the history of a game, we'd rather videos do not be removed. If you find that a particular video should be removed, make sure to provide a reason in the comment field of the change group when doing a change to the game page.
 
 ## Videos in other languages
 We do allow videos in multiple languages, especially if a game is only available in one country. We also allow a mix of languages as long as the trailers are different. A story trailer, for example, may be different in Japan than in the United States or Europe. Simply avoid adding the same trailer in multiple languages.
