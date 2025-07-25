@@ -3,8 +3,10 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2025]
-**2025-07-24**
+**2025-07-25**
+* Updated [Content Not Allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#websitesservices) guidelines to note our stance on web platforms that host mini-games that are too small to be tracked on their own pages.
 
+**2025-07-24**
 * Updated [Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos) guidelines to reflect our stance on deletion of videos.
 
 **2025-06-17**
