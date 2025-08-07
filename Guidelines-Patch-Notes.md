@@ -3,6 +3,9 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2025]
+**2025-08-07**
+* Updated [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#restricted-types-of-adult-games) guidelines around tracking games that violate our content policy.
+
 **2025-07-25**
 * Updated [Content Not Allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#websitesservices) guidelines to note our stance on web platforms that host mini-games that are too small to be tracked on their own pages.
 
