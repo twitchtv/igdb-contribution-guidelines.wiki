@@ -1,11 +1,8 @@
 We allow adult games on IGDB as long as they abide by the following guidelines.
 
-**Please note:**
-_We are aware that there are several games on IGDB that go against our own guidelines. We're currently working on a solution that will permit all games in the near future. Until that solution has been implemented, we are placing a freeze on adult games with specific themes. This means that we will maintain our current collection (they won't be deleted), but we won't accept new games that violate our policies. We will let you know when things have been updated._
-
 ## **Restricted Types of Adult Games**
 
-_**If a game contains any of the following, it will be rejected on IGDB:**_
+If a game violates our content policy, it will be accepted in a restricted form on IGDB. Only a title and release date will be allowed, and the keyword “digb” will be added to track that the game violates our policy. Attempts to add additional information to these pages will be rejected, and repeated attempts will result in a ban.
 
 ### Games that violate our [content policy](https://www.igdb.com/content-policy).
 * Games that promotes/encourages rape or other sexual violence.
@@ -16,7 +13,7 @@ _**If a game contains any of the following, it will be rejected on IGDB:**_
 
 ### Safe for Work Versions
 
-Some erotic titles may have two versions: an adult and a SFW version. If the game with adult content violates our guidelines, we will still allow the version without the erotic content (demos/trial versions not included).
+Some erotic titles may have two versions: an adult and a SFW version. If the game with adult content violates our guidelines, the version without the erotic content (demos/trial versions not included) should be added as a port of the original.
 
 ### Cover
 A cover can not contain full nudity or explicit sexual content. Characters with minimal clothing are fine as long as there isn't any nudity. It has to be safe for work (SFW). If you can't find a SFW cover, you can make a simple cover using the logo. If you are having trouble, feel free to reach out in the database channel on **[Discord](https://discord.com/invite/igdb)** for help.
