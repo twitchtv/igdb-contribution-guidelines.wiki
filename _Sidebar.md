@@ -25,6 +25,7 @@
 * **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
         * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
+        * [Chinese Localisation](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Chinese-Localization)
     * [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description)
     * [Cover](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover)
     * [Types](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types)
