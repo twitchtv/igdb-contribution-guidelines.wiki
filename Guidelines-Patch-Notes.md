@@ -3,6 +3,9 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2025]
+**2025-08-08**
+* Added [Chinese Localisation](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Chinese-Localization) guidelines.
+
 **2025-08-07**
 * Updated [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#restricted-types-of-adult-games) guidelines around tracking games that violate our content policy.
 
