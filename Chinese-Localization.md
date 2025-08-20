@@ -69,7 +69,7 @@ If symbols are following roman letters/numbers in the Chinese title, please use 
 
 ## Title examples:
 
-### [笑傲江湖之日月神教](https://www.igdb.com/games/xiao-ao-jiang-hu)
+### [笑傲江湖之日月神教](https://www.igdb.com/games/xiao-ao-jianghu)
 * Xiào Ào Jiānghú Zhī Rìyuè Shén Jiào ー **Correct**
 * Xiao Ao Jianghu Zhi Riyue Shen Jiao ー _Incorrect_
 
@@ -99,8 +99,8 @@ If a game has a title with symbols in it, such as ♡/★/△/ etc. put that nam
 
 **Example:**
 
-* [Kakenuke Seishun Sparking!](https://www.igdb.com/games/kakenuke-seishun-sparking)
-_(Romanized Japanese Stylized title: Kakenuke★Seishun Sparking!)_
+* [Kakenuke Forward to Our Sparking Youth!](https://www.igdb.com/games/kakenuke-forward-to-our-sparking-youth)
+_(Romanized Japanese Stylized title: Kakenuke★Forward to Our Sparking Youth!)_
 
 * [Sugar Style](https://www.igdb.com/games/sugar-style )
 _(Romanized Japanese Stylized title: Sugar＊Style)_
