@@ -129,13 +129,10 @@ If symbols are following roman letters/numbers in the Japanese title, please use
 
 
 _**Title examples:**_
-### [ドラゴンボールZ　超武闘伝2](https://www.igdb.com/games/dragon-ball-z-super-butoden-2)
+### [ドラゴンボールZ　超武闘伝2](https://www.igdb.com/games/dragon-ball-z-super-butouden-2--1)
 * Dragon Ball Z: Super Butouden **2** ー **Correct**
 * Dragon Ball Z: Super Butouden**２** ー _Incorrect_
 
-### [実況パワフルプロ野球2000](https://www.igdb.com/games/jikkyo-powerful-pro-yakyu-2000)
-* Jikkyou Powerful Pro Yakyuu **2000** ー **Correct**
-* Jikkyou Powerful Pro Yakyuu **２０００** ー _Incorrect_
 
 ### [KOFクロニクル](https://www.igdb.com/games/kof-chronicle)
 * **KOF** Chronicle ー **Correct**
