@@ -250,4 +250,4 @@ The spelling/romanization should adhere to the same standards as our current Jap
 **Examples:**
 
 * [Chou Aniki](https://www.igdb.com/games/chou-aniki): The series/franchise for this game should be spelled “Chou Aniki” and not “Chō Aniki” which is an alternative spelling.
-* [Sekai Saikyou Ginsei Igo 5](https://www.igdb.com/games/sekai-saikyou-ginsei-igo-5): The series should be spelled Sekai Saikyou Ginsei Igo not Sekai Saikyō Ginsei Igo which is an alternative spelling. 
+* [Sekai Saikyou Ginsei Igo 5](https://www.igdb.com/games/sekai-saikyou-ginsei-igo-5): The series should be spelled "Sekai Saikyou Ginsei Igo" not "Sekai Saikyō Ginsei Igo" which is an alternative spelling. 
