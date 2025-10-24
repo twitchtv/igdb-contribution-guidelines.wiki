@@ -3,13 +3,13 @@ For a company to be added to IGDB, we need to either have a game in the database
 ### Company Name
 * Similar to our game titles on IGDB, we have certain rules regarding the stylization of the name of the company:
 * [Capital casing](https://capitalizemytitle.com/)
-* No years, trademarks or legal suffixes - these names should be covered under “Alternative names”.
+* No years, trademarks or legal suffixes.
 * Please refrain from adding the title in all caps (unless it's an acronym)
 * All names should be romanized as per our [romanization guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
 
 
 ### Logo
-Any logo is welcome on IGDB, but we recommend it being 3:2 ratio and 600x400 size.
+Any logo is welcome on IGDB, but we recommend it being 3:2 ratio and minimum 600x400 size.
 
 We **strongly** recommend adding logos with transparent backgrounds.
 When no logo is available, please leave this section empty. We do not accept pictures of the developer for solo-dev company pages.
@@ -67,4 +67,5 @@ Please add the official website links here. We **do not** consider publisher sit
 * Wikipedia page
 * Bluesky
 * LinkedIn
+
 These websites must lead to the company’s website and **not** a main/famous game’s page from the company.
