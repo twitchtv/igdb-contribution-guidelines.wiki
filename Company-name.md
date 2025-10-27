@@ -1,3 +1,5 @@
-Please provide the full name of the company. If you’re unsure about the spelling, take a look at the company’s official website. They usually have an ‘About’-page that you can use.
-
-Preferably avoid any legal name entities as part of the titles such as LLC, Ltd, AB, GmbH, OY etc.
+* Similar to our game titles on IGDB, we have certain rules regarding the stylization of the name of the company:
+* [Capital casing](https://capitalizemytitle.com/)
+* No years, trademarks or legal suffixes.
+* Please refrain from adding the title in all caps (unless it's an acronym)
+* All names should be romanized as per our [romanization guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
