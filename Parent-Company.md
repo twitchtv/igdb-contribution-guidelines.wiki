@@ -3,4 +3,4 @@ A parent company controls the management and operation of another company, due t
 This is only relevant if the studio is a subsidiary or similar of another company. 
 
 
-For example, Sony Interactive Entertainment is the parent company of **[Santa Monica Studio](https://www.igdb.com/companies/sie-santa-monica-studio)**.
+For example, such as [Nintendo of Korea](https://www.igdb.com/companies/nintendo-of-korea) being a subsidiary of the parent company [Nintendo](https://www.igdb.com/companies/nintendo).
