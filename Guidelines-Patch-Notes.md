@@ -4,7 +4,7 @@ This page contains information about updated and improved contribution guideline
 
 ## [2025]
 **2025-10-24**
-* Updated our [Company Guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies) with a lot detail.
+* Updated our **Company Guidelines** with a lot detail.
 
 **2025-08-08**
 * Added [Chinese Localisation](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Chinese-Localization) guidelines.
