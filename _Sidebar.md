@@ -60,6 +60,7 @@
     * [Founded in](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Founded-in)
     * [Company size](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Size)
     * [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-status)
+    * [Changed company to](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Changed-Company-to)
     * [Change date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-change-date)
     * [Country](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-country)
     * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Websites)
