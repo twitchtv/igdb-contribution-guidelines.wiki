@@ -22,6 +22,8 @@
     * [Fan Games/Unlicensed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Fan-Games-&-Unlicensed)
     * [NFT, Crypto & Blockchain](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/NFT,-Crypto-&-Blockchain)
     * [Non-Game Software](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Non%E2%80%90Game-Software)
+    * [Companies](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies-Allowed)
+
 * **General**
     * [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
         * [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization)
