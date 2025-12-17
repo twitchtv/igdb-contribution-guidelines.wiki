@@ -6,4 +6,4 @@ This status refers to the current status of the company.
 
 **Example**
 
-[Halo Infinate](https://www.igdb.com/games/halo-infinite) was developed by [343 Industries](https://www.igdb.com/companies/343-industries). However, this dev later renamed to [Halo Studios](https://www.igdb.com/companies/halo-studios) which continued development on the game, releasing seasons such as [this](https://www.igdb.com/games/halo-infinite-operation-warpath).
+[Halo Infinite](https://www.igdb.com/games/halo-infinite) was developed by [343 Industries](https://www.igdb.com/companies/343-industries). However, this dev later renamed to [Halo Studios](https://www.igdb.com/companies/halo-studios) which continued development on the game, releasing seasons such as [this](https://www.igdb.com/games/halo-infinite-operation-warpath).
