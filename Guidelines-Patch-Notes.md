@@ -3,6 +3,10 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2025]
+
+**2025-12-17**
+* Updated company guidelines to be more specific and added an example. [Company status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-status)
+* Added guidelines for [Reporting](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report)
 **2025-10-29**
 * Updated guidelines for our new datapoint for companies: [Company Size](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Size)
 
