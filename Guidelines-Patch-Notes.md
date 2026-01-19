@@ -3,6 +3,9 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2026]
+**2026-01-19**
+* Added guidelines for [Alternative Company Names](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Names)
+
 **2026-01-14**
 * Added guidelines for [Company Types](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Types).
 
