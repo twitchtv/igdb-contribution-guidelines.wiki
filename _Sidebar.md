@@ -65,6 +65,7 @@
     * [Change date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-change-date)
     * [Country](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-country)
     * [Websites](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-Websites)
+    * [Alternative Names](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Names)
 
 * **Other**
     * [Add a user review](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Add-a-user-review)
