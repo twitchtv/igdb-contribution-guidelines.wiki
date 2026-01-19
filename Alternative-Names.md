@@ -6,6 +6,6 @@ There are several ways to write and refer to a company and on IGDB we have decid
 
 * **Acronym** - An acronym is a word or name formed from the initial components of a longer name or phrase, usually using individual initial letters. For example: **EA** is an acronym for [Electronic Arts](https://www.igdb.com/companies/electronic-arts)
 
-* **Localized name** - A localized name is the official name of a company in a different company. For example: **任天堂株式会社** is the Japanese name for [Nintendo Co.Ltd.](https://www.igdb.com/companies/nintendo) For localized names we prefer the full legal name.
+* **Localized name** - A localized name is the official name of a company in a different country. For example: **任天堂株式会社** is the Japanese name for [Nintendo Co.Ltd.](https://www.igdb.com/companies/nintendo) For localized names we prefer the full legal name.
 
 * **Stylized name** - A stylized name is the stylization of a company name that is either all caps or all lower-case or any other stylization that does not follow our [guidelines for company names](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Company-name). For example: [CRITICAL REFLEX](https://www.igdb.com/companies/critical-reflex) stylizes their name with all caps, while [thatgamecompany](https://www.igdb.com/companies/thatgamecompany) stylizes their name in all lowercase letters.
