@@ -4,13 +4,23 @@ Additionally, please do **not** remove artwork when providing a new one. We want
 
 _The current limit is 20 artworks/logos._
 
-We support 3 types of Artworks:
+Artworks we support: 
+
 * **Key art without logo:** The key art is the main promotional art used for representing the game, often matching the game cover.
 * **Key art with logo:** As above, but with the game's branding included.
 * **Concept art:** sketches or drawing from game productions, this can range from environment design, character designs, inspirational sketches etc.
+* **Icon:** Smaller image, usually without the title of the game present. Applicable to app icons for mobile games, as well as desktop icons for PC games.
 
 ### Logos
 We support three types of logos: black, white, and color. These naturally also need to be official as well as preferably of a high quality, though a small logo is better than no logo at all. **We strongly recommend uploading transparent PNG for the logos.**
+
+### Alternative Covers
+We support three types of alternative covers: alternative, historical and square.  Each of these covers should follow our IGDB generic cover guidelines outside of square. These should be North American or Worldwide covers.
+
+* **Alternative cover:**  This is an alternative cover that follows the IGDB cover guidelines.  This could be from a different platform or an alternative that the developer/publisher has shared.  These should be North American or Worldwide covers.
+* **Historical cover:** For games that have changed covers over time, previously used covers can be tracked as historical covers.  These should follow the IGDB cover guidelines.
+* **Square cover:** This should be an official square-shaped cover, such as those used in console interfaces on Switch, PlayStation, and Xbox UIs.
+
 
 **Examples:**
 
