@@ -3,6 +3,10 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2026]
+
+**2026-02-02**
+* Expanded on artwork guidelines for [Alternative Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork)
+
 **2026-01-19**
 * Added guidelines for [Alternative Company Names](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Names)
 
