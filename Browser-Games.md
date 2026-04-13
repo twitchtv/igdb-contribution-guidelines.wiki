@@ -3,6 +3,6 @@ On IGDB, browser games are allowed. Every game added to this platform, however, 
 Examples of Browser Games that are allowed:
 * **[OGame](https://www.igdb.com/games/ogame)**
 * **[Worlde](https://www.igdb.com/games/wordle--1)**
-* **[Geostatic](https://www.igdb.com/games/geostatic)**
+* **[Geotatic](https://www.igdb.com/games/geotastic)**
 * **[Polygonle](https://www.igdb.com/games/polygonle)**
 * **[One Piece Tetris](https://www.igdb.com/games/one-piece-tetris)**
