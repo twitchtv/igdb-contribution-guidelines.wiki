@@ -5,7 +5,7 @@ We allow adult games on IGDB as long as they abide by the following guidelines.
 If a game violates our content policy, it will be accepted in a restricted form on IGDB. Only a title and release date will be allowed, and the keyword “digb” will be added to track that the game violates our policy. Attempts to add additional information to these pages will be rejected, and repeated attempts will result in a ban.
 
 ### Games that violate our [content policy](https://www.igdb.com/content-policy).
-* Erotic games that dcontain rape or other sexual violence
+* Erotic games that contain rape or other sexual violence
 * Sexual content including minors (ie. lolicon/shotacon)
 * Incest (Blood and Non-Blood)
 * Erotic games that aren’t properly tagged (see Keywords section below)
