@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2026]
 
+**2026-05-18**
+* Renamed the "Scratch Games" section under [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#other) to "No-Code Hosted Game Builders" and added [RPG Playground](https://rpgplayground.com/) to the list of disallowed platforms.
+
 **2026-05-13**
 * Clarified language around [games that violate our content policy](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#games-that-violate-our-content-policy) to be less ambiguous.
 
