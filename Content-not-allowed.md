@@ -71,7 +71,7 @@ IGDB recognizes that sometimes games have other games inside them. These typical
 ***
 ### Other
 
-* **Scratch Games**: We currently do not accept any [Scratch-based](https://scratch.mit.edu/explore/projects/all) games or games from similar tools like [FlowLab](https://flowlab.io/), etc.
+* **No-Code Hosted Game Builders:** We currently do not accept games made with browser-based, no-code creation platforms whose games are hosted and played on the platform itself. This includes [Scratch](https://scratch.mit.edu/explore/projects/all), [FlowLab](https://flowlab.io/), [RPG Playground](https://rpgplayground.com/), and similar tools.
 
 * Physical Pinball Machines
 
