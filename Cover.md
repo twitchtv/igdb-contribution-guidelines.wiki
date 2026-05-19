@@ -32,7 +32,7 @@ When choosing which cover to use for a game, please follow the priority order be
 2. **Storefront priority for simultaneous releases** — When a game is released simultaneously across multiple storefronts, source the cover from the highest-ranked storefront below that has official art available:
      1. Steam
      2. Epic Games Store (EGS)
-     3. GOGz
+     3. GOG
      4. Microsoft (PC/Xbox)
      5. Sony
      6. Nintendo
