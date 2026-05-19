@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2026]
 
+**2026-05-19**
+* Added a new [Cover Priority](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover#cover-priority) section to the Cover page, clarifying storefront priority order for simultaneous releases and the preference for US/NA and digital artwork.
+
 **2026-05-18**
 * Renamed the "Scratch Games" section under [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#other) to "No-Code Hosted Game Builders" and added [RPG Playground](https://rpgplayground.com/) to the list of disallowed platforms.
 
