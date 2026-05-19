@@ -18,10 +18,34 @@ Please note, a cover on IGDB does not need to be the same as the game’s physic
 - The game title must appear on the cover and be the largest text on the cover
     - Example: Showing an event/mode/character/update such as “Season 1” on a cover is preferred, but this should be smaller than the original title of the game
     - IGDB supports game seasons, expansions, and alternate game editions. Please make sure that you’re adding the correct cover to the correct version of the game!
-- We prefer the US/NA official artwork, when available. If nothing else exists then any official artwork is fine. This is good to think about when/if making your own cover.
-- We prefer the digital cover over the physical cover, when available.
 - No region or platform specific logos<sup>1</sup>
     - Example: Age ratings, platform icons, publishers, etc.
+* For cover source priority and regional preferences, see [Cover Priority](#cover-priority) below.
+
+### Cover Priority
+
+When choosing which cover to use for a game, please follow the priority order below. Higher items take precedence over lower ones.
+
+#### Source Priority
+
+1. **Verified user submissions** — Covers submitted by Verified Users are always the highest priority, as long as they follow the [general cover guidelines](#preferences).
+2. **Storefront priority for simultaneous releases** — When a game is released simultaneously across multiple storefronts, source the cover from the highest-ranked storefront below that has official art available:
+     1. Steam
+     2. Epic Games Store (EGS)
+     3. GOGz
+     4. Microsoft (PC/Xbox)
+     5. Sony
+     6. Nintendo
+     7. itch.io
+     8. Google Play Store (Android)
+     9. Apple App Store (iOS)
+3. **Most recent platform release** — When a game releases later to an additional platform, prefer the most recent official cover from that platform.
+
+#### Regional & Format Preferences
+
+* **Region:** Prefer the US/NA official artwork when available. If no US/NA artwork exists, any official artwork is acceptable. Keep this in mind when creating your own cover.
+* **Digital vs physical:** Prefer the digital cover over the physical cover when both are available.
+
 
 ### Visual Example
 ![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/cover_example.jpg?raw=true)
