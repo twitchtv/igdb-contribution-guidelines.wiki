@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2026]
 
+**2026-05-26**
+* Added GameJolt to [Supported Store Links](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites#supported-store-links)
+
 **2026-05-19**
 * Added a new [Cover Priority](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover#cover-priority) section to the Cover page, clarifying storefront priority order for simultaneous releases and the preference for US/NA and digital artwork.
 
