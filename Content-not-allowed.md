@@ -37,6 +37,16 @@ Simulators that imitate creation software/tools are not permitted on IGDB. Howev
 Any games that permit the wagering of monetary funds is not allowed. This may also include "games of skill" where the payout rate is being set by the owner/developer. A good example of this would be remote controlled ufo catchers where a player can use an app to play online.
 
 ***
+### Appearance-Based Comparison & Rating Apps
+  
+  Applications or platforms whose core mechanic is rating, scoring, or comparing users' physical appearance (e.g., facial
+  features, body attributes) — whether through AI analysis, user voting, or any automated scoring system — are not
+  considered video games and are not allowed on IGDB. This includes "mog battle" apps, attractiveness rating platforms, and
+  similar services, regardless of whether they include competitive elements such as leaderboards or ELO rankings.
+  
+  These applications lack substantive gameplay beyond the comparison mechanic itself and function primarily as
+  social/entertainment platforms rather than video games.
+***
 ### Websites/Services
 
 We do not allow the creation of individual game pages on IGDB for websites that include multiple games if those games are significant enough to be tracked on their own page, such as Newgrounds, Minigames.com, and Facebook Gaming. If you come across an interesting game on one of these websites, please create an entry for that specific game instead.
