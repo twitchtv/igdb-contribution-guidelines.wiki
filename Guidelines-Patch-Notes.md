@@ -6,6 +6,7 @@ This page contains information about updated and improved contribution guideline
 
 **2026-06-17**
 * Added "Appearance-Based Comparison & Rating Apps" to [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#appearance-based-comparison--rating-apps).
+* Clarified guidelines around bonus games in bundles under [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#games-inside-other-games).
 
 **2026-05-26**
 * Added GameJolt to [Supported Store Links](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Websites#supported-store-links)
