@@ -11,9 +11,9 @@ It is worth noting that our warning will also take consideration of alternative 
 
 ![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/duplicates.png)
 
-If you do spot a dupe, let us know by getting in touch with us on **[Discord](https://discord.com/invite/igdb)**! We have a dedicated “duplicate” channel where you can report them! If there is any doubt whether or not you’re unsure if a game should be added it’s always a good idea to check with the community (specifically the database channel).
+If you do spot a dupe, report it directly on IGDB. See the **[Report](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report)** page for instructions. If there is any doubt whether or not you are unsure if a game should be added it is always a good idea to check with the community.
 
 ### Companies
-On IGDB, company data is currently structured differently than game data. This causes issues with duplicated entries and name collisions, which we are actively working to resolve. Although we are unable to remove duplicated companies at this time, please continue to report them in our **[Discord Channel](https://discord.com/invite/igdb)**. As a result, we can use that as a priority list in the near future.
+On IGDB, company data is currently structured differently than game data. This causes issues with duplicated entries and name collisions, which we are actively working to resolve. Although we are unable to remove duplicated companies at this time, please continue to report them via the **[Report](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report)** page. As a result, we can use that as a priority list in the near future.
 
 When reporting a dupe, please send both links so we can do a proper research. When a dupe has been taken care of we will mark your message with a checkmark. If you don’t see such icon within a few days, please re-post the duplicate entry.
