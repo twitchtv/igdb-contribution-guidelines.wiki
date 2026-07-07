@@ -1,4 +1,4 @@
-Our editing tool will give you a warning if a game is already in the database. 
+Our editing tool will give you a warning if a game or company is already in the database. 
 Duplicates (or ‘dupes’ as we call them) can come in many forms and sometimes take a while to notice. Here are a few examples:
 
 **An identical title:** However, there can also be genuine cases where duplicates need to be accepted. For example, both **[DOOM 1993](https://www.igdb.com/games/doom)** and **[DOOM 2016](https://www.igdb.com/games/doom--2)** share the same name but are two different titles. In such a case it would be ok to bypass the warning and proceed with the edit.
@@ -11,9 +11,6 @@ It is worth noting that our warning will also take consideration of alternative 
 
 ![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/duplicates.png)
 
-If you do spot a dupe, report it directly on IGDB. See the **[Report](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report)** page for instructions. If there is any doubt whether or not you are unsure if a game should be added it is always a good idea to check with the community.
-
-### Companies
-On IGDB, company data is currently structured differently than game data. This causes issues with duplicated entries and name collisions, which we are actively working to resolve. Although we are unable to remove duplicated companies at this time, please continue to report them via the **[Report](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report)** page. As a result, we can use that as a priority list in the near future.
+If you do spot a duplicated game entry or a duplicated company entry, please report it directly on IGDB. See the **[Report](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report)** page for instructions. If there is any doubt whether or not you are unsure if a game should be added it is always a good idea to check with the community.
 
 When reporting a dupe, please send both links so we can do a proper research. When a dupe has been taken care of we will mark your message with a checkmark. If you don’t see such icon within a few days, please re-post the duplicate entry.
