@@ -4,6 +4,4 @@ Even if a logo gets updated, on IGDB we prefer to keep the old logo for historic
 
 **Examples:**
 
-Logos
-
 ![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/logos-example.jpg)
