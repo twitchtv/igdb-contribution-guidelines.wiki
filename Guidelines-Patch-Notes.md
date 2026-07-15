@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2026]
 
+**2026-07-15**
+* Updated our guidelines around [Artwork](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork), [Logos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Logos) and [Additional Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Additional-Covers).
+
 **2026-06-17**
 * Added "Appearance-Based Comparison & Rating Apps" to [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#appearance-based-comparison--rating-apps).
 * Clarified guidelines around bonus games in bundles under [Content not allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Content-not-allowed#games-inside-other-games).
