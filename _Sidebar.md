@@ -49,6 +49,8 @@
 * **[Videos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Videos)**
 * **[Screenshots](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Screenshots)**
 * **[Artwork](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork)**
+* **[Additional Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Additional-Covers)**
+* **[Logos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Logos)**
 * **[Storyline](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Storyline)**
 * **[Engine](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Engine)**
 * **[Age Rating](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Age-Rating)**
