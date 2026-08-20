@@ -49,7 +49,7 @@ Localization does not always imply a direct translation of the title. Instead of
 **Example:**
 * [**Yakuza 0**](https://www.igdb.com/games/yakuza-0) is the NA title for ‘_Ryuu ga Gotoku 0: Chikai no Basho_’. The localized title for Yakuza 0 is 龍が如く0 誓いの場所.
 
-* [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂! ! ちょろゴンブレス.
+* [**Miss Kobayashi’s Dragon Maid: Burst Forth!! Choro-gon Breath**](https://www.igdb.com/games/miss-kobayashis-dragon-maid-burst-forth-choro-gon-breath?feature=short) has a ☆ in the title that we would classify as ‘Stylized’. For a Localized Japanese title, we would add the title without it, such as 小林さんちのメイドラゴン炸裂！！ちょろゴンブレス.
 
 We have a section called "Symbols and Roman Letters in Japanese Original Titles" in our guidelines for [Japanese Spelling: Romanization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Japanese-Spelling:-Romanization) that may be useful when adding Japanese Localization.
 
