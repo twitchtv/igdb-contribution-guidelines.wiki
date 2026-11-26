@@ -1,4 +1,4 @@
-There are several ways to write and refer to a company and on IGDB we have decided to track a few of these ways on our company pages. These are fixed alternative names that we currently have decided to go with, but if your desired alternative name is not in the list below, please reach out to us in [discord](https://discord.com/invite/igdb) for a discussion.
+There are several ways to write and refer to a company and on IGDB we have decided to track a few of these ways on our company pages. These are fixed alternative names that we currently have decided to go with, but if your desired alternative name is not in the list below, please reach out to us in [discord](https://discord.gg/igdb) for a discussion.
 
 * **Legal name** - A legal name of a company is the official name under which a business entity is registered. For example: **Square Enix Holdings Co., Ltd.** is the legal name of [Square Enix Holdings](https://www.igdb.com/companies/square-enix-holdings).
 
