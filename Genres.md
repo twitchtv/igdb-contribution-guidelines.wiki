@@ -1,6 +1,6 @@
 A genre is a way of classifying a game based on its gameplay rather than visual or narrative features.
 
-Theme | Definition
+Genre | Definition
 -- | --
 Adventure | Games that are based on storylines with a lot of exploration and discovery, as well as puzzle-solving. May be based on well-known stories or franchises. Can be connected to multiple sub-genres such as ‘text’ and ‘graphics’-based.
 Arcade | Games that are either coin-operated machines found in restaurants and amusement arcades, or games that are heavily influenced by old, retro arcade titles. The majority of arcade games are based heavily on skills.
