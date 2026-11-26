@@ -60,10 +60,6 @@ Sometimes game names don't fall under our guidelines for titles and those can al
 A game can have a multitude of titles, a change that's different enough not to be an alternative spelling.
 * **[Ratchet & Clank: Up Your Arsenal](https://www.igdb.com/games/ratchet-clank-up-your-arsenal)** has **Ratchet & Clank 3** as an alternative title.
 
-## **European title**
-At IGDB we use the North American English title as the main name. Sometimes (and mostly for older games) titles can be different in Europe.
-* **[X-COM: UFO Defense](https://www.igdb.com/games/x-com-ufo-defense)** was called **UFO: Enemy Unknown** in Europe.
-
 ## **Stylized Title**
 We are currently working on changing our guidelines around game titles in order to make the data more consistent and easy to read. A Stylized title is any title (often original) that is represented in a non-naturalistic conventional form. This could mean a title that's **IN ALL CAPS**, a title that includes emoticons 😃　or other unusual characters such as ~, ・ or ☆. If a game has such a title that does not follow IGDB's guidelines, please put the title in the 'Alternative names' section with the label 'Stylized title".
 
