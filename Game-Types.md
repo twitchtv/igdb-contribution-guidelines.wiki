@@ -137,7 +137,7 @@ On IGDB, packs should add something new to the base game and contain enough info
 * Unlocks
 * Cosmetics from in-game stores
 
-New types of packs will be taken into account on an individual basis. If you are unsure whether a specific pack falls under the 'accepted' category, please reach out to us in [Discord](https://discord.com/invite/igdb)!
+New types of packs will be taken into account on an individual basis. If you are unsure whether a specific pack falls under the 'accepted' category, please reach out to us in [Discord](https://discord.gg/igdb)!
 
 ***
 ### Port
