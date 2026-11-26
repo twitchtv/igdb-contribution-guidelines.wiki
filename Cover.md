@@ -92,7 +92,7 @@ Sometimes games are only available as part of a bundle, however in order to prop
 
 Any cover can be edited in order to fit our ‘perfect cover’ standard. Partial editing is also acceptable as long as the new version is an improvement of the old upload. 
 
-If you have any further questions or concerns about contributing covers, please reach out to us on [Discord](https://discord.gg/R39tttj) and we will do our best to help you out.
+If you have any further questions or concerns about contributing covers, please reach out to us on [Discord](discord.com/invite/igdb) and we will do our best to help you out.
 
 ---
 <sup>1</sup> Although our goal is for covers to have no region or platform specific logos, we understand that it’s not always possible, especially for older video games. This is also true for resolution and ratio. In these cases, we may be more lenient with accepting cover contributions that go against the guidelines–after all, a cover is better than no cover. 
