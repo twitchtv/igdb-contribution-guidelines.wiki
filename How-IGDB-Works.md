@@ -20,7 +20,7 @@ Anyone with a Twitch account can contribute by either adding a new entry or edit
 ***
 
 ### Reporting issues
-If you spot malicious content, duplicate entries or any content that’s not supported on IGDB, please send us a message via our **[contact page](https://www.igdb.com/contact)** or **[Discord](https://discord.com/invite/igdb)**. Read more about our content policy **[here](https://www.igdb.com/content-policy)**.
+If you spot malicious content, duplicate entries or any content that’s not supported on IGDB, please send us a message via our **[contact page](https://www.igdb.com/contact)** or **[Discord](https://discord.gg/igdb)**. Read more about our content policy **[here](https://www.igdb.com/content-policy)**.
 
 _We have a channel in Discord specifically for reporting about duplicate entries!_
 
