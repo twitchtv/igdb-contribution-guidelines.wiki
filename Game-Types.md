@@ -52,7 +52,8 @@ An episode (typically of shorter length), is released as an installment to conti
 
 **Examples:**
 
-* [The Walking Dead: Episode 1 - A New Day](https://www.igdb.com/games/the-walking-dead-episode-1-a-new-day)
+* [The Walking Dead: Season One - Episode 1: A New Day
+](https://www.igdb.com/games/the-walking-dead-season-one-episode-1-a-new-day)
 * [Life Is Strange 2: Episode 4 - Faith](https://www.igdb.com/games/life-is-strange-2-episode-4-faith)
 
 ***
