@@ -16,7 +16,7 @@ If a game violates our content policy, it will be accepted in a restricted form 
 Some erotic titles may have two versions: an adult and a SFW version. If the game with adult content violates our guidelines, the version without the erotic content (demos/trial versions not included) should be added as a port of the original.
 
 ### Cover
-A cover can not contain full nudity or explicit sexual content. Characters with minimal clothing are fine as long as there isn't any nudity. It has to be safe for work (SFW). If you can't find a SFW cover, you can make a simple cover using the logo. If you are having trouble, feel free to reach out in the database channel on **[Discord](https://discord.com/invite/igdb)** for help.
+A cover can not contain full nudity or explicit sexual content. Characters with minimal clothing are fine as long as there isn't any nudity. It has to be safe for work (SFW). If you can't find a SFW cover, you can make a simple cover using the logo. If you are having trouble, feel free to reach out in the database channel on **[Discord](https://discord.gg/igdb)** for help.
 
 ### Screenshots
 Screenshots will not be allowed if they contain nudity or sexual acts. Even if the screenshot contains filtered nudity by using black bars or blurry effects, these will still not be accepted.
