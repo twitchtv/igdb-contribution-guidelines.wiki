@@ -8,6 +8,6 @@ If this is your first time here, we strongly recommend you to read our guideline
 
 ***
 
-Please join our [**Discord**](https://discord.com/invite/igdb) if you have any questions, concerns, or need assistance with anything related to IGDB! 
+Please join our [**Discord**](https://discord.gg/igdb) if you have any questions, concerns, or need assistance with anything related to IGDB! 
 
 ![IGDB Logo](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/logo.png?raw=true) 
