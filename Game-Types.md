@@ -131,7 +131,7 @@ On IGDB, packs should add something new to the base game and contain enough info
 * Textures and presets
 * Wallpapers
 * Power, booster, starter, time saver, early access packs
-* Supporter packs 
+* Supporter packs that only give support (a donation, a thank-you or a badge)
 * Token, coins, chest, orb packs
 * Digital goodies 
 * Upgrade packs
