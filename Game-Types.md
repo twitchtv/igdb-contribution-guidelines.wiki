@@ -138,6 +138,7 @@ On IGDB, packs should add something new to the base game and contain enough info
 * Unlocks
 * Cosmetics from in-game stores
 
+Supporter packs are judged by what is inside. A pack with only music or art would not be accepted, the same as a soundtrack or artbook. A pack with an in-game item (such as a skin, outfit or weapon) is allowed as a Pack/Addon.
 New types of packs will be taken into account on an individual basis. If you are unsure whether a specific pack falls under the 'accepted' category, please reach out to us in [Discord](https://discord.gg/igdb)!
 
 ***
