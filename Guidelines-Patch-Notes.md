@@ -4,6 +4,9 @@ This page contains information about updated and improved contribution guideline
 
 ## [2026]
 
+**2026-11-30**
+* Added guidelines for [reformatting an existing cover to 3:4](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover#reformatting-an-existing-cover-to-34): cropping is preferred, side padding is not accepted, and top/bottom padding, stretching and transparent backgrounds have limits.
+
 **2026-07-15**
 * Updated our guidelines around [Artwork](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork), [Logos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Logos) and [Additional Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Additional-Covers).
 

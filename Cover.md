@@ -46,6 +46,21 @@ When choosing which cover to use for a game, please follow the priority order be
 * **Region:** Prefer the US/NA official artwork when available. If no US/NA artwork exists, any official artwork is acceptable. Keep this in mind when creating your own cover.
 * **Digital vs physical:** Prefer the digital cover over the physical cover when both are available.
 
+### Reformatting an existing cover to 3:4
+
+If you can find official 3:4 art for the game, for example a storefront's portrait capsule or box art, upload that instead of reworking the current cover. If none exists:
+
+**Crop it whenever you can.** Cropping is the preferred way to get a cover to 3:4: it keeps the original art undistorted and adds nothing to it. A crop works as long as the game's title or logo stays whole and readable, and the main art isn't cut off.
+
+If a crop would cut into the title or the main art, here's what we accept instead:
+
+- **Adding bars or a blurred fill to the left and right: not accepted.** This includes upscaling a small cover and then filling the sides. A cover that's too tall and narrow for 3:4 should be cropped, or left as it is.
+- **Adding bars or a blurred fill above and below: accepted only when the original image is landscape (wider than tall).** A landscape image sometimes can't be cropped to 3:4 without causing other issues, so filling the top and bottom is sometimes the better option. A square or near-portrait original should be cropped.
+- **Stretching or squashing the image: only very slight changes are accepted.** If the logo, text or characters look visibly stretched or squashed, crop instead.
+- **Logos or art on a transparent background:** a solid background color that suits the art is best, and a blurred fill is fine. Please don't leave it transparent.
+
+A rework has to be an improvement on what's already there. When in doubt, leave the current cover in place.
+
 
 ### Visual Example
 ![](https://github.com/twitchtv/igdb-contribution-guidelines/blob/main/images/cover_example.jpg?raw=true)
@@ -90,9 +105,9 @@ Sometimes games are only available as part of a bundle, however in order to prop
 
 ***
 
-Any cover can be edited in order to fit our ‘perfect cover’ standard. Partial editing is also acceptable as long as the new version is an improvement of the old upload. 
+Any cover can be edited in order to fit our ‘perfect cover’ standard. Partial editing is also acceptable as long as the new version is an improvement of the old upload. See [Reformatting an existing cover to 3:4](#reformatting-an-existing-cover-to-34) for which edits count as an improvement.
 
 If you have any further questions or concerns about contributing covers, please reach out to us on [Discord](https://discord.gg/igdb) and we will do our best to help you out.
 
 ---
-<sup>1</sup> Although our goal is for covers to have no region or platform specific logos, we understand that it’s not always possible, especially for older video games. This is also true for resolution and ratio. In these cases, we may be more lenient with accepting cover contributions that go against the guidelines–after all, a cover is better than no cover. 
+<sup>1</sup> Although our goal is for covers to have no region or platform specific logos, we understand that it’s not always possible, especially for older video games. This is also true for resolution and ratio. In these cases, we may be more lenient with accepting cover contributions that go against the guidelines–after all, a cover is better than no cover. This leniency is about accepting an imperfect cover when it's the only one, not about reformatting an acceptable cover into 3:4. 
