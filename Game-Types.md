@@ -113,7 +113,7 @@ While DLCs and Expansions primarily focus on expanding the gameplay with additio
 
 On IGDB, packs should add something new to the base game and contain enough information and media to warrant its own game page.
 
-**Note:** When adding a description for an entry with the pack game type, you can include a list of items that are part of that pack (just like we do with Editions and Bundles). 
+**Note:** When adding a description for an entry with the pack game type, you can include a list of items that are part of that pack (just like we do with Editions, Bundles, DLCs and Mods). 
 
 **Packs that are allowed:**
 * Cosmetics
