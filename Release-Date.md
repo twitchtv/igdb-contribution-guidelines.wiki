@@ -1,6 +1,6 @@
 ## Release Date
 A release date is the date that a game becomes playable for the very first time to the general public (according to platform and regions).
-We’ll always go with the earliest date first, (for example beta, early access or game preview), as long as they’re playable by everyone.
+We’ll always go with the earliest date first, as long as anyone can play them (open betas, public playtests and early access count; closed and invite-only tests don't).
 
 _If a game is available to the general public, it should be possible for consumers to rate and review it._
 
@@ -29,7 +29,7 @@ The release date can be found from official channels such as the publisher’s o
 Prior to its full release, a game often has more than one status during the development. These statuses typically have varying dates depending on when the game's information is accessible to the general public. We are able to track the progress of various statuses via our release dates. The definitions for each status are listed below: 
 
 ### Alpha
-This date should be when the game was released in its alpha status to a limited public. When a game is in this status, it is playable but generally lacks a lot of features.
+This date should be when the game was first playable by the public in its alpha status. When a game is in this status, it is playable but generally lacks a lot of features.
 
 ### Beta
 This date should be when the game was released in Beta, meaning it is still in the early phases but has gotten further along than Alpha. Though it generally would have bugs and features that are not fully developed.
