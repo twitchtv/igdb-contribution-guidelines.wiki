@@ -20,9 +20,8 @@ Anyone with a Twitch account can contribute by either adding a new entry or edit
 ***
 
 ### Reporting issues
-If you spot malicious content, duplicate entries or any content that’s not supported on IGDB, please send us a message via our **[contact page](https://www.igdb.com/contact)** or **[Discord](https://discord.gg/igdb)**. Read more about our content policy **[here](https://www.igdb.com/content-policy)**.
+If you spot malicious content, duplicate entries or any content that’s not supported on IGDB, please file a report via the [report button](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report) 
 
-_We have a channel in Discord specifically for reporting about duplicate entries!_
 
 ### Tips for contributions
 There are a lot of games out there and sometimes it can be tricky to find what to edit or where to find the right source of information. These tips can help you along the way:
