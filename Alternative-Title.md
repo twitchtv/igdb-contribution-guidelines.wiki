@@ -61,7 +61,7 @@ A game can have a multitude of titles, a change that's different enough not to b
 * **[Ratchet & Clank: Up Your Arsenal](https://www.igdb.com/games/ratchet-clank-up-your-arsenal)** has **Ratchet & Clank 3** as an alternative title.
 
 ## **Stylized Title**
-We are currently working on changing our guidelines around game titles in order to make the data more consistent and easy to read. A Stylized title is any title (often original) that is represented in a non-naturalistic conventional form. This could mean a title that's **IN ALL CAPS**, a title that includes emoticons 😃　or other unusual characters such as ~, ・ or ☆. If a game has such a title that does not follow IGDB's guidelines, please put the title in the 'Alternative names' section with the label 'Stylized title".
+A Stylized title is any title (often original) that is represented in a non-naturalistic conventional form. This could mean a title that's **IN ALL CAPS**, a title that includes emoticons 😃　or other unusual characters such as ~, ・ or ☆. If a game has such a title that does not follow IGDB's guidelines, please put the title in the 'Alternative names' section with the label 'Stylized title".
 
 
 **Examples:**
