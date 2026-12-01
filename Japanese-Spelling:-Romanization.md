@@ -4,7 +4,7 @@ The Japanese language is a complex language with different variations when it co
 * **Kanji**
 * **Romaji**
 
-Since IGDB’s main page is in English, we should focus on giving all Japanese titles a romanized version, with their hiragana/kanji titles as alternative names. This is to make it easier for users who do not know the language.
+Since IGDB’s main page is in English, we should focus on giving all Japanese titles a romanized version, with their kanji/kana titles added in the Localization tab. This is to make it easier for users who do not know the language.
 
 With a romanized version, we mean the original title written in Non-Japanese letters. Please do not use unofficial/fan translated titles. Those titles can be added under "_Alternative Titles_".
 
