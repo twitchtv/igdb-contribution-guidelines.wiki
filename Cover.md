@@ -43,7 +43,7 @@ When choosing which cover to use for a game, please follow the priority order be
 
 #### Regional & Format Preferences
 
-* **Region:** Prefer the US/NA official artwork when available. If no US/NA artwork exists, any official artwork is acceptable. Keep this in mind when creating your own cover.
+* **Region:** Prefer the US/NA official artwork when available. If no US/NA artwork exists, any official artwork is acceptable. Keep this in mind when creating your own cover. Only use official art and the official logo. Don't draw on or change the artwork itself, as that counts as fanart (see [Artwork](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork)).
 * **Digital vs physical:** Prefer the digital cover over the physical cover when both are available.
 
 ### Reformatting an existing cover to 3:4
