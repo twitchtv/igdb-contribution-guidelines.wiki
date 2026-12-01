@@ -34,8 +34,8 @@ This date should be when the game was first playable by the public in its alpha 
 ### Beta
 This date should be when the game was released in Beta, meaning it is still in the early phases but has gotten further along than Alpha. Though it generally would have bugs and features that are not fully developed.
 
-### Canceled
-This date should be the date the game’s development was canceled. Read more about what makes a canceled game [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status). 
+### Cancelled
+This date should be the date the game’s development was cancelled. Read more about what makes a cancelled game [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status). 
 
 ### Early Access
 This date reflects when the game was publicly released. Usually a game in Early Access is incomplete in its features but playable. This stage can run in parallel with the Alpha and Beta stages.
@@ -90,7 +90,7 @@ You can leave this field empty if you're unsure about the status of a release da
 _**Note:**_ Leaving the release date field blank will default to TBA (To Be Announced).
 
 Please be aware that our general tab’s status field differs from the status by release dates.
-The the status in general shows information around the present state of the game (**example:** Game A is currently in Early Access, previously released as an open beta). This section can also show information on games that have been canceled across all platforms. For status by release dates, the status is specifically around a date for a platform and not for the entire game.
+The the status in general shows information around the present state of the game (**example:** Game A is currently in Early Access, previously released as an open beta). This section can also show information on games that have been cancelled across all platforms. For status by release dates, the status is specifically around a date for a platform and not for the entire game.
 
 Additionally, we can track multiple dates with different statuses on any particular platform, so please do not remove existing dates when a game changes status. As an example, when an early access game gets a full release, we want to track both the early access release date and full release date.
 
