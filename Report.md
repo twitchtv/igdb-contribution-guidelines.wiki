@@ -21,7 +21,7 @@ If you find a duplicated page of a company, please report it in the same way as 
 This type of report would be appropriate if you find an entry on IGDB that isn’t a game. These could be entries such as, but not limited to: physical pinball machines, artbooks, non-gaming software and/or apps. 
 Please make sure that you check out [our guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Non%E2%80%90Game-Software) on this. 
 
-For **companies**, this type of report would be appropriate if there is a company page not directly affiliated with the gaming industry, or never having worked on games, or not planning on releasing any games.
+For **companies**, this type of report would be appropriate if the company has no connection to games at all: it has not worked on any games, is not the parent or holding company of a games company, and is not working on a game.
 
 ## Violates Policies
 This type of report would be appropriate if you find a game that violates our [content policy](https://www.igdb.com/content-policy).
