@@ -1,7 +1,7 @@
 Here you can assign a status to a game, e.g. if it has been cancelled or if an MMO game is no longer available. You can consult the game’s official website to verify a game’s status.
 
 ### Empty:
-Default option. If no other status fits the game, leave this blank. A released game should always have this field empty.
+Default option. If no other status fits the game, leave this blank. A released game that is still available should have this field empty. Use **Offline** or **Delisted** for released games that are no longer available.
 
 ***
 ### ALPHA:
