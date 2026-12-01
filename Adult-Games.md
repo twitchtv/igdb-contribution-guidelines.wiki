@@ -8,7 +8,7 @@ If a game violates our content policy, it will be accepted in a restricted form 
 * Erotic games that contain rape or other sexual violence
 * Sexual content including minors (ie. lolicon/shotacon)
 * Incest (Blood and Non-Blood)
-* Erotic games that aren’t properly tagged (see Keywords section below)
+* Erotic games that aren’t properly tagged (see Themes section below)
 * We may also reject covers and/or screenshots that we deem to be too sexually suggestive
 
 ### Safe for Work Versions
