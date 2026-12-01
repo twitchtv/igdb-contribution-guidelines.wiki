@@ -43,7 +43,7 @@ This date reflects when the game was publicly released. Usually a game in Early 
 ### Advanced Access
 This date reflects the availability of the game to players that have pre-ordered or purchased a specific edition.  This date should be added to the parent game of editions.  The edition itself should have a full release date matching the advanced access date.  
 
-For example, Starfield had an advanced access release if you preordered the premium edition.  In this case Starfield would have an advanced access release of Sept. 1, 2023 and a full release of Sept. 6, 2023.  The premium edition would have a full release date of Sept. 1, 2024.
+For example, Starfield had an advanced access release if you preordered the premium edition.  In this case Starfield would have an advanced access release of Sept. 1, 2023 and a full release of Sept. 6, 2023.  The premium edition would have a full release date of Sept. 1, 2023.
 
 ⚠️ Advanced Access is not the same as Early Access.  Please make sure when you are adding an Advanced Access release that it follows along with our guidelines.
 
