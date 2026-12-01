@@ -10,7 +10,7 @@ Similar to Japanese, since IGDB’s main page is in English, we focus on giving 
 
 Romanized Chinese titles should follow IGDB guidelines (see[ Titles](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title) for more information) and specific Stylized titles should be added as _Alternative Titles_.
  
-Titles for localized data in Chinese should be in Hanzi (either Traditional or Simplified), with stylization (such as ☆ and ～ ) excluded and romanization (Pinyin) added as an alternative title. Click here for[ more information](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization) on localization guidelines.
+Chinese titles should be added under Alternative Titles (Chinese title - Simplified or Traditional) in Hanzi, with stylization (such as ☆ and ～ ) excluded and romanization (Pinyin) added as an "alternative title". Click here for[ more information](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization) on localization guidelines.
 
 ## Pinyin
 Sometimes Chinese video games end up in the West with another title, often in English. The English name should always be the main title in this case.
