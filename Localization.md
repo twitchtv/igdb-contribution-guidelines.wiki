@@ -59,7 +59,6 @@ We have a section called "Symbols and Roman Letters in Japanese Original Titles"
 
 * [**Nexus: The Kingdom of the Winds**](https://www.igdb.com/games/nexus-the-kingdom-of-the-winds) was released in Korea as 바람의 나라.
 
-**Note**: _We are currently working on guidelines for Korean spelling in Romanization._
 
 ### Europe
 
