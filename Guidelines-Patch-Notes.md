@@ -4,8 +4,15 @@ This page contains information about updated and improved contribution guideline
 
 ## [2026]
 
+**2026-12-01**
+* Clarified on [Release Date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date) which early releases count: open betas, public playtests and early access count, closed and invite-only tests don't.
+* Clarified on [Status](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Status) that a released game that is still available has no status, and that Offline or Delisted are used for released games that are no longer available.
+* Updated [Chinese Localization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Chinese-Localization#chinese-editions) with Chinese edition examples and removed leftover Japanese references.
+* Removed outdated "work in progress" notes from [Alternative Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Title) and [Localization](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization).
+
 **2026-11-30**
 * Added guidelines for [reformatting an existing cover to 3:4](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Cover#reformatting-an-existing-cover-to-34): cropping is preferred, side padding is not accepted, and top/bottom padding, stretching and transparent backgrounds have limits.
+* Clarified supporter packs on [Game Types](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#packaddon): packs that only give support are not allowed, packs with an in-game item are allowed as a Pack/Addon.
 
 **2026-07-15**
 * Updated our guidelines around [Artwork](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork), [Logos](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Logos) and [Additional Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Additional-Covers).
