@@ -38,7 +38,7 @@ It's always good to have some kind of knowledge when adding romanization for a C
 
 
 ## Symbols and Roman Letters in Chinese Original Titles
-Chinese Pinyin should always be spelt with their tone markers to make it easier identifying the words used. The 5 tones are:
+Chinese Pinyin should always be spelt with their tone markers to make it easier identifying the words used. We keep tone marks because many Chinese words are spelled the same without them, for example mā (mother) and mǎ (horse). This is different from Japanese, where we leave out macrons. The 5 tones are:
 * Macron ⟨ ˉ ⟩
 * Acute accent ⟨ ˊ ⟩
 * Caron ⟨ ˇ ⟩
