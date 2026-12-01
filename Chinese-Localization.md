@@ -81,7 +81,7 @@ If symbols are following roman letters/numbers in the Chinese title, please use 
 * Sāiěrdá Chuánshuō: Kuàngyě zhī xīー _Incorrect_
 
 
-These rules apply to "Chinese - Simplified/Traditional” under "Alternative Titles" for any Japanese game. However, for the top title for the game, please refer to IGDB's[ Title guidelines.](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
+These rules apply to "Chinese - Simplified/Traditional” under "Alternative Titles" for any Chinese game. However, for the top title for the game, please refer to IGDB's[ Title guidelines.](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title)
 Regarding spaces before/after tildes (or other symbols) in romanized titles, please mimic the original title.
 
 ***
@@ -90,12 +90,11 @@ Editions limited to China (i.e. Editions and Collections that don't reach the We
 
 
 ### Examples:
-* [Hyrule Warriors: Treasure Box](https://www.igdb.com/games/hyrule-warriors-treasure-box) (Japanese name: Zelda Musou Treasure Box)
-* [Blue Reflection: Second Light - Special Collection Box](https://www.igdb.com/games/blue-reflection-second-light-special-collection-box) (Japanese name: Blue Reflection Tie - Special Collection Box)
-* [Keiken Zero na Classmate: Premium Edition](https://www.igdb.com/games/keiken-zero-na-classmate-premium-edition) (Japanese name: Keiken Zero na Classmate: Premium Edition)
+* [Olympia Soirée: Limited Edition](https://www.igdb.com/games/olympia-soiree-limited-edition) (Chinese name: Olympia de Wǎnyàn: Xiàndìng Bǎn)
+* [Atelier Ryza: Ever Darkness & the Secret Hideout - Limited Edition](https://www.igdb.com/games/atelier-ryza-ever-darkness-and-the-secret-hideout-limited-edition) (Chinese name: Ryza de Liànjīn Gōngfáng: Cháng'àn Nǚwáng yǔ Mìmì Cángshēnchù - Tèdiǎn Bǎn)
+* [Opus: Echo of Starsong - Full Bloom Edition](https://www.igdb.com/games/opus-echo-of-starsong-full-bloom-edition) (Chinese name: Opus: Lóngmài Chánggē - Zuìzhōng Bǎn)
 
-
-If a game has a title with symbols in it, such as ♡/★/△/ etc. put that name under “Stylized Title” under alternative titles. This goes for most unique Japanese symbols that aren’t used in game titles elsewhere, such as ～ and ー. 
+If a game has a title with symbols in it, such as ♡/★/△/ etc. put that name under “Stylized Title” under alternative titles. This goes for most symbols that aren’t used in game titles elsewhere, such as ～ and ー. 
 
 **Example:**
 
