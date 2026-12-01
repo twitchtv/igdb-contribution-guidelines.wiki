@@ -34,7 +34,7 @@ This page contains information about updated and improved contribution guideline
 * Clarified language around [games that violate our content policy](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#games-that-violate-our-content-policy) to be less ambiguous.
 
 **2026-02-02**
-* Expanded on artwork guidelines for [Alternative Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork)
+* Expanded on artwork guidelines for [Alternative Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Additional-Covers)
 
 **2026-01-19**
 * Added guidelines for [Alternative Company Names](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Alternative-Names)
