@@ -1,6 +1,9 @@
 _Age ratings are a way to ensure that entertainment content, such as games, and mobile apps, are clearly labeled with a minimum age recommendation based on the content. There are numerous organizations that rate games in various regions._
 
-**Please note that we only accept official ratings**. This means that the rating must come from one of the sources listed below and should not be decided by a development studio or publisher. If no other rating exists, we will accept IARC (International Age Rating Coalition). If a game has received multiple ratings, we will go with ESRB (and other ratings such as PEGI/CERO, etc.) over IARC, even if the rating were to differ.
+**Please note that we only accept official ratings**. This means that the rating must come from one of the sources listed below and should not be decided by a development studio or publisher.
+
+IGDB does not support IARC (International Age Rating Coalition) as a rating of its own. IARC ratings, for example on Google Play or the Nintendo eShop, are given on behalf of the local rating boards. If a game has an IARC rating, add it as the matching board's rating (ESRB, PEGI, USK, ClassInd, ACB and so on), but **only** for the regions where the game has been released. If the board itself has given the game a different rating, use the board's rating. 
+
 ***
 
 ### ESRB (North American Standard)
