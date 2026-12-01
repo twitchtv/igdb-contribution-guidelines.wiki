@@ -2,7 +2,8 @@ With IGDB being the most comprehensive video game database, we want to ensure th
 
 **For guidelines regarding localized covers, visit our** [Localization guidelines](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Localization).
 
-**Additional cover types go into Artworks. You can find guidelines on our other cover types over** [here](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Artwork).
+
+**Additional cover types (alternative, historical and square) have their own guidelines on the [Additional Covers](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Additional-Covers) page**
 
 Before contributing with a cover we ask you to review the guidelines below:
  
