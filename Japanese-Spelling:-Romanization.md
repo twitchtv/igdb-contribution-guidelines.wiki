@@ -47,7 +47,7 @@ The “bar” is not needed in the first title so in this case the original file
 
 _When it comes to particles, these versions are preferred:_
 * を should be spelled wo and not o.
-* は should be spelled ha and not wa.
+* は should be spelled ha and not wa. This is an IGDB rule. Most romanization systems write the particle は as "wa", but on IGDB we always use "ha".
 * しゅ should be spelled shu and not syu.
 * へ should be he and not e.
 
