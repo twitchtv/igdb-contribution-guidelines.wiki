@@ -28,4 +28,4 @@ This type of report would be appropriate if you find a game that violates our [c
 
 This could be games that involve gambling with real money, or games that have been created with stolen assets. These games will be removed from IGDB. For more examples of games not allowed on IGDB, please refer to our [content policy](https://www.igdb.com/content-policy).
 
-Adult games that violate our content policy, such as games that promote or encourage sexual violence, should also be reported. These are not removed, but are kept in a restricted form with only a title and release date. See [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#restricted-types-of-adult-games) for more information.
+Adult games that violate our content policy, such as games that promote or encourage sexual violence, should also be reported. These are not removed, but are kept in a restricted form with only a title, alternative title and release date. See [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games#restricted-types-of-adult-games) for more information.
