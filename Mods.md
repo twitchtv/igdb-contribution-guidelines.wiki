@@ -12,7 +12,6 @@ _Linking to big, reliable sources such as [Moddb](http://www.moddb.com) is OK._
 * **[The Yoshi Garden](https://www.igdb.com/games/the-yoshi-garden)**
 * **[Mario & Luigi: Kola Kingdom Quest](https://www.igdb.com/games/mario-and-luigi-kola-kingdom-quest)**
 
-**Example of a mod that is not allowed:**
-* **[Blood Moon: Manhunt](https://www.moddb.com/mods/blood-moon-manhunt)**
-* **[Webbed Suit (Classic) - Movie Accuracy](https://www.nexusmods.com/marvelsspidermanremastered/mods/1395)**
-* **Upscaled 4k Textures**
+**Example of mods that are not allowed:**
+* Mods that are not finished (alpha, beta or early access)
+* Mods only available from illegal download sources
