@@ -39,7 +39,7 @@ Note: We would still consider a game ‘cancelled’ if the development reached 
 
 ***
 ### [Rumored](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-%26-Unannounced/):
-The game has been rumored or leaked by multiple media sources. This tends to happen around big events such as E3 or through job postings by a developer/publisher. Typically only a title will exist for these games.
+The game has been reported or leaked by multiple media sources, but has not been officially announced. Leaks often come from job listings, ratings board entries, store databases or trademark filings. A single article or social media post is not enough. Rumored games usually have little information beyond a title.
 
 ***
 ### Delisted:
