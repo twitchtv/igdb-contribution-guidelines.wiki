@@ -1,5 +1,8 @@
 On IGDB, an edition is a release of a game with some extra physical or digital goodies included, but no changes made to the base game. Some examples of extras include artbooks, soundtracks, steelbook cases, as well as DLCs or even advanced access to the game ahead of general release.
 
+If an edition includes DLCs, expansions or packs that have their own pages on IGDB, set its game type to Bundle and add those items as bundled games. It is still added as an edition of the main game.
+
+
 **Examples of releases we track as editions:**
 
 * [The Legend of Zelda: Breath of the Wild - Limited Edition](https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild-limited-edition)
