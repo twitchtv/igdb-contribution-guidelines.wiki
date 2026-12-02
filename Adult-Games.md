@@ -2,7 +2,7 @@ We allow adult games on IGDB as long as they abide by the following guidelines.
 
 ## **Restricted Types of Adult Games**
 
-If a game violates our content policy, it will be accepted in a restricted form on IGDB. Only a title and release date will be allowed, and the keyword “digb” will be added to track that the game violates our policy. Attempts to add additional information to these pages will be rejected, and repeated attempts will result in a ban.
+If a game violates our content policy, it will be accepted in a restricted form on IGDB. Only a title, alternative title, and release date will be allowed, and the keyword “digb” will be added to track that the game violates our policy. Attempts to add additional information to these pages will be rejected, and repeated attempts will result in a ban.
 
 ### Games that violate our [content policy](https://www.igdb.com/content-policy).
 * Erotic games that contain rape or other sexual violence
@@ -12,8 +12,7 @@ If a game violates our content policy, it will be accepted in a restricted form 
 * We may also reject covers and/or screenshots that we deem to be too sexually suggestive
 
 ### Safe for Work Versions
-
-Some erotic titles may have two versions: an adult and a SFW version. If the game with adult content violates our guidelines, the version without the erotic content (demos/trial versions not included) should be added as a port of the original.
+Some erotic titles have two versions: an adult version and a safe-for-work (SFW) version. The SFW version (demos and trial versions not included) should be added as a port of the adult version, whether or not the adult version breaks our guidelines. The only exception is when the SFW version came out first and the adult version was released later. In that case, the SFW version is the main game and the adult version is added as a port of it.
 
 ### Cover
 A cover can not contain full nudity or explicit sexual content. Characters with minimal clothing are fine as long as there isn't any nudity. It has to be safe for work (SFW). If you can't find a SFW cover, you can make a simple cover using the logo. If you are having trouble, feel free to reach out in the database channel on **[Discord](https://discord.gg/igdb)** for help.
