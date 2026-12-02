@@ -1,4 +1,4 @@
-It's important to be careful when adding a rumored/unannounced game to IGDB as there can be a risk for faulty data. Please do not add a game just because you believe that there will be one. There must be some kind of hint from either the media or directly from the game studio/publishers themselves. If you're adding a rumored game, make sure to add that status.
+It's important to be careful when adding a rumored/unannounced game to IGDB as there can be a risk for faulty data. Please do not add a game just because you believe that there will be one. The game must have been rumored or leaked by multiple media sources. A single article or social media post is not enough. If you're adding a rumored game, make sure to add that status.
 
 **Example of a rumored game that is allowed:**
 * **[Half-Life 3](https://www.igdb.com/games/half-life-3)** got accepted to the data as it had multiple articles written about it and even some concept art.
