@@ -9,6 +9,9 @@ If an edition includes DLCs, expansions or packs that have their own pages on IG
 * [Dragon Ball: Sparking! Zero - Ultimate Edition](https://www.igdb.com/games/dragon-ball-sparking-zero-ultimate-edition)
 * [Undertale: Collector’s Edition](https://www.igdb.com/games/undertale-collectors-edition)
 * [Starfield: Premium Edition](https://www.igdb.com/games/starfield-premium-edition)
+* [The Witcher 3: Wild Hunt - Game of the Year Edition](https://www.igdb.com/games/the-witcher-3-wild-hunt-game-of-the-year-edition) 
+* [The Witcher 3: Wild Hunt - Collector's Edition](https://www.igdb.com/games/the-witcher-3-wild-hunt-collectors-edition) 
+
 
 Updated releases with improved visuals or expanded gameplay that would be tracked as remasters, remakes, ports, or expanded games would not be tracked as editions, regardless of “edition” being present in the title. A common example would be “Enhanced Edition” releases
 
