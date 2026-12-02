@@ -3,6 +3,17 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2026]
+**2026-12-02**
+* Updated [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games) and [Visual Novels](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Visual-Novels) to note that the safe-for-work version of an adult game is added as a port of the adult version.
+* Updated [Report](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report#violates-policies) to clarify that games violating our content policy are removed, while adult games are kept in a restricted form.
+* Updated [Edition](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Edition) and [Bundle](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Game-Types#bundle) guidelines to note that editions with DLCs or packs are added as bundles.
+* Updated [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods) guidelines to allow visual mods, recompilations and decompilations.
+* Updated [Browser Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Browser-Games) guidelines to allow games in Alpha, Beta and Early Access.
+* Updated [Companies Allowed](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Companies-Allowed) to include parent and holding companies, and studios working on their first game.
+* Updated [Rumored & Unannounced](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Rumored-%26-Unannounced) to note that a rumored game needs multiple media sources.
+* Updated [Description](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Description) to allow content lists for Bundles and DLCs.
+* Added user levels to the [How IGDB Works](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/How-IGDB-Works#user-levels) page.
+* Updated the [FAQ](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/FAQ) to explain how voting on change groups works.
 
 **2026-12-01**
 * Clarified on [Release Date](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Release-Date) which early releases count: open betas, public playtests and early access count, closed and invite-only tests don't.
