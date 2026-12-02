@@ -1,4 +1,5 @@
-Mods are allowed on IGDB as long as they follow our guidelines. We do not allow mods that only change graphics or the UI. For a mod to be listed on IGDB, it must be one that alters gameplay significantly. Being listed on modDB or NexusMods is not a sufficient reason to be included in the database.
+Mods are allowed on IGDB as long as they follow our guidelines. A mod is a change made by a player of a video game that changes how the game looks or behaves. Mods can range from small tweaks to complete overhauls. Being listed on ModDB or NexusMods alone is not a reason to add a mod; it still has to follow the rest of this page.
+
 
 When submitting a mod, make sure it’s one that has seen a full release. We do not allow mods that aren’t complete. Except for marking the game as a “mod” under type and that way linking it to the official game, please do not add the series/franchise to your contribution. Also, do not add links that go to illegal download sources as we do not allow these types of links on IGDB.
 
