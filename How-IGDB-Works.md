@@ -35,3 +35,12 @@ For each contribution  made users earn a certain amount of Karma Points. Current
 **Example:** If you add 2 screenshots, you’ll receive 2 Karma Points. Adding 1 screenshot and 1 release date will give you the same amount of points. 
 
 By gaining Karma, you as a user have the choice to climb the contribution leaderboard and at the same time increase your trust factor.
+
+***
+
+### User levels
+**Admins:** the IGDB team. Admins review contributions and handle reports.
+
+**Keepers:** trusted community members, recognised by a blue key icon. Keepers are hand-picked by the team, help review contributions and can add artwork and [events](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Events).
+
+**Verified users:** developers and publishers, recognised by a blue verified badge. Their contributions get priority in the queue, and they can add artwork. To get verified, email [verification@igdb.com](mailto:verification@igdb.com) from your company's domain with links to your website, your IGDB account, and your game and company pages on IGDB.
