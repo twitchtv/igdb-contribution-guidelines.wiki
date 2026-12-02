@@ -95,9 +95,9 @@ A fork is when a developer makes a copy of other open source games and starts in
 ***
 ### Mod
 
-A mod or “modification” is when a player or fan makes an alteration of a video game that changes how the game looks or behaves. Mods can range from small tweaks to complete overhauls and can extend the replay value of the game. 
+A mod or “modification” is when a player or fan makes an alteration of a video game that changes how the game looks or behaves. 
 
-_*If you are unsure if the mod you are adding is acceptable, please refer back to this._
+_If you are unsure if the mod you are adding is allowed, see [Mods](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Mods)._
 
 **Examples:**
 
