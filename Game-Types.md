@@ -23,7 +23,7 @@ To be considered a bundle, the games inside should meet the following requiremen
   * [UFO 50](https://www.igdb.com/games/ufo-50) is sold as a collection of 50 games and is tracked as a bundle.
   * [Animal Crossing](https://www.igdb.com/games/animal-crossing) has bonus NES games present, but these are not the main focus of the game and would not warrant tracking Animal Crossing as a bundle.
 
-**Please note that a bundle should be games only. A set that comes with a game, a soundtrack, a figure etc should be marked as an edition and not as a bundle.**
+A bundle can contain games, DLCs, expansions and packs that have their own pages on IGDB. A release that adds only extras we don't track on their own page (such as a soundtrack, artbook or figure) should be marked as an edition and not as a bundle.
 
 Sometimes stores create their own un-official physical bundles by combining series or franchises, making unique bundles for sale events, and so on. These bundles will be validated on a case-by-case basis. Please keep this in mind when adding bundles to IGDB.
 
@@ -61,7 +61,7 @@ An episode (typically of shorter length), is released as an installment to conti
 
 An expanded Game is usually a re-release with additional content added to it. The main game mostly stays the same, but could get increased gameplay in the shape of alternative endings, additional characters, added quests etc. An expanded game can also be referred to as an “_**enhanced game**_”.
 
-Also note that an expanded game should come with multiple updates at once and it should include content that can't be bought or downloaded outside of that version. If a game comes with downloadable DLCs, it should probably be a bundle rather than an Expanded Game. Also make sure to not confuse Expanded game with ports. 
+Also note that an expanded game should come with multiple updates at once and it should include content that can't be bought or downloaded outside of that version. If a game comes with DLCs that can also be bought on their own, it should be a bundle rather than an Expanded Game. Also make sure to not confuse Expanded game with ports. 
 
 Persona 5 Royal is a perfect example of an Expanded Game. The main game stayed the same, but they added multiple things such as more gameplay, new characters, new places and a big expanded story that can't be found in a DLC or expansion.
 
