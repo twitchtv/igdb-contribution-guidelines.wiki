@@ -11,7 +11,7 @@ Your contribution will be reviewed based on an internal priority system. You wil
 * Who contributed to the change group (Admins/Keepers)
 * Association with an Event page within a 30 day window
 * Association with a release date within a 30 day window.  This is something that anyone can add that will directly influence the priority score.
-* Votes on your change group.  This is something that anyone can do to directly influence the priority score.
+* Votes on your change group. Any logged-in user can vote for a pending change group by opening it and clicking the vote button. More votes raise its priority.
 * Verification.  This is reserved for publishers and developers who have had their account verified.  The priority score will only be influenced by the games that your company is associated with.
 
 ℹ️ We usually do not review any contributions during the weekends and holidays. If you contribute anything during that time, please take into consideration that it may take longer to have your entry validated.
