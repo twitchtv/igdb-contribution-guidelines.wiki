@@ -1,4 +1,4 @@
-Events is a data point that is contributable by Admins and Keepers only.  We do our best to cover all events that we support.  Depending on the size of the event, it will be covered live or retroactively by Staff.  Community led events will be open to being covered by Keepers.
+Events can only be added by Admins and Keepers. We do our best to cover all events that we support. Depending on the size of the event, admins will cover it live or after it has happened. Community-led events can be covered by Keepers.
 
 For a list of examples of events that we support please check out this page: [https://www.igdb.com/events](https://www.igdb.com/events)
 
