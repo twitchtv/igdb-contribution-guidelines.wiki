@@ -10,4 +10,4 @@ If a Visual Novel includes sexual content, then please make sure that they follo
 
 Sometimes a Visual Novel can have multiple age ratings (from All Ages to 18+). If the game is originally censored but has an adult patch, we suggest adding the _nsfw_patch_ as a keyword. A censored or All Ages game doesn't need to be marked 'Erotic'. If the game has adult/non adult content depending on platform and release year it might be worth separating the games into multiple game pages based on the versions. 
 
-Our suggestion is to have the 'All Ages' version as the main game/parent and the 'Adult' version as a version/child connected to the main game.
+The version that came out first is the main game, and the other version is added as a port of it. Usually the adult version came first, so the 'All Ages' version is the port. See [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games) for more information.
