@@ -8,9 +8,13 @@ A title is one of a video game's primary identifiers, describing a word or sente
 * No ™ or ®
 * Please refrain from adding the title in all caps (unless it's an acronym) 
 * No emojis
-* For subtitles, we always go with : before - 
+* Subtitles always start with a colon. If there is more than one, alternate a colon and a dash: `: - : -`. 
 
-> The best method is to always use the same title as the NA cover.
+For example:
+  * [Vampire: The Masquerade - Bloodlines 2](https://www.igdb.com/games/vampire-the-masquerade-bloodlines-2)
+  * [Ghostwire: Tokyo - Prelude: The Corrupted Casefile](https://www.igdb.com/games/ghostwire-tokyo-prelude-the-corrupted-casefile)
+  * [Kim Possible: A Sitch in Time - Episode 1: Present](https://www.igdb.com/games/kim-possible-a-sitch-in-time-episode-1-present)
+
 
 ***
 ### Titles containing foreign words and letters
