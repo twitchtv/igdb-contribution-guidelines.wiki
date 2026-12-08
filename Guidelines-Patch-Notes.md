@@ -3,6 +3,9 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2026]
+**2026-12-08**
+* Clarified subtitle punctuation on [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title).
+
 **2026-12-02**
 * Updated [Adult Games](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Adult-Games) and [Visual Novels](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Visual-Novels) to note that the safe-for-work version of an adult game is added as a port of the adult version.
 * Updated [Report](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Report#violates-policies) to clarify that games violating our content policy are removed, while adult games are kept in a restricted form.
