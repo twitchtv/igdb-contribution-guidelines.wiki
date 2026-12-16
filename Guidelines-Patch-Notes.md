@@ -3,6 +3,10 @@ This page contains information about updated and improved contribution guideline
 ***
 
 ## [2026]
+
+**2026-12-16**
+* Updated [Events](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Events) to reflect that we now also cover award ceremonies.
+
 **2026-12-08**
 * Clarified subtitle punctuation on [Title](https://github.com/twitchtv/igdb-contribution-guidelines/wiki/Title).
 
