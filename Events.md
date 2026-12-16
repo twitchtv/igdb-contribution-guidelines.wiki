@@ -1,10 +1,6 @@
-Events and award ceremonies can only be added by Admins and Keepers. We do our best to cover all events that we support. Depending on the size of the event, admins will cover it live or after it has happened. Community-led events can be covered by Keepers.
+Events and notable award ceremonies (such as The Game Awards, BAFTA Games Awards, D.I.C.E. Awards and Golden Joystick Awards) can only be added by Admins and Keepers. We do our best to cover all events that we support. Depending on the size of the event, admins will cover it live or after it has happened. Community-led events can be covered by Keepers.
 
 For a list of examples of events that we support please check out this page: [https://www.igdb.com/events](https://www.igdb.com/events)
-
-**Award ceremonies**
-
-We cover notable game award ceremonies, the same way we cover notable events. Examples: The Game Awards, BAFTA Games Awards, D.I.C.E. Awards, Golden Joystick Awards.
 
 
 What events are not currently supported?
